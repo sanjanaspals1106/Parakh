@@ -1,0 +1,105 @@
+{
+ "dry_fruit_house": {
+  "company": "DRY FRUIT HOUSE",
+  "date": "27-DEC-2026",
+  "address": "NAMMAN TOWERS, NEAR MARICHETTU JUNCTION, MANIKONDA",
+  "total": "2050.00"
+ },
+ "pharmacy": {
+  "company": "ADITYA PHARMACY PUPPALAGUDA-3",
+  "date": "26-03-2025",
+  "address": "D.NO:3-29/6/10/S1, GROUND FLOOR, SE CANARA BANK, JAGIR GANDIPET, HYDERABAD - 500069",
+  "total": "869.00"
+ },
+ "gas_agency": {
+  "company": "Sri Sai Krishna Gas Agency",
+  "date": "1/7/15",
+  "address": "Shop No. 1-72/2/12&13, Opp. Regional Telecom, Training Centre, Gachibowli, Hyderabad - 32",
+  "total": "4515"
+ },
+ "sri_krishna_paints": {
+  "company": "SRI KRISHNA PAINTS & HARDWARE",
+  "date": "8/4/26",
+  "address": null,
+  "total": "2190"
+ },
+ "bhavika_light_house": {
+  "company": "BHAVIKA Light House",
+  "date": null,
+  "address": "Narsingh Lodge Estate, Shop # 2, D.No. 5-1-547 to 549/2, Troop Bazar, Hyderabad.",
+  "total": "7280"
+ },
+ "maa_bhavani": {
+  "company": "MAA BHAVANI",
+  "date": null,
+  "address": "Shop No. 5, Tirumala Arcade, Manikonda, Anjali Garden, R.R. Dist., Hyd.",
+  "total": "5060"
+ },
+ "_notes": "null = the bill leaves this field blank or does not print it (correct answer: no value). ILLEGIBLE = so faded that a person cannot read it. AMBIGUOUS = not determinable (the only printed name is a notepad advertiser's logo, not the seller). ILLEGIBLE and AMBIGUOUS fields are excluded from scoring; whatever Patram returns there is reported as a risk, not as right or wrong. bhavika_light_house total: the TOTAL box is blank; 7280 is the handwritten final amount after discount (11200-3920). bpcl_prerana_fuel: the large logo is the pump maker (Gilbarco Veeder-Root), not the seller; the seller is Prerana FI/S (BPCL), Khammam. hp_station_unnamed: the station name line is blank or garbled; only the HP brand logo is printed. indianoil_coco_hitech: the amount is 'Amount(Rs)' 372.65; 'Atot' is a running total and not the bill total. Bank logos printed on the paper edges are adverts, not the seller. pharmacy.jpg was photographed sideways and is stored turned upright (by code/crop.py auto_rotate); the demo and run_patram.py --auto-rotate do the same for new photos.",
+ "periyar_spices_garden": {
+  "company": "PERIYAR SPICES GARDEN",
+  "date": "25/07/2024",
+  "address": "ILLEGIBLE",
+  "total": "1800.00"
+ },
+ "vasireddy_swagruha_foods": {
+  "company": "VASIREDDY SWAGRUHA FOODS",
+  "date": "21-12-2026",
+  "address": "#74/A, Western Part, 2&3 Shutters, MCH No 8-3-191/89, Vengalrao Nagar Main Road, Hyderabad 500081, Telangana",
+  "total": "400.00"
+ },
+ "virgo_mica_estimate": {
+  "company": "AMBIGUOUS",
+  "date": "22/04/2026",
+  "address": null,
+  "total": "640"
+ },
+ "glaze_art_estimate": {
+  "company": "AMBIGUOUS",
+  "date": "27/05/2026",
+  "address": null,
+  "total": "859"
+ },
+ "as_glass_works_invoice": {
+  "company": "a s glass Works",
+  "date": "09-04-2026",
+  "address": "glass Works, Hyderabad nadergul 501510",
+  "total": "81530"
+ },
+ "jp_cinemas_ticket": {
+  "company": "JP CINEMAS",
+  "date": "07/11/2025",
+  "address": null,
+  "total": "1200"
+ },
+ "bpcl_prerana_fuel": {
+  "company": "PRERANA FI/S BPCL",
+  "date": "24/06/2026",
+  "address": "KHAMMAM",
+  "total": "200.00"
+ },
+ "hp_pbh_petro_hub": {
+  "company": "PBH PETRO HUB",
+  "date": "09/05/2026",
+  "address": "SY NO-40 NARAPALLY, HYDERABAD-500088",
+  "total": "289.94"
+ },
+ "hpcl_sai_petroleum": {
+  "company": "SAI PETROLEUM ENTERPRISE",
+  "date": "20-APR-2026",
+  "address": "KUKATPALLY HYD",
+  "total": "419.89"
+ },
+ "hp_station_unnamed": {
+  "company": "AMBIGUOUS",
+  "date": "02/08/2026",
+  "address": null,
+  "total": "394.26"
+ },
+ "indianoil_coco_hitech": {
+  "company": "COCO HITCH CITY",
+  "date": "03/11/26",
+  "address": "PLOTNO 7 PHASE2, HITECHCITY RR DIST500081",
+  "total": "372.65"
+ }
+}

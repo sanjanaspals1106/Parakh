@@ -1,0 +1,23 @@
+Patram/
+handoff/
+handoff2/
+*.zip
+__pycache__/
+.DS_Store
+outputs/answers_tuning_smoke.jsonl
+outputs/errors.jsonl
+.env
+
+data/public_dataset/
+results/patram_20_receipt_evaluation.csv
+results/dryrun_*
+outputs/tradeoff_dryrun.png
+tests/__pycache__/
+code/__pycache__/
+
+# front end / demo app
+node_modules/
+backend/data/uploads/*
+backend/data/decisions.json
+backend/data/page_flags.json
+.DS_Store

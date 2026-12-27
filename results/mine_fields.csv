@@ -1,0 +1,69 @@
+doc,field,kind,truth,patram,correct,@1%,@2%,@5%,reasons
+as_glass_works_invoice,company,value,a s glass Works,a s glass Works,True,review,review,accept,
+as_glass_works_invoice,date,value,09-04-2026,09-04-2026,True,review,accept,accept,
+as_glass_works_invoice,address,value,"glass Works, Hyderabad nadergul 501510",Hyderabad nadergul 501510,False,review,review,accept,cropped re-read returned 'glass Works Hyderabad nadergul 501510'
+as_glass_works_invoice,total,value,81530,"₹ 81,530",True,review,review,accept,OCR text of the page does not contain this value
+bhavika_light_house,company,value,BHAVIKA Light House,BHAVIKA Light House,True,review,review,accept,
+bhavika_light_house,date,blank,,,True,abstain,abstain,abstain,"Patram returned no value (null, UNCLEAR or I don't know)"
+bhavika_light_house,address,value,"Narsingh Lodge Estate, Shop # 2, D.No. 5-1-547 to 549/2, Troop Bazar, Hyderabad.","Narsingh Lodge Estate, Shop # 2, D.No. 5-1-547 to 549/2, Troop Bazar, Hyderabad.",True,review,review,accept,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+bhavika_light_house,total,value,7280,7280,True,review,review,accept,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+bpcl_prerana_fuel,company,value,PRERANA FI/S BPCL,GILBARCO VEEDER-ROOT,False,review,review,accept,OCR text of the page does not contain this value
+bpcl_prerana_fuel,date,value,24/06/2026,24/06/2026,True,review,accept,accept,
+bpcl_prerana_fuel,address,value,KHAMMAM,PRERANA FI/S BPCL KHAMMAM,False,review,accept,accept,cropped re-read returned 'PRERANA FI/S'
+bpcl_prerana_fuel,total,value,200.00,Rs.200.00,True,review,accept,accept,
+dry_fruit_house,company,value,DRY FRUIT HOUSE,DRY FRUIT HOUSE,True,review,review,accept,
+dry_fruit_house,date,value,27-DEC-2026,27-DEC-2026,True,review,accept,accept,
+dry_fruit_house,address,value,"NAMMAN TOWERS, NEAR MARICHETTU JUNCTION, MANIKONDA","NAMMAN TOWERS,NEAR MARICHETTU JUNCTION,MANIKONDA",True,review,review,accept,
+dry_fruit_house,total,value,2050.00,2050.00,True,review,accept,accept,
+gas_agency,company,value,Sri Sai Krishna Gas Agency,Sri Sai Krishna Gas Agency,True,review,review,accept,
+gas_agency,date,value,1/7/15,1/7/15,True,review,accept,accept,cropped re-read returned 'UNCLEAR' | OCR text of the page does not contain this value
+gas_agency,address,value,"Shop No. 1-72/2/12&13, Opp. Regional Telecom, Training Centre, Gachibowli, Hyderabad - 32","Shop No. 1-72/2/12&13, Opp. Regional Telecom, TRAINING CENTRE, Gachibowli, Hyderabad - 32.",True,review,accept,accept,
+gas_agency,total,value,4515,40515,False,review,review,accept,second read returned '4515' | could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+glaze_art_estimate,company,excluded,AMBIGUOUS,glaze art,,review,accept,accept,
+glaze_art_estimate,date,value,27/05/2026,27/05/2026,True,review,review,accept,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+glaze_art_estimate,address,blank,,,True,abstain,abstain,abstain,"Patram returned no value (null, UNCLEAR or I don't know)"
+glaze_art_estimate,total,value,859,859,True,review,review,accept,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+hp_pbh_petro_hub,company,value,PBH PETRO HUB,PBH PETRO HUB,True,review,review,accept,
+hp_pbh_petro_hub,date,value,09/05/2026,09/05/2026,True,review,accept,accept,
+hp_pbh_petro_hub,address,value,"SY NO-40 NARAPALLY, HYDERABAD-500088",SY NO-40 NARAPALLY 9010923336 36AEJPP6044E1ZG HYDERABAD-500088,False,review,review,accept,second read returned 'PBH PETRO HUB SY NO-40 NARAPALLY 9010923336 36AEJPP6044E1ZG HYDERABAD-500088' | cropped re-read returned 'PBH PETRO HUB'
+hp_pbh_petro_hub,total,value,289.94,289.94,True,review,accept,accept,
+hp_station_unnamed,company,excluded,AMBIGUOUS,HP,,review,review,accept,second read returned 'UNCLEAR' | cropped re-read returned 'HDFC BANK' | OCR text of the page does not contain this value
+hp_station_unnamed,date,value,02/08/2026,02/08/2026,True,review,accept,accept,
+hp_station_unnamed,address,blank,,,True,abstain,abstain,abstain,"Patram returned no value (null, UNCLEAR or I don't know)"
+hp_station_unnamed,total,value,394.26,Rs. 394.26,True,review,accept,accept,
+hpcl_sai_petroleum,company,value,SAI PETROLEUM ENTERPRISE,SAI PETROLEUM ENTERPRISE,True,review,review,accept,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+hpcl_sai_petroleum,date,value,20-APR-2026,20-APR-2026,True,review,accept,accept,
+hpcl_sai_petroleum,address,value,KUKATPALLY HYD,HPCL DEALER KUKATPALLY HYD,False,review,review,accept,second read returned 'KUKATPALLY HYD' | cropped re-read returned 'UNCLEAR'
+hpcl_sai_petroleum,total,value,419.89,419.89 INR,True,review,accept,accept,
+indianoil_coco_hitech,company,value,COCO HITCH CITY,IndianOil,False,review,review,accept,
+indianoil_coco_hitech,date,value,03/11/26,03/11/26,True,review,accept,accept,
+indianoil_coco_hitech,address,value,"PLOTNO 7 PHASE2, HITECHCITY RR DIST500081",COCO HITCH CITY PLOTNO 7 PHASE2 HITECHCITY RR DIST500081,False,review,accept,accept,
+indianoil_coco_hitech,total,value,372.65,00372.65,True,review,accept,accept,OCR text of the page does not contain this value
+jp_cinemas_ticket,company,value,JP CINEMAS,JP CINEMAS,True,review,review,accept,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+jp_cinemas_ticket,date,value,07/11/2025,07/11/2025,True,review,accept,accept,OCR text of the page does not contain this value
+jp_cinemas_ticket,address,blank,,UNCLEAR,True,abstain,abstain,abstain,"Patram returned no value (null, UNCLEAR or I don't know)"
+jp_cinemas_ticket,total,value,1200,1200,True,review,review,accept,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+maa_bhavani,company,value,MAA BHAVANI,MAA BHAVANI,True,review,review,accept,OCR text of the page does not contain this value
+maa_bhavani,date,blank,,,True,abstain,abstain,abstain,"Patram returned no value (null, UNCLEAR or I don't know)"
+maa_bhavani,address,value,"Shop No. 5, Tirumala Arcade, Manikonda, Anjali Garden, R.R. Dist., Hyd.","Shop No. 5, Tirumala Arcade, Manikonda, Anjali Garden, R.R. Dist., Hyd.",True,review,accept,accept,
+maa_bhavani,total,value,5060,5060,True,review,review,accept,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+periyar_spices_garden,company,value,PERIYAR SPICES GARDEN,PERIYAR SPICES GARDEN,True,review,review,accept,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+periyar_spices_garden,date,value,25/07/2024,25 07 2024,True,review,accept,accept,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+periyar_spices_garden,address,excluded,ILLEGIBLE,UNCLEAR,,abstain,abstain,abstain,"Patram returned no value (null, UNCLEAR or I don't know)"
+periyar_spices_garden,total,value,1800.00,"1,800.00",True,review,review,accept,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+pharmacy,company,value,ADITYA PHARMACY PUPPALAGUDA-3,ADITYA PHARMACY PUPPALAGUDA-3,True,review,review,accept,could not find the value on the page (value not found by OCR)
+pharmacy,date,value,26-03-2025,26-03-2025,True,review,review,accept,could not find the value on the page (value not found by OCR)
+pharmacy,address,value,"D.NO:3-29/6/10/S1, GROUND FLOOR, SE CANARA BANK, JAGIR GANDIPET, HYDERABAD - 500069","A UNIT OF ADITYA NARASIMHA PHARMACY PVT LTD, DNO: 3-29/6/10/1, GROUND FLOOR, SE CANARA BANK, LAKSA, JAGIR GANDHI HOSPITAL, HYDERABAD - 500065",False,review,review,accept,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+pharmacy,total,value,869.00,Rs. 869.00,True,review,review,accept,could not find the value on the page (value not found by OCR)
+sri_krishna_paints,company,value,SRI KRISHNA PAINTS & HARDWARE,SRI KRISHNA PAINTS & HARDWARE,True,review,review,accept,
+sri_krishna_paints,date,value,8/4/26,8/4/26,True,review,review,accept,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sri_krishna_paints,address,blank,,,True,abstain,abstain,abstain,"Patram returned no value (null, UNCLEAR or I don't know)"
+sri_krishna_paints,total,value,2190,2190,True,review,review,accept,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+vasireddy_swagruha_foods,company,value,VASIREDDY SWAGRUHA FOODS,VASIREDDY SWAGRUHA FOODS,True,review,review,accept,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+vasireddy_swagruha_foods,date,value,21-12-2026,21-12-2026,True,review,review,accept,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+vasireddy_swagruha_foods,address,value,"#74/A, Western Part, 2&3 Shutters, MCH No 8-3-191/89, Vengalrao Nagar Main Road, Hyderabad 500081, Telangana","#74/A,Western Part,2&3Shutters,MCH No 8-3-191/89 Vengalrao Nagar Main Road Hyderabad 500081 Telangana",True,review,accept,accept,"cropped re-read returned '#74/A, Western Part, 2&3 Shutters, MCH No 8-3-191/89' | OCR text of the page does not contain this value"
+vasireddy_swagruha_foods,total,value,400.00,400.00,True,review,accept,accept,OCR text of the page does not contain this value
+virgo_mica_estimate,company,excluded,AMBIGUOUS,VIRGO MICA,,review,review,accept,
+virgo_mica_estimate,date,value,22/04/2026,22/04/2026,True,review,accept,accept,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+virgo_mica_estimate,address,blank,,,True,abstain,abstain,abstain,"Patram returned no value (null, UNCLEAR or I don't know)"
+virgo_mica_estimate,total,value,640,640/-,True,review,review,accept,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value

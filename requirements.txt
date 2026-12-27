@@ -1,0 +1,15 @@
+# CPU side (evaluation, demo replay, tests)
+rapidfuzz
+python-dateutil
+pytesseract
+pillow
+numpy
+opencv-python-headless
+scikit-learn
+scipy
+matplotlib
+datasets
+gradio
+# GPU side (Kaggle, 2x T4) additionally needs:
+#   transformers==4.57.6 accelerate einops "pillow<13" "huggingface-hub>=0.34,<1.0"
+# and the Tesseract program itself (apt-get install tesseract-ocr; brew install tesseract)

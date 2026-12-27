@@ -1,0 +1,106 @@
+{
+ "Raw Patram": {
+  "fields": 600.0,
+  "accepted": 600.0,
+  "accepted_share": 1.0,
+  "accuracy_among_accepted": 0.9566666666666667,
+  "silent_errors_per_1000": 43.333333333333336,
+  "sent_to_person": 0.0
+ },
+ "Simple check (reads agree)": {
+  "fields": 600.0,
+  "accepted": 588.0,
+  "accepted_share": 0.98,
+  "accuracy_among_accepted": 0.967687074829932,
+  "silent_errors_per_1000": 31.666666666666668,
+  "sent_to_person": 0.020000000000000018
+ },
+ "Full system @ 1% limit": {
+  "fields": 600.0,
+  "accepted": 0.0,
+  "accepted_share": 0.0,
+  "accuracy_among_accepted": NaN,
+  "silent_errors_per_1000": 0.0,
+  "sent_to_person": 1.0
+ },
+ "Full system @ 2% limit": {
+  "fields": 600.0,
+  "accepted": 352.0,
+  "accepted_share": 0.5866666666666667,
+  "accuracy_among_accepted": 0.9857954545454546,
+  "silent_errors_per_1000": 8.333333333333334,
+  "sent_to_person": 0.41333333333333333
+ },
+ "Full system @ 5% limit": {
+  "fields": 600.0,
+  "accepted": 598.0,
+  "accepted_share": 0.9966666666666667,
+  "accuracy_among_accepted": 0.9581939799331104,
+  "silent_errors_per_1000": 41.666666666666664,
+  "sent_to_person": 0.0033333333333332993
+ },
+ "removal: all signals + hard checks": {
+  "fields": 600.0,
+  "accepted": 352.0,
+  "accepted_share": 0.5866666666666667,
+  "accuracy_among_accepted": 0.9857954545454546,
+  "silent_errors_per_1000": 8.333333333333334,
+  "sent_to_person": 0.41333333333333333
+ },
+ "removal: without reads_agree": {
+  "fields": 600.0,
+  "accepted": 354.0,
+  "accepted_share": 0.59,
+  "accuracy_among_accepted": 0.9830508474576272,
+  "silent_errors_per_1000": 10.0,
+  "sent_to_person": 0.41000000000000003
+ },
+ "removal: without crop_agrees": {
+  "fields": 600.0,
+  "accepted": 230.0,
+  "accepted_share": 0.38333333333333336,
+  "accuracy_among_accepted": 0.9869565217391304,
+  "silent_errors_per_1000": 5.0,
+  "sent_to_person": 0.6166666666666667
+ },
+ "removal: without ocr_agrees": {
+  "fields": 600.0,
+  "accepted": 348.0,
+  "accepted_share": 0.58,
+  "accuracy_among_accepted": 0.985632183908046,
+  "silent_errors_per_1000": 8.333333333333334,
+  "sent_to_person": 0.42000000000000004
+ },
+ "removal: without token_conf": {
+  "fields": 600.0,
+  "accepted": 371.0,
+  "accepted_share": 0.6183333333333333,
+  "accuracy_among_accepted": 0.9838274932614556,
+  "silent_errors_per_1000": 10.0,
+  "sent_to_person": 0.3816666666666667
+ },
+ "removal: without sharpness": {
+  "fields": 600.0,
+  "accepted": 295.0,
+  "accepted_share": 0.49166666666666664,
+  "accuracy_among_accepted": 0.9864406779661017,
+  "silent_errors_per_1000": 6.666666666666667,
+  "sent_to_person": 0.5083333333333333
+ },
+ "removal: without field type": {
+  "fields": 600.0,
+  "accepted": 0.0,
+  "accepted_share": 0.0,
+  "accuracy_among_accepted": NaN,
+  "silent_errors_per_1000": 0.0,
+  "sent_to_person": 1.0
+ },
+ "removal: without hard checks": {
+  "fields": 600.0,
+  "accepted": 353.0,
+  "accepted_share": 0.5883333333333334,
+  "accuracy_among_accepted": 0.9858356940509915,
+  "silent_errors_per_1000": 8.333333333333334,
+  "sent_to_person": 0.4116666666666666
+ }
+}

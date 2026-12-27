@@ -1,0 +1,1212 @@
+doc_id,field,true,patram,correct,reads_agree,crop_agrees,ocr_agrees,token_conf,sharpness,hard_fail,status@2%,score,reasons
+sroie_train_262,company,99 SPEED MART S/B,99 SPEED MART S/B,True,True,False,False,0.523,1.0,False,review,0.795,cropped re-read returned '99 SPEED MART' | OCR text of the page does not contain this value
+sroie_train_262,date,21-05-17,21-05-17,True,True,True,True,0.995,1.0,False,accept,0.991,
+sroie_train_262,address,"LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1032-SUBANG PERDANA","LOT P.T. 2811, JALAN ANGSA, TANAN BERKELEY 41150 KLANG, SELANGOR 1032-SURANG PERDANA",True,True,False,False,0.0,1.0,False,review,0.904,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_262,total,20.80,20.80,True,True,False,False,0.0,1.0,False,review,0.909,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_313,company,TF VALUE-MART SDN BHD,TF Value-Mart Sdn Bhd,True,True,True,True,0.886,1.0,False,review,0.919,
+sroie_train_313,date,19/05/18,19/05/18,True,True,True,True,0.997,1.0,False,accept,0.99,
+sroie_train_313,address,JALAN TRAS BATU 1 28700 BENTONG PAHANG DARUL MAKMUR.,"Bentong-2
+Jalan Tras Batu 1
+28700 Bentong
+Pahang Darul Makmur.",False,False,False,False,0.53,1.0,False,review,0.878,second read returned 'Jalan Tras Batu 1 28700 Bentong Pahang Darul Makmur.' | cropped re-read returned 'Bentong-2' | OCR text of the page does not contain this value
+sroie_train_313,total,52.80,52.80,True,True,True,True,0.408,1.0,False,review,0.969,
+sroie_train_621,company,ONE ONE THREE SEAFOOD RESTAURANT SDN BHD,ONE ONE THREE SEAFOOD RESTAURANT SDN BHD,True,True,True,True,0.985,0.277,False,accept,0.974,
+sroie_train_621,date,15-06-2018,15-06-2018,True,True,True,True,0.993,0.277,False,accept,0.996,
+sroie_train_621,address,"NO.1, TAMAN SRI DENGKIL, JALAN AIR HITAM 43800 DENGKIL, SELANGOR.","NO.1, TAMAN SRI DENGKIL, JALAN AIR HITAM 43800 DENGKIL, SELANGOR.",True,True,True,True,0.635,0.277,False,accept,0.991,
+sroie_train_621,total,148.50,148.50,True,True,True,True,0.552,0.277,False,accept,0.991,
+sroie_train_075,company,LIAN HING STATIONERY SDN BHD,LIAN HING STATIONERY SDN BHD,True,True,False,True,0.398,1.0,False,review,0.888,cropped re-read returned 'UJAN HING STATIONERY SDN BHD'
+sroie_train_075,date,30/03/2018,30/03/2018,True,True,False,False,0.0,1.0,False,review,0.957,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_075,address,"NO.32 & 33, JALAN SR 1/9, SEKSYEN 9, TAMAN SERDANG RAYA, 43300 SERI KEMBANGAN, SELANGOR DARUL EHSAN","NO 32 & 33, JALAN SR 1/9, SEKSYEN 9, TAMAN SERDANG RAYA, 43300 SERI KEMBANGAN, SELANGOR DARUL EHSAN",True,True,True,True,0.631,1.0,False,accept,0.974,
+sroie_train_075,total,159.00,159.00,True,True,True,True,0.807,1.0,False,accept,0.984,
+sroie_train_576,company,99 SPEED MART S/B,99 SPEED MART S/B,True,True,False,True,0.723,0.18,False,review,0.938,cropped re-read returned '99 SPEED MART'
+sroie_train_576,date,13-05-18,13-05-18,True,True,True,True,0.997,0.18,False,accept,0.995,
+sroie_train_576,address,"LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1237-TMN INDAH PERDANA","LOT P.T. 281,1, JALAN ANGSA, JAMAN BERKELEY 41150 KLANG, SELANGOR 1237-TMN INDAH PERDANA.",True,True,True,True,0.5,0.18,False,accept,0.985,
+sroie_train_576,total,22.90,22.90,True,True,True,True,0.457,0.18,False,accept,0.986,
+sroie_train_012,company,HOME MASTER HARDWARE & ELECTRICAL,HOME MASTER HARDWARE & ELECTRICAL,True,True,True,True,0.933,1.0,False,review,0.94,
+sroie_train_012,date,22/12/2017,22/12/2017,True,True,True,True,0.982,1.0,False,accept,0.991,
+sroie_train_012,address,"NO.113G & 115G, JALAN SETIA GEMBILANG U13/BG BANDAR SETIA ALAM, 40170 BANDAR SETIA ALAM, SELANGOR.","NO.113G & 115G, JALAN SETIA GEMBILANG U13/EG BANDAR SETIA ALAM, 40170 BANDAR SETIA ALAM, SELANGOR.",True,True,True,True,0.418,1.0,False,accept,0.974,
+sroie_train_012,total,15.90,15.90,True,True,True,True,0.381,1.0,False,accept,0.975,
+sroie_train_566,company,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True,True,True,True,0.939,0.247,False,accept,0.973,
+sroie_train_566,date,04-06-2018,04-06-2018,True,True,True,False,0.907,0.247,False,accept,0.995,OCR text of the page does not contain this value
+sroie_train_566,address,"NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR","No.2, Jalan Temenggung 19/9, Seksyen 9, Bandar Mahkota Cheras, 43200 Cheras, Selangor",True,True,True,True,0.788,0.247,False,accept,0.993,
+sroie_train_566,total,6.70,6.70,True,True,True,True,0.338,0.247,False,accept,0.988,
+sroie_train_607,company,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True,True,True,True,0.988,0.355,False,accept,0.975,
+sroie_train_607,date,30/04/2018,30/04/2018,True,True,False,False,0.0,0.355,False,review,0.952,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_607,address,"LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR","LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR.",True,True,True,True,0.785,0.355,False,accept,0.991,
+sroie_train_607,total,404.39,404.39,True,True,True,True,0.503,0.355,False,accept,0.989,
+sroie_train_451,company,MR. D.I.Y. (M) SDN BHD,MR. D.I.Y. (M) SDN BHD,True,True,True,False,0.71,1.0,False,review,0.876,OCR text of the page does not contain this value
+sroie_train_451,date,30-04-18,30-04-18,True,True,True,True,0.997,1.0,False,accept,0.99,
+sroie_train_451,address,"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR","LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",True,True,True,True,0.878,1.0,False,accept,0.981,
+sroie_train_451,total,5.00,RM 5.00,True,True,True,True,0.682,1.0,False,accept,0.978,
+sroie_train_132,company,FARMASI MALURI S/B,Farmasi Maluri S/B,True,True,True,True,0.655,1.0,False,review,0.914,
+sroie_train_132,date,02/03/18,02/03/18,True,True,True,True,0.971,1.0,False,accept,0.991,
+sroie_train_132,address,"23, JIN BURUNG JENTAYU, TMN BUKIT MALURI, KEPONG, 52100 KL.","23, Jln Burung Jentayu, Tmn Bukit Maluri, Kepong, 52100 KL.",True,True,True,True,0.629,1.0,False,accept,0.974,
+sroie_train_132,total,79.35,79.35,True,True,False,False,0.486,1.0,False,review,0.959,cropped re-read returned '72.35' | OCR text of the page does not contain this value
+sroie_train_338,company,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True,True,True,True,0.574,1.0,False,review,0.908,
+sroie_train_338,date,19/08/2017,19/08/2017,True,True,True,True,0.992,1.0,False,accept,0.991,
+sroie_train_338,address,"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.","Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",True,True,True,True,0.788,1.0,False,accept,0.977,
+sroie_train_338,total,50.60,50.60,True,True,True,True,0.595,1.0,False,accept,0.98,
+sroie_train_221,company,POPULAR BOOK CO. (M) SDN BHD,POPULAR BOOK CO. (M) SDN BHD,True,True,True,True,0.978,1.0,False,review,0.943,
+sroie_train_221,date,24/01/18,24/01/18,True,True,True,True,0.991,1.0,False,accept,0.991,
+sroie_train_221,address,"NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA","No 8, Jalan 7/118B, Desa Tun Razak 56000 Kuala Lumpur, Malaysia",True,True,False,True,0.526,1.0,False,review,0.959,cropped re-read returned '(GST Reg No. 001492992000)'
+sroie_train_221,total,30.10,30.10,True,True,True,True,0.126,1.0,False,review,0.965,
+sroie_train_490,company,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True,True,True,True,0.906,1.0,False,review,0.945,
+sroie_train_490,date,06/11/2017,06/11/2017,True,True,True,True,0.985,1.0,False,accept,0.988,
+sroie_train_490,address,"NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM","NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",True,True,True,True,0.761,1.0,False,accept,0.981,
+sroie_train_490,total,8.70,8.70,True,True,True,True,0.307,1.0,False,accept,0.973,
+sroie_train_559,company,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True,True,True,True,0.932,0.382,False,review,0.952,
+sroie_train_559,date,12-06-2018,12-06-2018,True,True,True,True,0.995,0.382,False,accept,0.994,
+sroie_train_559,address,"NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR","No.2, Jalan Temenggung 19/9, Seksyen 9, Bandar Mahkota Cheras, 43200 Cheras, Selangor",True,True,True,True,0.761,0.382,False,accept,0.984,
+sroie_train_559,total,4.60,4.60,True,True,True,True,0.438,0.382,False,accept,0.983,
+sroie_train_266,company,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True,True,True,False,0.857,0.239,False,review,0.952,OCR text of the page does not contain this value
+sroie_train_266,date,12-11-2017,12-11-2017,True,True,True,True,0.992,0.239,False,accept,0.994,
+sroie_train_266,address,"NO. 2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR","No. 2, Jalan Temenggung 19/9, Seksyen 9, Bandar Mahkota Cheras, 43200 Cheras, Selangor",True,True,True,True,0.877,0.239,False,accept,0.989,
+sroie_train_266,total,62.80,62.80,True,True,False,False,0.0,0.239,False,review,0.96,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_147,company,MIZU MENTAI SDN. BHD.,SUSHI MENTAI - MAHKOTA CHERAS,False,True,True,True,0.773,0.445,False,review,0.964,
+sroie_train_147,date,31-03-2018,31-03-2018,True,True,True,True,0.987,0.445,False,accept,0.993,
+sroie_train_147,address,"NO: 1-1&2 GROUND FLOOR, JLN TEMENGGUNG 13/9, 43200 CHERAS SELANGOR","NO: 1-1&2 GROUND FLOOR, JLN TEMENGGUNG 13/9, 43200 CHERAS SELANGOR.",True,True,True,True,0.534,0.445,False,accept,0.986,
+sroie_train_147,total,65.55,65.55,True,True,True,True,0.64,0.445,False,accept,0.99,
+sroie_train_062,company,99 SPEED MART S/B,99 SPEED MART S/B,True,True,False,True,0.775,0.27,False,review,0.946,cropped re-read returned '99 SPEED MART'
+sroie_train_062,date,19-03-18,19-03-18,True,True,True,True,0.997,0.27,False,accept,0.994,
+sroie_train_062,address,"LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1245-DESA SRI HARTAMAS","LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1245-DESA SRI HARTAMAS",True,True,True,True,0.575,0.27,False,accept,0.981,
+sroie_train_062,total,11.40,11.40,True,True,True,True,0.668,0.27,False,accept,0.988,
+sroie_train_611,company,AMTECH ELECTRICAL SUPPLIES,AMTECH ELECTRICAL SUPPLIES,True,True,True,True,0.998,1.0,False,review,0.944,
+sroie_train_611,date,27/06/18,27/06/18,True,True,True,True,0.988,1.0,False,accept,0.991,
+sroie_train_611,address,"107,JALAN BANDAR RAWANG 2, PUSAT BANDAR RAWANG, 48000 RAWANG,SELANGOR D E","107,JALAN BANDAR RAWANG 2, PUSAT BANDAR RAWANG, 48000 RAWANG, SELANGOR D E",True,True,False,True,0.568,1.0,False,review,0.961,"cropped re-read returned '107,JALAN BANDAR RAWANG 2,'"
+sroie_train_611,total,136.00,136.00,True,True,True,True,0.372,1.0,False,accept,0.974,
+sroie_train_087,company,IKANO HANDEL SDN BHD,IKANO HANDEL SDN BHD,True,False,True,True,0.812,0.292,False,review,0.886,second read returned 'IKEA Cheras'
+sroie_train_087,date,27/07/17,27/07/17,True,True,True,True,0.986,0.292,False,accept,0.996,
+sroie_train_087,address,NO 2A JALAN COCHRANE TAMAN MALURI 55100 KUALA LUMPUR,No 2A Jalan Cochrane Taman Maluri 55100 KUALA LUMPUR,True,True,False,True,0.52,0.292,False,accept,0.98,cropped re-read returned 'No 2A Jalan Cochrane'
+sroie_train_087,total,538.00,538.00,True,True,True,True,0.669,0.292,False,accept,0.992,
+sroie_train_138,company,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True,True,True,True,0.954,0.275,False,review,0.96,
+sroie_train_138,date,14-03-2018,14-03-2018,True,True,True,True,0.995,0.275,False,accept,0.995,
+sroie_train_138,address,"NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR","No.2, Jalan Temenggung 19/9, Seksyen 9, Bandar Mahkota Cheras, 43200 Cheras, Selangor",True,True,True,True,0.838,0.275,False,accept,0.99,
+sroie_train_138,total,4.80,4.80,True,True,True,True,0.562,0.275,False,accept,0.987,
+sroie_train_308,company,AEON CO. (M) BHD,AEON CO. (M) BHD,True,True,False,True,0.62,1.0,False,review,0.885,cropped re-read returned 'AEON CO.'
+sroie_train_308,date,12/04/2018,12/04/2018,True,True,True,True,0.995,1.0,False,accept,0.988,
+sroie_train_308,address,"3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR","3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",True,True,False,True,0.827,1.0,False,accept,0.972,cropped re-read returned 'AEON CO. (M) BHD (126926-H)'
+sroie_train_308,total,4.40,4.40,True,True,True,True,0.512,1.0,False,accept,0.979,
+sroie_train_128,company,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True,True,True,True,0.793,0.447,False,review,0.959,
+sroie_train_128,date,31/01/2018,31/01/2018,True,True,True,True,0.995,0.447,False,accept,0.995,
+sroie_train_128,address,"NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.","NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",True,True,True,True,0.482,0.447,False,accept,0.987,
+sroie_train_128,total,82.68,82.68,True,True,True,True,0.672,0.447,False,accept,0.991,
+sroie_train_182,company,BILLION SIX ENTERPRISE,BILLION SIX ENTERPRISE,True,True,True,True,0.776,1.0,False,review,0.937,
+sroie_train_182,date,22/02/2018,22/02/2018,True,True,True,True,0.996,1.0,False,accept,0.988,
+sroie_train_182,address,"NO 3, JALAN TAMAN JAS'A 2; . SECTION U6, 40150 SHAH ALAM.","NO 3, JALAN TAMAN JAS'A 2; SECTION U6, 40150 SHAH ALAM.",True,True,True,True,0.461,1.0,False,accept,0.973,
+sroie_train_182,total,63.80,63.80,True,True,True,True,0.366,1.0,False,accept,0.975,
+sroie_train_119,company,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True,True,True,True,0.755,0.538,False,review,0.935,
+sroie_train_119,date,02/01/2018,02/01/2018,True,True,True,True,0.988,0.538,False,accept,0.994,
+sroie_train_119,address,"NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.","NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",True,True,True,True,0.501,0.538,False,accept,0.979,
+sroie_train_119,total,2.12,2.12,True,True,True,True,0.646,0.538,False,accept,0.985,
+sroie_train_382,company,HAI-O RAYA BHD,HAI-O RAYA BHD,True,True,False,False,0.0,0.27,False,review,0.81,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_382,date,15/12/2016,15/12/2016,True,True,False,False,0.0,0.27,False,review,0.966,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_382,address,"LOT 11995, BATU 2, JALAN KAPAR 41400 KLANG, SELANGOR","LOT 11995, BATU 2, JALAN KAPAR 41400 KLANG, SELANGOR",True,True,False,False,0.0,0.27,False,review,0.954,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_382,total,47.70,47.70,True,True,False,False,0.0,0.27,False,review,0.957,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_597,company,ONE ONE THREE SEAFOOD RESTAURANT SDN BHD,ONE ONE THREE SEAFOOD RESTAURANT SDN BHD,True,True,True,False,0.903,0.277,False,review,0.965,OCR text of the page does not contain this value
+sroie_train_597,date,22-05-2018,22-05-2018,True,True,True,True,0.998,0.277,False,accept,0.996,
+sroie_train_597,address,"NO. 1, TAMAN SRI DENGKIL, JALAN AIR HITAM 43800 DENGKIL, SELANGOR.","NO.1, TAMAN SRI DENGKIL, JALAN AIR HITAM 43800 DENGKIL, SELANGOR.",True,True,True,True,0.643,0.277,False,accept,0.991,
+sroie_train_597,total,71.00,71.00,True,True,True,True,0.566,0.277,False,accept,0.991,
+sroie_train_431,company,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True,True,True,True,0.986,0.978,False,review,0.939,
+sroie_train_431,date,10 MAY 2018,10 May 2018,True,True,True,False,0.991,0.978,False,accept,0.984,OCR text of the page does not contain this value
+sroie_train_431,address,"12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR","12, Jalan Tampoi 7/4,Kawasan Perindustrian Tampoi 81200 Johor Bahru,Johor",True,True,True,True,0.582,0.978,False,review,0.97,
+sroie_train_431,total,$10.30,$10.30,True,True,True,True,0.557,0.978,False,accept,0.981,
+sroie_train_456,company,ENW HARDWARE CENTRE (M) SDN. BHD.,ENW Hardware Centre (M) Sdn. Bhd.,True,True,True,True,0.975,1.0,False,review,0.937,
+sroie_train_456,date,09/04/2018,09/04/2018,True,True,True,True,0.962,1.0,False,accept,0.988,
+sroie_train_456,address,"NO: G3, BLK G, JLN PJU 1A/3, ARA DAMANSARA, 47301 PETALING JAYA, SELANGOR DARUL EHSAN.","No: G3, Blk G, Jln PJU 1A/3, Ara Damansara, 47301 Petaling Jaya, Selangor Darul Ehsan.",True,True,True,True,0.668,1.0,False,accept,0.972,
+sroie_train_456,total,51.00,51.00,True,True,True,True,0.323,1.0,False,accept,0.975,
+sroie_train_509,company,AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD,AIK HUAT HARDWARE ENTERPRISE,False,False,False,True,0.756,1.0,False,review,0.753,second read returned 'AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD' | cropped re-read returned 'AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD'
+sroie_train_509,date,12/09/2017,12/09/2017,True,True,True,True,0.992,1.0,False,accept,0.988,
+sroie_train_509,address,"NO. 17-G, JALAN SETIA INDAH (X) U13/X, SETIA ALAM, SEKSYEN U13, 40170 SHAH ALAM,","NO. 17-G, JALAN SETIA INDAH (X) U13/X, SETIA ALAM, SEKSYEN U13, 40170 SHAH ALAM,",True,True,True,False,0.446,1.0,False,review,0.952,OCR text of the page does not contain this value
+sroie_train_509,total,30.00,30.00,True,True,True,True,0.514,1.0,False,accept,0.98,
+sroie_train_305,company,YHM AEON TEBRAU CITY,YHM Aeon Tebrau City,True,True,True,True,0.599,1.0,False,review,0.923,
+sroie_train_305,date,17/04/2018,17/04/2018,True,True,True,True,0.998,1.0,False,accept,0.988,
+sroie_train_305,address,"S117, SECOND FLOOR, AEON TEBRAU CITY, 1, JALAN DESA TEBRAU, TAMAN DESA TEBRAU, 81100 JOHOR BAHRU, JOHOR.","S117, Second Floor, Aeon Tebrau City, 1, Jalan Desa Tebrau, Taman Desa Tebrau, 81100 Johor Bahru, Johor.",True,False,False,True,0.683,1.0,False,review,0.851,"second read returned 'YHM Aeon Tebrau City S117, Second Floor, Aeon Tebrau City, 1, Jalan Desa Tebrau, Taman Desa Tebrau, 81100 Johor Bahru, Johor.' | cropped re-read returned 'YHM Aeon Tebrau City'"
+sroie_train_305,total,81.80,81.80,True,True,True,True,0.529,1.0,False,accept,0.979,
+sroie_train_247,company,YONG SOON FATT S/B,YONG SOON FATT S/B,True,True,True,False,0.599,1.0,False,review,0.891,OCR text of the page does not contain this value
+sroie_train_247,date,6/2/2017,6/2/2017,True,True,False,False,0.682,1.0,False,accept,0.97,cropped re-read returned 'UNCLEAR' | OCR text of the page does not contain this value
+sroie_train_247,address,"LOT 1504, BATU 8 1/2, JALAN KLANG LAMA, 46000 PETALING JAYA, SELANGOR.","LOT 1504, BATU 8 1/2, JALAN KLANG LAMA, 46000 PETALING JAYA, SELANGOR.",True,True,False,True,0.491,1.0,False,review,0.957,cropped re-read returned 'YONG SOON FATT S/B (81497-P)'
+sroie_train_247,total,758.70,758.70,True,True,True,False,0.431,1.0,False,accept,0.972,OCR text of the page does not contain this value
+sroie_train_515,company,AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD,AIK HUAT HARDWARE ENTERPRISE,False,True,False,False,0.444,1.0,False,review,0.777,cropped re-read returned 'AIR HUST HARDWARE' | OCR text of the page does not contain this value
+sroie_train_515,date,04/09/2017,04/09/2017,True,True,True,True,0.969,1.0,False,accept,0.991,
+sroie_train_515,address,"NO. 17-G, JALAN SETIA INDAH (X) U13/X, SETIA ALAM, SEKSYEN U13, 40170 SHAH ALAM,","NO. 17-G, JALAN SETIA INDAH (X) U13/X, SETIA ALAM, SEKSYEN U13, 40170 SHAH ALAM",True,True,True,False,0.445,1.0,False,accept,0.97,OCR text of the page does not contain this value
+sroie_train_515,total,28.00,28.00,True,True,True,False,0.344,1.0,False,review,0.968,OCR text of the page does not contain this value
+sroie_train_092,company,ADVANCO COMPANY,ADVANCO COMPANY,True,True,True,True,0.958,1.0,False,review,0.948,
+sroie_train_092,date,23/03/2018,23/03/2018,True,True,True,True,0.993,1.0,False,accept,0.988,
+sroie_train_092,address,"NO 1&3, JALAN WANGSA DELIMA 12, WANGSA LINK, WANGSA MAJU, 53300 KUALA LUMPUR","NO 1&3, Jalan Wangsa Delima 12, Wangsa Link, Wangsa Maju, 53300 Kuala Lumpur",True,True,True,True,0.798,1.0,False,accept,0.982,
+sroie_train_092,total,83.00,83.00,True,True,False,True,0.236,1.0,False,review,0.954,cropped re-read returned '78.30'
+sroie_train_116,company,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True,True,True,True,0.856,0.491,False,review,0.946,
+sroie_train_116,date,11/01/2018,11/01/2018,True,True,True,True,0.995,0.491,False,accept,0.994,
+sroie_train_116,address,"NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.","NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",True,True,True,True,0.612,0.491,False,accept,0.983,
+sroie_train_116,total,116.28,116.28,True,True,True,True,0.708,0.491,False,accept,0.987,
+sroie_train_345,company,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True,True,True,True,0.709,1.0,False,review,0.899,
+sroie_train_345,date,03/09/2017,03/09/2017,True,True,True,False,0.772,1.0,False,accept,0.984,OCR text of the page does not contain this value
+sroie_train_345,address,"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.","Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",True,True,True,True,0.707,1.0,False,accept,0.976,
+sroie_train_345,total,29.59,29.59,True,True,True,True,0.497,1.0,False,accept,0.972,
+sroie_train_380,company,99 SPEED MART S/B,99 SPEED MART S/B,True,True,False,True,0.657,0.184,False,review,0.932,cropped re-read returned '99 SPEED MART'
+sroie_train_380,date,14-12-16,14-12-16,True,True,True,True,0.998,0.184,False,accept,0.995,
+sroie_train_380,address,"LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1320-TMN BATU","LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1320-TMN BATU",True,True,False,True,0.528,0.184,False,accept,0.981,cropped re-read returned '99 SPEED MART S/B (519537-X)'
+sroie_train_380,total,61.65,61.65,True,True,True,True,0.507,0.184,False,accept,0.987,
+sroie_train_360,company,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True,True,True,True,0.81,1.0,False,review,0.926,
+sroie_train_360,date,24/10/2017,24/10/2017,True,True,True,False,0.991,1.0,False,accept,0.984,OCR text of the page does not contain this value
+sroie_train_360,address,"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.","Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",True,True,True,True,0.776,1.0,False,accept,0.977,
+sroie_train_360,total,41.87,41.87,True,True,True,True,0.52,1.0,False,accept,0.978,
+sroie_train_414,company,KEDAI UHAT DAN RUNCIT CHONG HWA,Kedai Ubat Dan Runcit CHONG HWA,False,True,False,False,0.0,0.167,False,review,0.828,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_414,date,"OCT 3, 2016","Oct 3, 2016",True,True,False,False,0.0,0.167,False,accept,0.973,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_414,address,"3, JALAN PERDANA 5, TAMAN INDAH PERDANA, KEPONG, 52100 KL.","3, Jalan Perdana 5, Taman Indah Perdana, Kepong, 52100 KL.",True,True,False,False,0.0,0.167,False,review,0.945,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_414,total,RM33.90,RM33.90,True,False,False,False,0.0,0.167,False,review,0.834,second read returned 'RM31.98' | could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_265,company,BROADVIEW MARKETING SDN BHD,Broadview Marketing Sdn Bhd,True,True,True,True,0.854,1.0,False,review,0.942,
+sroie_train_265,date,15/05/2017,15/05/2017,True,True,True,True,0.995,1.0,False,accept,0.988,
+sroie_train_265,address,"NO. 9-G, JALAN DINAR D U3/D TAMAN SUBANG PERDANA, SEK,U3, 40150 SHAH ALAM,SELANGOR D.E.","No. 9-G, Jalan Dinar D U3/D Taman Subang Perdana, Sek.U3, 40150 Shah Alam, Selangor D.E.",True,True,False,False,0.532,1.0,False,review,0.935,"cropped re-read returned 'No. 9-G, Jalan Dinar D U3/D' | OCR text of the page does not contain this value"
+sroie_train_265,total,4.70,4.70,True,True,True,False,0.542,1.0,False,review,0.966,OCR text of the page does not contain this value
+sroie_train_069,company,99 SPEED MART S/B,99 SPEED MART S/B,True,True,False,True,0.558,0.223,False,review,0.92,cropped re-read returned '99 SPEED MART'
+sroie_train_069,date,20-02-18,20-02-18,True,True,True,True,0.999,0.223,False,accept,0.996,
+sroie_train_069,address,"LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1249-TMN PANDAN CAHAYA","LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1249-TMN PANDAN CAHAYA",True,True,True,True,0.786,0.223,False,accept,0.993,
+sroie_train_069,total,9.90,9.90,True,True,True,True,0.549,0.223,False,accept,0.991,
+sroie_train_519,company,ESJAY FUEL ENTERPRISE,Esjay Fuel Enterprise,True,True,True,True,0.783,1.0,False,review,0.937,
+sroie_train_519,date,30-06-2018,30-06-2018,True,True,True,True,0.999,1.0,False,accept,0.988,
+sroie_train_519,address,"LOT PTD 101051 JALAN PERMAS 10/10 81750 MASAI, JOHOR","BHPetrol Permas Jaya 2
+LOT PTD 101051
+Jalan Permas 10/10
+81750 Masai, Johor",False,True,False,True,0.578,1.0,False,review,0.963,cropped re-read returned 'BHPetrol Permas Jaya 2'
+sroie_train_519,total,50.00,RM 50.00,True,True,True,True,0.501,1.0,False,accept,0.978,
+sroie_train_008,company,PERNIAGAAN ZHENG HUI,PERNIAGAAN ZHENG HUI,True,True,True,False,0.578,1.0,False,review,0.848,OCR text of the page does not contain this value
+sroie_train_008,date,12/02/2018,12/02/2018,True,True,True,True,0.987,1.0,False,accept,0.991,
+sroie_train_008,address,NO.59 JALAN PERMAS 9/5 BANDAR BARU PERMAS JAYA 81760 JOHOR BAHRU,NO 59 JALAN PERMAS 9/5 BANDAR BARU PERMAS JAYA 81760 JOHOR BAHRU,True,True,False,True,0.576,1.0,False,accept,0.971,cropped re-read returned 'NO.59 JALAN PERMAS 9/5'
+sroie_train_008,total,112.45,112.46,False,True,False,True,0.396,1.0,False,accept,0.975,cropped re-read returned '100.10'
+sroie_train_349,company,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True,True,True,True,0.824,1.0,False,review,0.912,
+sroie_train_349,date,25/09/2017,25/09/2017,True,True,True,False,0.986,1.0,False,accept,0.988,OCR text of the page does not contain this value
+sroie_train_349,address,"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.","Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",True,True,True,True,0.793,1.0,False,accept,0.979,
+sroie_train_349,total,36.55,36.55,True,True,True,True,0.72,1.0,False,accept,0.979,
+sroie_train_526,company,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True,True,True,True,0.985,0.903,False,review,0.934,
+sroie_train_526,date,12 JUN 2018,12 Jun 2018,True,True,True,False,0.979,0.903,False,accept,0.989,OCR text of the page does not contain this value
+sroie_train_526,address,"12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR","12, Jalan Tampoi 7/4,Kawasan Perindustrian Tampoi,81200 Johor Bahru,Johor",True,True,True,False,0.678,0.903,False,accept,0.971,OCR text of the page does not contain this value
+sroie_train_526,total,RM7.70,RM7.70,True,True,True,True,0.584,0.903,False,accept,0.977,
+sroie_train_015,company,HOME MASTER HARDWARE & ELECTRICAL,HOME MASTER HARDWARE & ELECTRICAL,True,True,True,True,0.933,1.0,False,review,0.935,
+sroie_train_015,date,22/12/2017,22/12/2017,True,True,True,True,0.982,1.0,False,accept,0.988,
+sroie_train_015,address,"NO.113G & 115G, JALAN SETIA GEMBILANG U13/BG BANDAR SETIA ALAM, 40170 BANDAR SETIA ALAM, SELANGOR.","NO.113G & 115G, JALAN SETIA GEMBILANG U13/EG BANDAR SETIA ALAM, 40170 BANDAR SETIA ALAM, SELANGOR.",True,True,True,True,0.418,1.0,False,review,0.963,
+sroie_train_015,total,15.90,15.90,True,True,True,True,0.381,1.0,False,accept,0.977,
+sroie_train_539,company,GERBANG ALAF RESTAURANTS SDN BHD,Gerbang Alaf Restaurants Sdn Bhd,True,True,True,True,0.912,1.0,False,review,0.922,
+sroie_train_539,date,24/06/2018,24/06/2018,True,True,True,True,0.995,1.0,False,accept,0.99,
+sroie_train_539,address,"LEVEL 6, BANGUNAN TH, DAMANSARA UPTOWN3 NO.3, JALAN SS21/39, 47400 PETALING JAYA SELANGOR","Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39,47400 Petaling Jaya Selangor",True,True,True,False,0.465,1.0,False,review,0.959,OCR text of the page does not contain this value
+sroie_train_539,total,12.80,12.80,True,True,True,True,0.285,1.0,False,review,0.963,
+sroie_train_589,company,MYNEWS RETAIL SB,MYNEWS RETAIL SB,True,True,False,True,0.569,0.75,False,review,0.868,cropped re-read returned 'MYNEWS RETAIL SB(30'
+sroie_train_589,date,29/06/2018,29/06/2018,True,True,True,True,0.998,0.75,False,accept,0.993,
+sroie_train_589,address,"OASIS VILLAGE LOUNGE 2, GROUND FLOOR, OASIS VILLAGE,NO 2, JALAN PJU 1A/7A, OASIS SQUARE,OASIS DAMANSARA., 47301, PETALING JAYA,SELANGOR","LOUNGE 2, GROUND FLOOR, OASIS VILLAGE, NO 2, JALAN PJU 1A/7A, OASIS SQUARE, OASIS DAMANSARA,, 47301, PETALING JAYA, SELANGOR",False,True,True,True,0.509,0.75,False,accept,0.983,
+sroie_train_589,total,7.70,7.70,True,True,True,True,0.458,0.75,False,accept,0.983,
+sroie_train_282,company,RESTORAN SIAM VILLAGE,RESTORAN SIAM VILLAGE,True,True,True,True,0.919,1.0,False,review,0.946,
+sroie_train_282,date,27/04/2018,27/04/2018,True,True,True,True,0.991,1.0,False,accept,0.988,
+sroie_train_282,address,"NO.8,JALAN PERMAS 10/7, PERMAS JAYA, 81750 JOHOR BAHRU.","No. 8, Jalan Permas 10/7, Permas Jaya, 81750 Johor Bahru.",True,True,True,True,0.578,1.0,False,accept,0.976,
+sroie_train_282,total,275.90,275.90,True,True,True,True,0.583,1.0,False,accept,0.98,
+sroie_train_573,company,MR. D.I.Y. (KUCHAI) SDN BHD,MR. D.I.Y. (KUCHAI) SDN BHD,True,True,True,True,0.963,0.325,False,accept,0.971,
+sroie_train_573,date,30-06-18,30-06-18,True,True,True,True,0.998,0.325,False,accept,0.996,
+sroie_train_573,address,"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR","LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",True,True,True,True,0.733,0.325,False,accept,0.992,
+sroie_train_573,total,27.25,RM 27.25,True,True,True,True,0.43,0.325,False,accept,0.989,
+sroie_train_241,company,BEMED (SP) SDN. BHD.,BEMED (SP) SDN. BHD.,True,True,True,False,0.423,1.0,False,review,0.827,OCR text of the page does not contain this value
+sroie_train_241,date,25/FEB/2017,26/Feb/2017,False,True,False,False,0.0,1.0,False,review,0.957,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_241,address,"NO.49, JALAN DINAR G U3/G, SUBANG PERDANA, 40150 SHAH ALAM, SELANGOR D.E.","No.49, Jalan Dinar G U3/G, Subang Perdana, 40150 Shah Alam, Selangor D.E.",True,True,True,False,0.391,1.0,False,review,0.943,OCR text of the page does not contain this value
+sroie_train_241,total,217.00,217.00,True,True,False,False,0.441,1.0,False,review,0.958,cropped re-read returned '281.00' | OCR text of the page does not contain this value
+sroie_train_317,company,WESTERN EASTERN ST TIONERY SDN. BHD,WESTERN 'EASTERN' STATIONERY SDN. BHD,False,True,True,True,0.663,0.9,False,review,0.935,
+sroie_train_317,date,16-04-2018,16-04-2018,True,True,True,True,0.994,0.9,False,accept,0.989,
+sroie_train_317,address,"42-46, JLN SULTAN AZLAN SHAH 51200 KUALA LUMPUR","42-46, JLN SULTAN AZLAN SHAH 51200 KUALA LUMPUR",True,True,True,True,0.693,0.9,False,accept,0.981,
+sroie_train_317,total,RM5.00,RM5.00,True,True,False,False,0.0,0.9,False,review,0.913,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_014,company,ASIA MART,ASIA MART,True,True,True,True,0.984,1.0,False,review,0.938,
+sroie_train_014,date,22/12/2017,22/12/2017,True,True,False,False,0.0,1.0,False,review,0.921,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_014,address,"NO.23 BATU 10, TAMAN SENTOSA, JALAN KAPAR, 42200 KLANG, SELANGOR.","NO.23 BATU 10, TAMAN SENTOSA, JALAN KAPAR, 42200 KLANG, SELANGOR.",True,True,True,False,0.891,1.0,False,accept,0.971,OCR text of the page does not contain this value
+sroie_train_014,total,32.70,32.70,True,True,True,True,0.441,1.0,False,accept,0.978,
+sroie_train_487,company,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True,True,True,True,0.922,1.0,False,review,0.939,
+sroie_train_487,date,18/09/2017,18/09/2017,True,True,True,False,0.984,1.0,False,accept,0.989,OCR text of the page does not contain this value
+sroie_train_487,address,"NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM","NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",True,True,True,False,0.569,1.0,False,accept,0.975,OCR text of the page does not contain this value
+sroie_train_487,total,12.40,12.40,True,True,True,True,0.469,1.0,False,accept,0.978,
+sroie_train_497,company,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True,True,True,True,0.879,1.0,False,review,0.918,
+sroie_train_497,date,08/07/2017,08/07/2017,True,True,True,True,0.998,1.0,False,accept,0.99,
+sroie_train_497,address,"NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM","NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",True,True,True,True,0.768,1.0,False,accept,0.978,
+sroie_train_497,total,8.70,8.70,True,True,True,True,0.219,1.0,False,review,0.96,
+sroie_train_168,company,KING'S CONFECTIONERY S/B,KING'S CONFECTIONERY,False,False,False,True,0.486,0.32,False,review,0.81,"second read returned ""KING'S CONFECTIONERY S/B"" | cropped re-read returned ""KING'S CONFECTIONERY S/B 2"""
+sroie_train_168,date,11/03/18,11/03/18,True,True,False,True,0.0,0.32,False,review,0.968,could not find the value on the page (value not found by OCR)
+sroie_train_168,address,"NO.41, JALAN SERI BINTANG 2 TAMAN SRI BINTANG, 52100 KUALA LUMPUR.","NO.41, JALAN SERI BINTANG 2 TAMAN SRI BINTANG, 52100 KUALA LUMPUR.",True,True,True,True,0.49,0.32,False,accept,0.982,
+sroie_train_168,total,25.15,25.15,True,True,True,True,0.614,0.32,False,accept,0.991,
+sroie_train_302,company,AEON CO. (M) BHD,AEON CO. (M) BHD,True,True,True,True,0.649,0.767,False,review,0.928,
+sroie_train_302,date,22/04/2018,22/04/2018,True,True,True,True,0.999,0.767,False,accept,0.991,
+sroie_train_302,address,"3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR","3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",True,True,False,True,0.539,0.767,False,review,0.957,cropped re-read returned 'AEON CO. (M) BHD (126926-H)'
+sroie_train_302,total,98.35,98.35,True,True,True,False,0.503,0.767,False,accept,0.978,OCR text of the page does not contain this value
+sroie_train_483,company,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True,True,True,True,0.927,1.0,False,review,0.934,
+sroie_train_483,date,07/11/2017,07/11/2017,True,True,True,True,0.977,1.0,False,accept,0.988,
+sroie_train_483,address,"NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM","NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",True,True,True,True,0.686,1.0,False,accept,0.973,
+sroie_train_483,total,2.00,2.00,True,True,True,True,0.507,1.0,False,accept,0.98,
+sroie_train_421,company,GUARDIAN HEALTH AND BEAUTY SDN BHD,Guardian Health And Beauty Sdn Bhd,True,True,False,False,0.0,0.543,False,review,0.795,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_421,date,24/05/18,24/05/18,True,True,False,False,0.902,0.543,False,accept,0.986,cropped re-read returned 'UNCLEAR' | OCR text of the page does not contain this value
+sroie_train_421,address,NO 15 JALAN BANDAR RAWANG 10 BANDAR BARU RAWANG,No 15 Jalan Bandar Kawang 10 Bandar Baru Kawang,True,True,False,True,0.411,0.543,False,accept,0.974,cropped re-read returned 'UNCLEAR'
+sroie_train_421,total,4.50,4.50,True,True,True,True,0.498,0.543,False,accept,0.983,
+sroie_train_404,company,ANEKA INTERTRADE MARKETING SDN BHD,Aneka Intertrade Marketing Sdn Bhd,True,True,False,False,0.0,0.26,False,review,0.805,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_404,date,19/05/16,19/05/16,True,True,False,False,0.0,0.26,False,review,0.97,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_404,address,"LOT NO2, JALAN UTARID U5/13, SEKSYEN U5, 40150 SNAH ALAM, SELANGOR DARUL EHSAN, MALAYSIA","Lot No2, Jalan Utarid U5/13, Seksyen U5, 40150 Shah Alam, Selangor Darul Ehsan, Malaysia",True,True,False,False,0.0,0.26,False,review,0.95,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_404,total,6.85,6.85,True,True,False,False,0.0,0.26,False,review,0.956,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_492,company,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True,True,True,True,0.691,1.0,False,review,0.918,
+sroie_train_492,date,21/03/2017,21/03/2017,True,True,True,False,0.985,1.0,False,accept,0.989,OCR text of the page does not contain this value
+sroie_train_492,address,"NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM","NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",True,True,True,True,0.503,1.0,False,accept,0.977,
+sroie_train_492,total,10.00,10.00,True,True,True,True,0.557,1.0,False,accept,0.98,
+F006_clean,company,Green Grocers,Green Grocers,True,True,False,True,0.458,0.352,False,review,0.901,cropped re-read returned 'UNCLEAR'
+F006_clean,date,14/12/2026,14/12/2026,True,True,True,True,0.985,0.352,False,accept,0.994,
+F006_clean,address,"Miyapur, Hyderabad, Telangana","Miyapur, Hyderabad, Telangana",True,True,False,True,0.712,0.352,False,accept,0.976,cropped re-read returned 'UNCLEAR'
+F006_clean,total,352.56,Rs. 352.56,True,True,False,True,0.492,0.352,False,accept,0.981,"cropped re-read returned 'Address: Miyapur, Hyderabad, Telangana'"
+F006_blurred,company,Green Grocers,Green Grocers,True,True,True,True,0.484,0.012,False,review,0.956,
+F006_blurred,date,14/12/2026,14/12/2026,True,True,True,True,0.832,0.012,False,accept,0.994,
+F006_blurred,address,"Miyapur, Hyderabad, Telangana","Miyapur, Hyderabad, Telangana",True,True,False,True,0.74,0.012,False,accept,0.983,cropped re-read returned 'UNCLEAR'
+F006_blurred,total,352.56,Rs. 352.56,True,True,False,True,0.62,0.012,False,accept,0.988,"cropped re-read returned 'Address: Miyapur, Hyderabad, Telangana'"
+F006_skewed,company,Green Grocers,Green Grocers,True,True,True,True,0.722,0.186,False,review,0.96,
+F006_skewed,date,14/12/2026,14/12/2026,True,True,True,False,0.984,0.186,False,accept,0.993,OCR text of the page does not contain this value
+F006_skewed,address,"Miyapur, Hyderabad, Telangana","Miyapur, Hyderabad, Telangana",True,True,False,True,0.465,0.186,False,accept,0.973,cropped re-read returned 'UNCLEAR'
+F006_skewed,total,352.56,Rs. 352.56,True,True,True,True,0.483,0.186,False,accept,0.99,
+F006_photocopied,company,Green Grocers,Green Grocers,True,True,True,True,0.603,0.541,False,review,0.938,
+F006_photocopied,date,14/12/2026,14/12/2026,True,True,True,True,0.988,0.541,False,accept,0.992,
+F006_photocopied,address,"Miyapur, Hyderabad, Telangana","Miyapur, Hyderabad, Telangana",True,True,False,True,0.723,0.541,False,accept,0.972,cropped re-read returned 'UNCLEAR'
+F006_photocopied,total,352.56,Rs. 352.56,True,True,False,True,0.517,0.541,False,accept,0.978,"cropped re-read returned 'Address: Miyapur, Hyderabad, Telangana'"
+F006_handwritten,company,Green Grocers,Green Grocers,True,True,False,False,0.567,0.381,False,review,0.88,cropped re-read returned 'UNCLEAR' | OCR text of the page does not contain this value
+F006_handwritten,date,14/12/2026,14/12/2026,True,True,True,False,0.973,0.381,False,accept,0.991,OCR text of the page does not contain this value
+F006_handwritten,address,"Miyapur, Hyderabad, Telangana","Miyapur, Hyderabad, Telangana",True,True,True,False,0.449,0.381,False,accept,0.973,OCR text of the page does not contain this value
+F006_handwritten,total,352.56,352.56,True,True,False,False,0.0,0.381,False,review,0.955,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+F006_hidden,company,Green Grocers,Green Grocers,True,True,False,True,0.458,0.367,False,review,0.9,cropped re-read returned 'UNCLEAR'
+F006_hidden,date,14/12/2026,14/12/2026,True,True,True,True,0.985,0.367,False,accept,0.994,
+F006_hidden,address,"Miyapur, Hyderabad, Telangana","Miyapur, Hyderabad, Telangana",True,True,False,True,0.712,0.367,False,accept,0.976,cropped re-read returned 'UNCLEAR'
+F006_hidden,total,352.56,Rs. 352.56,True,True,False,True,0.492,0.367,False,accept,0.981,"cropped re-read returned 'Address: Miyapur, Hyderabad, Telangana'"
+F007_clean,company,Smart Electronics,Smart Electronics,True,True,False,True,0.67,0.366,False,review,0.922,cropped re-read returned 'UNCLEAR'
+F007_clean,date,03/12/2026,03/12/2026,True,True,True,True,0.961,0.366,False,accept,0.994,
+F007_clean,address,"Begumpet, Hyderabad, Telangana","Begumpet, Hyderabad, Telangana",True,True,False,True,0.827,0.366,False,accept,0.985,cropped re-read returned 'UNCLEAR'
+F007_clean,total,1249.46,Rs. 1249.46,True,True,False,True,0.447,0.366,False,accept,0.978,"cropped re-read returned 'Address: Begumpet, Hyderabad, Telangana'"
+F007_blurred,company,Smart Electronics,Smart Electronics,True,True,False,True,0.57,0.013,False,review,0.934,cropped re-read returned 'UNCLEAR'
+F007_blurred,date,03/12/2026,03/12/2026,True,True,True,True,0.719,0.013,False,accept,0.994,
+F007_blurred,address,"Begumpet, Hyderabad, Telangana","Begumpet, Hyderabad, Telangana",True,True,False,True,0.889,0.013,False,accept,0.99,cropped re-read returned 'UNCLEAR'
+F007_blurred,total,1249.46,Rs. 1249.46,True,True,False,True,0.56,0.013,False,accept,0.986,"cropped re-read returned 'Address: Begumpet, Hyderabad, Telangana'"
+F007_skewed,company,Smart Electronics,Smart Electronics,True,True,True,True,0.743,0.194,False,review,0.951,
+F007_skewed,date,03/12/2026,03/12/2026,True,True,True,False,0.968,0.194,False,accept,0.994,OCR text of the page does not contain this value
+F007_skewed,address,"Begumpet, Hyderabad, Telangana","Begumpet, Hyderabad, Telangana",True,True,False,True,0.53,0.194,False,accept,0.981,cropped re-read returned 'UNCLEAR'
+F007_skewed,total,1249.46,Rs. 1249.46,True,True,True,True,0.49,0.194,False,accept,0.986,
+F007_photocopied,company,Smart Electronics,Smart Electronics,True,True,False,True,0.524,0.563,False,review,0.89,cropped re-read returned 'UNCLEAR'
+F007_photocopied,date,03/12/2026,03/12/2026,True,True,True,True,0.968,0.563,False,accept,0.993,
+F007_photocopied,address,"Begumpet, Hyderabad, Telangana","Begumpet, Hyderabad, Telangana",True,True,False,True,0.819,0.563,False,accept,0.982,cropped re-read returned 'UNCLEAR'
+F007_photocopied,total,1249.46,Rs. 1249.46,True,True,False,True,0.439,0.563,False,accept,0.974,"cropped re-read returned 'Address: Begumpet, Hyderabad, Telangana'"
+F007_handwritten,company,Smart Electronics,Smart Electronics,True,True,True,True,0.827,0.407,False,review,0.947,
+F007_handwritten,date,03/12/2026,03/12/2026,True,True,True,True,0.829,0.407,False,accept,0.993,
+F007_handwritten,address,"Begumpet, Hyderabad, Telangana","Begumpet, Hyderabad, Telangana",True,True,False,False,0.462,0.407,False,review,0.969,cropped re-read returned 'UNCLEAR' | OCR text of the page does not contain this value
+F007_handwritten,total,1249.46,1249.46,True,True,True,False,0.861,0.407,False,accept,0.987,OCR text of the page does not contain this value
+F007_hidden,company,Smart Electronics,Smart Electronics,True,True,False,True,0.67,0.382,False,review,0.921,cropped re-read returned 'UNCLEAR'
+F007_hidden,date,03/12/2026,03/12/2026,True,True,True,True,0.961,0.382,False,accept,0.994,
+F007_hidden,address,"Begumpet, Hyderabad, Telangana","Begumpet, Hyderabad, Telangana",True,True,False,True,0.827,0.382,False,accept,0.985,cropped re-read returned 'UNCLEAR'
+F007_hidden,total,1249.46,Rs. 1249.46,True,True,False,True,0.447,0.382,False,accept,0.978,"cropped re-read returned 'Address: Begumpet, Hyderabad, Telangana'"
+F011_clean,company,Blue Sky Hotels,Blue Sky Hotels,True,True,True,True,0.677,0.362,False,review,0.94,
+F011_clean,date,14/12/2026,14/12/2026,True,True,True,True,0.985,0.362,False,accept,0.994,
+F011_clean,address,"Madhapur, Hyderabad, Telangana","Madhapur, Hyderabad, Telangana",True,True,False,True,0.801,0.362,False,accept,0.984,cropped re-read returned 'UNCLEAR'
+F011_clean,total,1258.11,Rs. 1258.11,True,True,False,True,0.488,0.362,False,accept,0.984,"cropped re-read returned 'Address: Madhapur, Hyderabad, Telangana'"
+F011_blurred,company,Blue Sky Hotels,Blue Sky Hotels,True,True,True,True,0.616,0.013,False,review,0.947,
+F011_blurred,date,14/12/2026,14/12/2026,True,True,True,True,0.832,0.013,False,accept,0.994,
+F011_blurred,address,"Madhapur, Hyderabad, Telangana","Madhapur, Hyderabad, Telangana",True,True,False,True,0.895,0.013,False,accept,0.988,cropped re-read returned 'UNCLEAR'
+F011_blurred,total,1258.11,Rs. 1258.11,True,True,False,True,0.578,0.013,False,accept,0.988,"cropped re-read returned 'Address: Madhapur, Hyderabad, Telangana'"
+F011_skewed,company,Blue Sky Hotels,Blue Sky Hotels,True,True,True,True,0.879,0.191,False,review,0.955,
+F011_skewed,date,14/12/2026,14/12/2026,True,True,True,False,0.984,0.191,False,accept,0.99,OCR text of the page does not contain this value
+F011_skewed,address,"Madhapur, Hyderabad, Telangana","Madhapur, Hyderabad, Telangana",True,True,False,True,0.599,0.191,False,accept,0.982,cropped re-read returned 'UNCLEAR'
+F011_skewed,total,1258.11,1258.11,True,True,True,True,0.646,0.191,False,accept,0.988,
+F011_photocopied,company,Blue Sky Hotels,Blue Sky Hotels,True,True,True,True,0.719,0.552,False,review,0.936,
+F011_photocopied,date,14/12/2026,14/12/2026,True,True,True,True,0.988,0.552,False,accept,0.993,
+F011_photocopied,address,"Madhapur, Hyderabad, Telangana","Madhapur, Hyderabad, Telangana",True,True,False,True,0.826,0.552,False,accept,0.982,cropped re-read returned 'UNCLEAR'
+F011_photocopied,total,1258.11,Rs. 1258.11,True,True,False,True,0.468,0.552,False,accept,0.982,"cropped re-read returned 'Address: Madhapur, Hyderabad, Telangana'"
+F011_handwritten,company,Blue Sky Hotels,Blue Sky Hotels,True,True,True,False,0.675,0.41,False,review,0.895,OCR text of the page does not contain this value
+F011_handwritten,date,14/12/2026,14/12/2026,True,True,True,True,0.934,0.41,False,accept,0.993,
+F011_handwritten,address,"Madhapur, Hyderabad, Telangana","Madhapur, Hyderabad, Telangana",True,True,True,False,0.453,0.41,False,review,0.961,OCR text of the page does not contain this value
+F011_handwritten,total,1258.11,1258.11,True,True,True,True,0.77,0.41,False,accept,0.988,
+F011_hidden,company,Blue Sky Hotels,Blue Sky Hotels,True,True,True,True,0.677,0.378,False,review,0.94,
+F011_hidden,date,14/12/2026,14/12/2026,True,True,True,True,0.985,0.378,False,accept,0.994,
+F011_hidden,address,"Madhapur, Hyderabad, Telangana","Madhapur, Hyderabad, Telangana",True,True,False,True,0.801,0.378,False,accept,0.983,cropped re-read returned 'UNCLEAR'
+F011_hidden,total,1258.11,1258.11,True,True,False,True,0.488,0.378,False,accept,0.984,"cropped re-read returned 'Address: Madhapur, Hyderabad, Telangana'"
+F013_clean,company,Golden Bakery,Golden Bakery,True,True,True,True,0.58,0.366,False,review,0.959,
+F013_clean,date,01/12/2026,01/12/2026,True,True,True,True,0.982,0.366,False,accept,0.994,
+F013_clean,address,"Gachibowli, Hyderabad, Telangana","Gachibowli, Hyderabad, Telangana",True,True,False,True,0.823,0.366,False,accept,0.986,cropped re-read returned 'UNCLEAR'
+F013_clean,total,3842.28,Rs. 3842.28,True,True,True,True,0.402,0.366,False,accept,0.988,
+F013_blurred,company,Golden Bakery,Golden Bakery,True,True,False,True,0.458,0.013,False,review,0.95,cropped re-read returned 'UNCLEAR'
+F013_blurred,date,01/12/2026,01/12/2026,True,True,True,True,0.895,0.013,False,accept,0.995,
+F013_blurred,address,"Gachibowli, Hyderabad, Telangana","Gachibowli, Hyderabad, Telangana",True,True,False,True,0.836,0.013,False,accept,0.99,cropped re-read returned 'UNCLEAR'
+F013_blurred,total,3842.28,Rs. 3842.28,True,True,False,True,0.445,0.013,False,accept,0.987,"cropped re-read returned 'Address: Gachibowli, Hyderabad, Telangana'"
+F013_skewed,company,Golden Bakery,Golden Bakery,True,True,True,True,0.805,0.193,False,accept,0.974,
+F013_skewed,date,01/12/2026,01/12/2026,True,True,True,False,0.984,0.193,False,accept,0.992,OCR text of the page does not contain this value
+F013_skewed,address,"Gachibowli, Hyderabad, Telangana","Gachibowli, Hyderabad, Telangana",True,True,False,True,0.439,0.193,False,accept,0.982,cropped re-read returned 'UNCLEAR'
+F013_skewed,total,3842.28,Rs. 3842.28,True,True,True,True,0.472,0.193,False,accept,0.991,
+F013_photocopied,company,Golden Bakery,Golden Bakery,True,True,True,True,0.63,0.562,False,review,0.953,
+F013_photocopied,date,01/12/2026,01/12/2026,True,True,True,True,0.985,0.562,False,accept,0.993,
+F013_photocopied,address,"Gachibowli, Hyderabad, Telangana","Gachibowli, Hyderabad, Telangana",True,True,False,True,0.733,0.562,False,accept,0.98,cropped re-read returned 'UNCLEAR'
+F013_photocopied,total,3842.28,Rs. 3842.28,True,True,True,True,0.41,0.562,False,accept,0.985,
+F013_handwritten,company,Golden Bakery,Golden Bakery,True,True,False,False,0.587,0.406,False,review,0.894,cropped re-read returned 'UNCLEAR' | OCR text of the page does not contain this value
+F013_handwritten,date,01/12/2026,01/12/2026,True,True,True,False,0.971,0.406,False,accept,0.989,OCR text of the page does not contain this value
+F013_handwritten,address,"Gachibowli, Hyderabad, Telangana","Gachibowli, Hyderabad, Telangana",True,True,False,False,0.526,0.406,False,review,0.965,cropped re-read returned 'UNCLEAR' | OCR text of the page does not contain this value
+F013_handwritten,total,3842.28,3842.28,True,True,True,False,0.773,0.406,False,accept,0.986,OCR text of the page does not contain this value
+F013_hidden,company,Golden Bakery,Golden Bakery,True,True,True,True,0.58,0.382,False,review,0.959,
+F013_hidden,date,01/12/2026,01/12/2026,True,True,True,True,0.982,0.382,False,accept,0.994,
+F013_hidden,address,"Gachibowli, Hyderabad, Telangana","Gachibowli, Hyderabad, Telangana",True,True,False,True,0.823,0.382,False,accept,0.985,cropped re-read returned 'UNCLEAR'
+F013_hidden,total,3842.28,Rs. 3842.28,True,True,True,True,0.402,0.382,False,accept,0.988,
+F015_clean,company,Prime Services,Prime Services,True,True,True,True,0.32,0.357,False,review,0.917,
+F015_clean,date,11/12/2026,11/12/2026,True,True,True,True,0.941,0.357,False,accept,0.993,
+F015_clean,address,"Kondapur, Hyderabad, Telangana","Kondapur, Hyderabad, Telangana",True,True,False,True,0.763,0.357,False,accept,0.983,cropped re-read returned 'UNCLEAR'
+F015_clean,total,1533.78,1533.78,True,True,False,True,0.438,0.357,False,accept,0.983,"cropped re-read returned 'Address: Kondapur, Hyderabad, Telangana'"
+F015_blurred,company,Prime Services,Prime Services,True,True,True,True,0.573,0.013,False,review,0.945,
+F015_blurred,date,11/12/2026,11/12/2026,True,True,True,True,0.802,0.013,False,accept,0.994,
+F015_blurred,address,"Kondapur, Hyderabad, Telangana","Kondapur, Hyderabad, Telangana",True,True,False,True,0.832,0.013,False,accept,0.987,cropped re-read returned 'UNCLEAR'
+F015_blurred,total,1533.78,1533.78,True,True,False,True,0.55,0.013,False,accept,0.987,"cropped re-read returned 'Address: Kondapur, Hyderabad, Telangana'"
+F015_skewed,company,Prime Services,Prime Services,True,True,True,True,0.812,0.188,False,review,0.952,
+F015_skewed,date,11/12/2026,11/12/2026,True,True,True,False,0.974,0.188,False,accept,0.99,OCR text of the page does not contain this value
+F015_skewed,address,"Kondapur, Hyderabad, Telangana","Kondapur, Hyderabad, Telangana",True,True,False,True,0.633,0.188,False,accept,0.983,cropped re-read returned 'UNCLEAR'
+F015_skewed,total,1533.78,Rs. 1533.78,True,True,True,True,0.561,0.188,False,accept,0.987,
+F015_photocopied,company,Prime Services,Prime Services,True,True,True,True,0.563,0.548,False,review,0.926,
+F015_photocopied,date,11/12/2026,11/12/2026,True,True,True,True,0.948,0.548,False,accept,0.993,
+F015_photocopied,address,"Kondapur, Hyderabad, Telangana","Kondapur, Hyderabad, Telangana",True,True,False,True,0.832,0.548,False,accept,0.982,cropped re-read returned 'UNCLEAR'
+F015_photocopied,total,1533.78,Rs. 1533.78,True,True,False,True,0.435,0.548,False,accept,0.981,"cropped re-read returned 'Address: Kondapur, Hyderabad, Telangana'"
+F015_handwritten,company,Prime Services,Prime Services,True,True,False,False,0.0,0.398,False,review,0.808,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+F015_handwritten,date,11/12/2026,11/12/2026,True,True,False,False,0.0,0.398,False,review,0.969,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+F015_handwritten,address,"Kondapur, Hyderabad, Telangana","Kondapur, Hyderabad, Telangana",True,True,False,False,0.671,0.398,False,review,0.967,cropped re-read returned 'UNCLEAR' | OCR text of the page does not contain this value
+F015_handwritten,total,1533.78,1533.78,True,True,False,False,0.0,0.398,False,review,0.953,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+F015_hidden,company,Prime Services,Prime Services,True,True,True,True,0.32,0.372,False,review,0.916,
+F015_hidden,date,11/12/2026,11/12/2026,True,True,True,True,0.941,0.372,False,accept,0.993,
+F015_hidden,address,"Kondapur, Hyderabad, Telangana","Kondapur, Hyderabad, Telangana",True,True,False,True,0.763,0.372,False,accept,0.983,cropped re-read returned 'UNCLEAR'
+F015_hidden,total,1533.78,1533.78,True,True,False,True,0.438,0.372,False,accept,0.983,"cropped re-read returned 'Address: Kondapur, Hyderabad, Telangana'"
+F020_clean,company,Urban Retail,Urban Retail,True,True,False,True,0.646,0.36,False,review,0.941,cropped re-read returned 'UNCLEAR'
+F020_clean,date,26/12/2026,26/12/2026,True,True,True,True,0.973,0.36,False,accept,0.994,
+F020_clean,address,"Banjara Hills, Hyderabad, Telangana","Banjara Hills, Hyderabad, Telangana",True,True,False,True,0.864,0.36,False,accept,0.986,cropped re-read returned 'UNCLEAR'
+F020_clean,total,408.56,Rs. 408.56,True,True,False,True,0.53,0.36,False,accept,0.983,"cropped re-read returned 'Address: Banjara Hills, Hyderabad, Telangana'"
+F020_blurred,company,Urban Retail,Urban Retail,True,True,True,True,0.49,0.013,False,review,0.969,
+F020_blurred,date,26/12/2026,26/12/2026,True,True,True,True,0.747,0.013,False,accept,0.995,
+F020_blurred,address,"Banjara Hills, Hyderabad, Telangana","Banjara Hills, Hyderabad, Telangana",True,True,False,True,0.847,0.013,False,accept,0.991,cropped re-read returned 'UNCLEAR'
+F020_blurred,total,408.56,Rs. 408.56,True,True,False,True,0.589,0.013,False,accept,0.989,"cropped re-read returned 'Address: Banjara Hills, Hyderabad, Telangana'"
+F020_skewed,company,Urban Retail,Urban Retail,True,True,True,True,0.467,0.19,False,review,0.962,
+F020_skewed,date,26/12/2026,26/12/2026,True,True,True,False,0.98,0.19,False,accept,0.992,OCR text of the page does not contain this value
+F020_skewed,address,"Banjara Hills, Hyderabad, Telangana","Banjara Hills, Hyderabad, Telangana",True,True,False,True,0.665,0.19,False,accept,0.986,cropped re-read returned 'UNCLEAR'
+F020_skewed,total,408.56,Rs. 408.56,True,True,True,True,0.386,0.19,False,accept,0.99,
+F020_photocopied,company,Urban Retail,Urban Retail,True,True,False,True,0.529,0.551,False,review,0.919,cropped re-read returned 'UNCLEAR'
+F020_photocopied,date,26/12/2026,26/12/2026,True,True,True,True,0.978,0.551,False,accept,0.993,
+F020_photocopied,address,"Banjara Hills, Hyderabad, Telangana","Banjara Hills, Hyderabad, Telangana",True,True,False,True,0.876,0.551,False,accept,0.984,cropped re-read returned 'UNCLEAR'
+F020_photocopied,total,408.56,Rs. 408.56,True,True,False,True,0.54,0.551,False,accept,0.98,"cropped re-read returned 'Address: Banjara Hills, Hyderabad, Telangana'"
+F020_handwritten,company,Urban Retail,Urban Retail,True,True,True,False,0.462,0.402,False,review,0.921,OCR text of the page does not contain this value
+F020_handwritten,date,26/12/2026,26/12/2026,True,True,True,True,0.904,0.402,False,accept,0.993,
+F020_handwritten,address,"Banjara Hills, Hyderabad, Telangana","Banjara Hills, Hyderabad, Telangana",True,True,False,True,0.483,0.402,False,accept,0.978,cropped re-read returned 'UNCLEAR'
+F020_handwritten,total,408.56,408.56,True,True,True,False,0.729,0.402,False,accept,0.985,OCR text of the page does not contain this value
+F020_hidden,company,Urban Retail,Urban Retail,True,True,False,True,0.646,0.376,False,review,0.94,cropped re-read returned 'UNCLEAR'
+F020_hidden,date,26/12/2026,26/12/2026,True,True,True,True,0.973,0.376,False,accept,0.994,
+F020_hidden,address,"Banjara Hills, Hyderabad, Telangana","Banjara Hills, Hyderabad, Telangana",True,True,False,True,0.864,0.376,False,accept,0.986,cropped re-read returned 'UNCLEAR'
+F020_hidden,total,408.56,Rs. 408.56,True,True,False,True,0.53,0.376,False,accept,0.983,"cropped re-read returned 'Address: Banjara Hills, Hyderabad, Telangana'"
+F023_clean,company,City Electronics,City Electronics,True,True,True,True,0.638,0.36,False,review,0.949,
+F023_clean,date,10/12/2026,10/12/2026,True,True,True,True,0.977,0.36,False,accept,0.994,
+F023_clean,address,"Gachibowli, Hyderabad, Telangana","Gachibowli, Hyderabad, Telangana",True,True,False,True,0.823,0.36,False,accept,0.979,cropped re-read returned 'UNCLEAR'
+F023_clean,total,4181.14,Rs. 4181.14,True,True,False,True,0.364,0.36,False,accept,0.978,"cropped re-read returned 'Address: Gachibowli, Hyderabad, Telangana'"
+F023_blurred,company,City Electronics,City Electronics,True,True,True,True,0.547,0.013,False,review,0.959,
+F023_blurred,date,10/12/2026,10/12/2026,True,True,True,True,0.86,0.013,False,accept,0.995,
+F023_blurred,address,"Gachibowli, Hyderabad, Telangana","Gachibowli, Hyderabad, Telangana",True,True,False,True,0.836,0.013,False,accept,0.985,cropped re-read returned 'UNCLEAR'
+F023_blurred,total,4181.14,Rs. 4181.14,True,True,False,True,0.511,0.013,False,accept,0.987,"cropped re-read returned 'Address: Gachibowli, Hyderabad, Telangana'"
+F023_skewed,company,City Electronics,City Electronics,True,True,True,True,0.83,0.191,False,review,0.965,
+F023_skewed,date,10/12/2026,10/12/2026,True,True,True,True,0.979,0.191,False,accept,0.994,
+F023_skewed,address,"Gachibowli, Hyderabad, Telangana","Gachibowli, Hyderabad, Telangana",True,True,False,True,0.439,0.191,False,accept,0.972,cropped re-read returned 'UNCLEAR'
+F023_skewed,total,4181.14,Rs. 4181.14,True,True,True,False,0.511,0.191,False,accept,0.987,OCR text of the page does not contain this value
+F023_photocopied,company,City Electronics,City Electronics,True,True,True,True,0.647,0.552,False,review,0.94,
+F023_photocopied,date,10/12/2026,10/12/2026,True,True,True,True,0.976,0.552,False,accept,0.992,
+F023_photocopied,address,"Gachibowli, Hyderabad, Telangana","Gachibowli, Hyderabad, Telangana",True,True,False,True,0.733,0.552,False,accept,0.972,cropped re-read returned 'UNCLEAR'
+F023_photocopied,total,4181.14,Rs. 4181.14,True,True,True,True,0.372,0.552,False,accept,0.985,
+F023_handwritten,company,City Electronics,City Electronics,True,True,True,False,0.557,0.394,False,review,0.923,OCR text of the page does not contain this value
+F023_handwritten,date,10/12/2026,10/12/2026,True,True,True,True,0.934,0.394,False,accept,0.993,
+F023_handwritten,address,"Gachibowli, Hyderabad, Telangana","Gachibowli, Hyderabad, Telangana",True,True,True,False,0.696,0.394,False,accept,0.979,OCR text of the page does not contain this value
+F023_handwritten,total,4181.14,4181.14,True,True,False,False,0.0,0.394,False,review,0.954,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+F023_hidden,company,City Electronics,City Electronics,True,True,True,True,0.638,0.375,False,review,0.948,
+F023_hidden,date,10/12/2026,10/12/2026,True,True,True,True,0.977,0.375,False,accept,0.993,
+F023_hidden,address,"Gachibowli, Hyderabad, Telangana","Gachibowli, Hyderabad, Telangana",True,True,False,True,0.823,0.375,False,accept,0.978,cropped re-read returned 'UNCLEAR'
+F023_hidden,total,4181.14,Rs. 4181.14,True,True,False,True,0.364,0.375,False,accept,0.978,"cropped re-read returned 'Address: Gachibowli, Hyderabad, Telangana'"
+F027_clean,company,Green Valley,Green Valley,True,True,True,True,0.516,0.357,False,review,0.925,
+F027_clean,date,22/12/2026,22/12/2026,True,True,True,True,0.989,0.357,False,accept,0.995,
+F027_clean,address,"Begumpet, Hyderabad, Telangana","Begumpet, Hyderabad, Telangana",True,True,False,True,0.827,0.357,False,accept,0.985,cropped re-read returned 'UNCLEAR'
+F027_clean,total,1293.91,Rs. 1293.91,True,True,False,True,0.46,0.357,False,accept,0.979,"cropped re-read returned 'Address: Begumpet, Hyderabad, Telangana'"
+F027_blurred,company,Green Valley,Green Valley,True,True,False,True,0.455,0.013,False,review,0.924,cropped re-read returned 'UNCLEAR'
+F027_blurred,date,22/12/2026,22/12/2026,True,True,True,True,0.861,0.013,False,accept,0.995,
+F027_blurred,address,"Begumpet, Hyderabad, Telangana","Begumpet, Hyderabad, Telangana",True,True,False,True,0.889,0.013,False,accept,0.99,cropped re-read returned 'UNCLEAR'
+F027_blurred,total,1293.91,Rs. 1293.91,True,True,False,True,0.558,0.013,False,accept,0.986,"cropped re-read returned 'Address: Begumpet, Hyderabad, Telangana'"
+F027_skewed,company,Green Valley,Green Valley,True,True,True,True,0.575,0.189,False,review,0.94,
+F027_skewed,date,22/12/2026,22/12/2026,True,True,True,False,0.989,0.189,False,accept,0.994,OCR text of the page does not contain this value
+F027_skewed,address,"Begumpet, Hyderabad, Telangana","Begumpet, Hyderabad, Telangana",True,True,False,True,0.53,0.189,False,accept,0.981,cropped re-read returned 'UNCLEAR'
+F027_skewed,total,1293.91,Rs. 1293.91,True,True,True,True,0.525,0.189,False,accept,0.987,
+F027_photocopied,company,Green Valley,Green Valley,True,True,True,True,0.441,0.55,False,review,0.903,
+F027_photocopied,date,22/12/2026,22/12/2026,True,True,True,True,0.989,0.55,False,accept,0.993,
+F027_photocopied,address,"Begumpet, Hyderabad, Telangana","Begumpet, Hyderabad, Telangana",True,True,False,True,0.819,0.55,False,accept,0.982,cropped re-read returned 'UNCLEAR'
+F027_photocopied,total,1293.91,Rs. 1293.91,True,True,False,True,0.444,0.55,False,accept,0.974,"cropped re-read returned 'Address: Begumpet, Hyderabad, Telangana'"
+F027_handwritten,company,Green Valley,Green valley,True,True,False,True,0.68,0.39,False,review,0.921,cropped re-read returned 'UNCLEAR'
+F027_handwritten,date,22/12/2026,22/12/2026,True,True,True,True,0.991,0.39,False,accept,0.994,
+F027_handwritten,address,"Begumpet, Hyderabad, Telangana","Begumpet, Hyderabad, Telangana",True,True,False,False,0.439,0.39,False,review,0.968,cropped re-read returned 'UNCLEAR' | OCR text of the page does not contain this value
+F027_handwritten,total,1293.91,1293.91,True,True,True,False,0.664,0.39,False,accept,0.984,OCR text of the page does not contain this value
+F027_hidden,company,Green Valley,Green Valley,True,True,True,True,0.516,0.372,False,review,0.924,
+F027_hidden,date,22/12/2026,22/12/2026,True,True,True,True,0.989,0.372,False,accept,0.994,
+F027_hidden,address,"Begumpet, Hyderabad, Telangana","Begumpet, Hyderabad, Telangana",True,True,False,True,0.827,0.372,False,accept,0.985,cropped re-read returned 'UNCLEAR'
+F027_hidden,total,1293.91,Rs. 1293.91,True,True,False,True,0.46,0.372,False,accept,0.979,"cropped re-read returned 'Address: Begumpet, Hyderabad, Telangana'"
+sroie_train_585,company,SANJUNG REALITI SDN. BHD.,Sanjung Realiti Sdn. Bhd.,True,True,True,True,0.583,1.0,False,review,0.905,
+sroie_train_585,date,27/06/18,27/06/18,True,True,True,True,0.972,1.0,False,accept,0.988,
+sroie_train_585,address,"CAR PARK OFFICE, BASEMENT 1, LABUHRAYA SPRINT, PJU6A, 47400 PETALING JAYA, SELANGOR","Car Park Office, Basement 1, Lebuhraya SPRINT, PJU6A, 47400 Petaling Jaya, Selangor",True,True,True,True,0.403,1.0,False,review,0.962,
+sroie_train_585,total,1.50,1.50 RM,True,True,True,True,0.764,1.0,False,accept,0.985,
+sroie_train_096,company,POPULAR BOOK CO. (M) SDN BHD,POPULAR BOOK CO. (M) SDN BHD,True,True,False,False,0.0,1.0,False,review,0.655,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_096,date,29/03/18,29/03/18,True,True,True,True,0.991,1.0,False,accept,0.991,
+sroie_train_096,address,"NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA","No 8, Jalan 7/118B, Desa Tun Razak 56000 Kuala Lumpur, Malaysia",True,True,True,True,0.514,1.0,False,accept,0.977,
+sroie_train_096,total,9.65,9.65,True,True,True,True,0.263,1.0,False,accept,0.97,
+sroie_train_496,company,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True,True,True,True,0.808,1.0,False,review,0.925,
+sroie_train_496,date,06/07/2017,06/07/2017,True,True,True,True,0.986,1.0,False,accept,0.988,
+sroie_train_496,address,"NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM","NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",True,True,True,True,0.718,1.0,False,accept,0.974,
+sroie_train_496,total,4.50,4.50,True,True,True,True,0.561,1.0,False,accept,0.981,
+sroie_train_136,company,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True,True,True,True,0.93,0.499,False,review,0.949,
+sroie_train_136,date,19-03-2018,19-03-2018,True,True,True,True,0.996,0.499,False,accept,0.993,
+sroie_train_136,address,"NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR","No. 2, Jalan Temenggung 19/9, Seksyen 9, Bandar Mahkota Cheras, 43200 Cheras, Selangor",True,True,True,True,0.808,0.499,False,accept,0.983,
+sroie_train_136,total,6.00,6.00,True,True,True,True,0.462,0.499,False,accept,0.983,
+sroie_train_240,company,TANJONGMAS BOOKCENTRE (PJ) SDN BHD,TANJONGMAS BOOKCENTRE (PJ) SDN BHD,True,True,True,True,0.635,1.0,False,review,0.926,
+sroie_train_240,date,17/03/2017,17/03/2017,True,True,True,True,0.997,1.0,False,accept,0.988,
+sroie_train_240,address,"LOT F15, GIANT BANDAR PUTERI JALAN PUTERI 1/1, BDR PUTERI 47100 PUCHONG, SELANGOR","LOT F15, GIANT BANDAR PUTERI JALAN PUTERI 1/1, BDR PUTERI 47100 PUCHONG, SELANGOR 03-8060 4233",False,True,False,True,0.692,1.0,False,review,0.967,"cropped re-read returned 'LOT F15, GIANT BANDAR PUTERI JALAN PUTERI 1/1, BDR PUTERI 47100 PUCHONG, SELANGOR'"
+sroie_train_240,total,62.00,62.00,True,True,True,True,0.455,1.0,False,accept,0.977,
+sroie_train_183,company,SLF CASH & CARRY,SLF CASH & CARRY,True,True,True,True,0.993,1.0,False,review,0.944,
+sroie_train_183,date,03/02/2018,03/03/2018,False,True,True,False,0.677,1.0,False,accept,0.984,OCR text of the page does not contain this value
+sroie_train_183,address,"NO. 15. JLN TSJ2,TMN SUBANG JASA, OFF JLN BT 3 SUBANG. 40000 SHAH ALAM. SEL.","NO.15 JLN TSJ2,TMN SUBANG JASA, OFF JLN BT 3 SUBANG, 40000 SHAH ALAM, SEL",True,True,False,True,0.349,1.0,False,review,0.948,"cropped re-read returned 'NO.15 JLN TSJ2,TMN SUBANG JASA,'"
+sroie_train_183,total,21.20,21.20,True,True,True,True,0.392,1.0,False,accept,0.975,
+sroie_train_555,company,MR. D.I.Y. (M) SDN BHD,MR. D.I.Y. (M) SDN BHD,True,True,True,True,0.927,1.0,False,review,0.933,
+sroie_train_555,date,03-05-18,03-05-18,True,True,True,True,0.98,1.0,False,accept,0.991,
+sroie_train_555,address,"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR","LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",True,True,True,True,0.58,1.0,False,accept,0.972,
+sroie_train_555,total,69.20,69.20,True,True,True,True,0.348,1.0,False,accept,0.975,
+sroie_train_118,company,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True,True,True,True,0.862,0.569,False,review,0.942,
+sroie_train_118,date,02/01/2018,02/01/2018,True,True,True,True,0.989,0.569,False,accept,0.993,
+sroie_train_118,address,"NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.","NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",True,True,True,True,0.596,0.569,False,accept,0.981,
+sroie_train_118,total,13.25,13.25,True,True,True,True,0.595,0.569,False,accept,0.983,
+sroie_train_609,company,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True,True,True,True,0.986,0.372,False,review,0.955,
+sroie_train_609,date,11/05/2018,11/05/2018,True,True,True,False,0.983,0.372,False,accept,0.989,OCR text of the page does not contain this value
+sroie_train_609,address,"LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR","LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR.",True,True,True,True,0.804,0.372,False,accept,0.984,
+sroie_train_609,total,68.90,68.90,True,True,False,True,0.713,0.372,False,accept,0.987,cropped re-read returned '101870'
+sroie_train_200,company,MR. D.I.Y. (M) SDN BHD,MR. D.I.Y. (M) SDN BHD,True,True,True,True,0.991,1.0,False,review,0.929,
+sroie_train_200,date,17-03-18,17-03-18,True,True,True,True,0.993,1.0,False,accept,0.99,
+sroie_train_200,address,"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR","LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",True,True,True,True,0.885,1.0,False,accept,0.981,
+sroie_train_200,total,42.90,RM 42.90,True,True,True,True,0.425,1.0,False,review,0.969,
+sroie_train_506,company,AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD,AIK HUAT HARDWARE ENTERPRISE,False,True,False,False,0.0,0.548,False,review,0.785,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_506,date,28/09/2017,28/09/2017,True,True,False,False,0.0,0.548,False,review,0.941,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_506,address,"NO. 17-G, JALAN SETIA INDAH (X) U13/X, SETIA ALAM, SEKSYEN U13, 40170 SHAH ALAM,","NO. 17-G, JALAN SETIA INDAH (X) U13/X, SETIA ALAM, SEKSYEN U13, 40170 SHAH ALAM,",True,True,False,False,0.0,0.548,False,review,0.928,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_506,total,14.00,14.00,True,True,True,True,0.159,0.548,False,accept,0.981,
+sroie_train_309,company,PASARAYA JALAL SDN BHD,PASARAYA JALAL SDN BHD,True,True,True,True,0.982,0.524,False,review,0.969,
+sroie_train_309,date,20/04/2018,20/04/2018,True,True,True,True,0.997,0.524,False,accept,0.993,
+sroie_train_309,address,"10-18,JLN KEBUDAYAAN 16,TMN U 81300 JOHOR BAHRU.","10-18,JLN KEBUDAYAAN 16,TMN U 81300 JOHOR BAHRU.",True,True,True,True,0.559,0.524,False,accept,0.986,
+sroie_train_309,total,6.40,6.40,True,True,True,True,0.08,0.524,False,accept,0.979,
+sroie_train_331,company,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True,True,False,False,0.491,1.0,False,review,0.789,cropped re-read returned 'GARDENIA BAKERY (KL) SDN BHD' | OCR text of the page does not contain this value
+sroie_train_331,date,27/07/2017,27/07/2017,True,True,True,True,0.973,1.0,False,accept,0.988,
+sroie_train_331,address,"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.","Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",True,True,False,True,0.527,1.0,False,review,0.946,"cropped re-read returned '1.01 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.'"
+sroie_train_331,total,94.19,94.19,True,True,True,True,0.59,1.0,False,accept,0.982,
+sroie_train_005,company,ABC HO TRADING,ABC HO TRADING,True,True,True,True,0.913,1.0,False,review,0.922,
+sroie_train_005,date,09/01/2019,09/01/2019,True,True,True,True,0.993,1.0,False,accept,0.99,
+sroie_train_005,address,"NO.2&4, JALAN HARMONI 3/2, TAMAN DESA HARMONI. 81100 JOHOR BAHRU JOHOR","No.284, JALAN HARMONI 3/2, TAMAN DESA HARMONI. 81100 JOHOR BAHRU JOHOR",True,True,False,True,0.498,1.0,False,review,0.96,cropped re-read returned 'ABC HO TRADING'
+sroie_train_005,total,31.00,31.00,True,True,True,True,0.688,1.0,False,accept,0.978,
+sroie_train_412,company,SKCA HARDWARE & TIMBER SDN. BHD.,SKCA HARDWARE & TIMBER SDN. BHD.,True,True,True,False,0.95,1.0,False,review,0.914,OCR text of the page does not contain this value
+sroie_train_412,date,01-NOV-2017,01-Nov-2017,True,True,True,True,0.996,1.0,False,accept,0.988,
+sroie_train_412,address,"LOT 204 & 205, JALAN BATU 12 1/4, KG. DUSUN NANDING, 43100 HULU LANGAT, SELANGOR DARUL EHSAN.","LOT 204 & 205, JALAN BATU 12 1/4, KG. DUSUN NANDING, 43100 HULU LANGAT, SELANGOR DARUL EHSAN.",True,True,True,False,0.634,1.0,False,review,0.961,OCR text of the page does not contain this value
+sroie_train_412,total,142.00,142.00,True,True,True,True,0.808,1.0,False,accept,0.986,
+sroie_train_018,company,LIGHTROOM GALLERY SDN BHD,LIGHTROOM GALLERY SDN BHD,True,True,True,True,0.952,1.0,False,review,0.936,
+sroie_train_018,date,20/12/2017,20/12/2017,True,True,True,True,0.984,1.0,False,accept,0.988,
+sroie_train_018,address,"NO: 28,JALAN ASTANA 1C, BANDAR BUKIT RAJA, 41050 KLANG SELANGOR D.E, MALAYSIA","No: 28, JALAN ASTANA 1C, BANDAR BUKIT RAJA, 41050 KLANG SELANGOR D.E, MALAYSIA",True,True,True,True,0.564,1.0,False,review,0.969,
+sroie_train_018,total,73.00,73.00,True,True,False,False,0.571,1.0,False,review,0.958,cropped re-read returned '3.0' | OCR text of the page does not contain this value
+sroie_train_489,company,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True,True,False,False,0.924,1.0,False,review,0.882,cropped re-read returned 'Sanyu.Stationery' | OCR text of the page does not contain this value
+sroie_train_489,date,27/10/2017,27/10/2017,True,True,True,True,0.96,1.0,False,accept,0.991,
+sroie_train_489,address,"NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM","NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",True,True,True,True,0.693,1.0,False,accept,0.975,
+sroie_train_489,total,8.70,8.70,True,True,False,True,0.7,1.0,False,accept,0.981,"cropped re-read returned '{""answer"": ""<illegible_partial>Round Adj</illegible_partial>""}'"
+sroie_train_525,company,AEON CO. (M) BHD,AEON CO. (M) BHD,True,True,True,False,0.531,1.0,False,review,0.842,OCR text of the page does not contain this value
+sroie_train_525,date,10/06/2018,10/06/2018,True,True,True,False,0.998,1.0,False,accept,0.984,OCR text of the page does not contain this value
+sroie_train_525,address,"3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR","3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",True,True,False,False,0.781,1.0,False,review,0.958,cropped re-read returned 'AEON CO. (M) BHD (126926-H)' | OCR text of the page does not contain this value
+sroie_train_525,total,127.35,127.35,True,True,False,True,0.264,1.0,False,accept,0.971,cropped re-read returned '127.37'
+sroie_train_193,company,POPULAR BOOK CO. (M) SDN BHD,POPULAR BOOK CO. (M) SDN BHD,True,True,True,True,0.981,1.0,False,review,0.943,
+sroie_train_193,date,01/03/18,01/03/18,True,True,True,False,0.989,1.0,False,accept,0.989,OCR text of the page does not contain this value
+sroie_train_193,address,"NO 8. JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA","No 8, Jalan 7/118B, Desa Tun Razak 56000 Kuala Lumpur, Malaysia",True,True,True,True,0.61,1.0,False,accept,0.98,
+sroie_train_193,total,4.00,4.00,True,True,True,True,0.685,1.0,False,accept,0.983,
+sroie_train_341,company,MAKASSAR FRESH MARKET S/B,MAKASSAR FRESH MARKET S/B.,True,True,True,True,0.868,0.852,False,review,0.935,
+sroie_train_341,date,05-AUG-2017,05-Aug-2017,True,True,True,True,0.995,0.852,False,accept,0.992,
+sroie_train_341,address,"GROUND FLOOR, NO. 4 & 6, JALAN SS15/4B, 47500 SUBANG JAYA, SELANGOR.","GROUND FLOOR, NO.4 & 6, JALAN SS15/4B, 47500 SUBANG JAYA, SELANGOR.",True,True,True,True,0.742,0.852,False,accept,0.978,
+sroie_train_341,total,RM40.00,RM40.00,True,True,True,True,0.665,0.852,False,accept,0.983,
+sroie_train_251,company,ARTRANGE STATIONERS & PRINT SDN BHD,ARTRANGE STATIONERS & PRINT SDN BHD,True,True,True,True,0.565,1.0,False,review,0.88,
+sroie_train_251,date,10/04/2017,10/04/2017,True,True,True,True,0.996,1.0,False,accept,0.99,
+sroie_train_251,address,44 JALAN SS21/58 DAMANSARA UTAMA 47400 PETALING JAYA,44 JALAN SS21/58 DAMANSARA UTAMA 47400 PETALING JAYA,True,True,True,True,0.483,1.0,False,review,0.968,
+sroie_train_251,total,15.40,15.40,True,True,True,True,0.319,1.0,False,review,0.965,
+sroie_train_042,company,TASTE OF THE WORLD SDN BHD,Taste Of The World Sdn Bhd,True,False,True,True,0.854,0.798,False,review,0.798,second read returned 'Geoventure Taste Of The World Sdn Bhd'
+sroie_train_042,date,5/3/2018,5/3/2018,True,True,True,True,0.977,0.798,False,accept,0.99,
+sroie_train_042,address,"LOT 38, 39 101 BOULEVARD, JALAN KENARI 5, BANDAR PUCHONG JAYA, 47170 PUCHONG, SELANGOR","Lot 38, 39 101 Boulevard, Jalan Kenari 5, Bandar Puchong Jaya, 47170 Puchong, Selangor",True,True,True,True,0.554,0.798,False,accept,0.98,
+sroie_train_042,total,64.15,RM 64.15,True,True,False,False,0.0,0.798,False,review,0.922,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_358,company,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True,True,True,True,0.812,1.0,False,review,0.939,
+sroie_train_358,date,30/10/2017,30/10/2017,True,True,True,True,0.991,1.0,False,accept,0.988,
+sroie_train_358,address,"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.","Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",True,True,True,True,0.579,1.0,False,accept,0.976,
+sroie_train_358,total,62.60,62.60,True,True,True,True,0.508,1.0,False,accept,0.979,
+sroie_train_571,company,MIZU MENTAI SDN. BHD.,SUSHI MENTAI - MAHKOTA CHERAS,False,True,True,True,0.679,0.293,False,review,0.966,
+sroie_train_571,date,04-06-2018,04-06-2018,True,True,True,True,0.981,0.293,False,accept,0.994,
+sroie_train_571,address,"NO: 1-1&2 GROUND FLOOR, JLN TEMENGGUNG 13/9, 43200 CHERAS SELANGOR.","NO: 1-1&2 GROUND FLOOR, JLN TEMENGGUNG 13/9, 43200 CHERAS SELANGOR.",True,True,False,True,0.502,0.293,False,accept,0.981,"cropped re-read returned 'NO: 1-1&2 GROUND FLOOR,'"
+sroie_train_571,total,68.00,68.00,True,True,False,True,0.0,0.293,False,accept,0.972,could not find the value on the page (value not found by OCR)
+sroie_train_198,company,MR. D.I.Y. (KUCHAI) SDN BHD,MR. D.I.Y. (KUCHAI) SDN BHD,True,True,True,True,0.979,1.0,False,review,0.943,
+sroie_train_198,date,12-03-18,12-03-18,True,True,True,True,0.996,1.0,False,accept,0.991,
+sroie_train_198,address,"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR","LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",True,True,True,True,0.834,1.0,False,accept,0.985,
+sroie_train_198,total,45.00,RM 45.00,True,True,True,True,0.64,1.0,False,accept,0.982,
+sroie_train_569,company,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True,True,True,True,0.903,0.288,False,accept,0.97,
+sroie_train_569,date,11-06-2018,11-06-2018,True,True,True,True,0.995,0.288,False,accept,0.996,
+sroie_train_569,address,"NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR","No.2, Jalan Temenggung 19/9, Seksyen 9, Bandar Mahkota Cheras, 43200 Cheras, Selangor",True,True,True,True,0.831,0.288,False,accept,0.993,
+sroie_train_569,total,7.80,7.80,True,True,True,True,0.557,0.288,False,accept,0.991,
+sroie_train_399,company,MR. D.I.Y. (KUCHAI) SDN BHD,MR. D.I.Y. (KUCHAI) SDN BHD,True,True,False,False,0.0,0.268,False,review,0.804,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_399,date,07-06-16,07-06-16,True,True,False,False,0.0,0.268,False,review,0.97,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_399,address,"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR","LOT 1851-A & 1851-B, JALAN KFB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",True,True,False,False,0.0,0.268,False,review,0.95,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_399,total,RM 13.30,RM 13.30,True,True,False,False,0.0,0.268,False,review,0.955,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_131,company,RESTORAN IBRAHIM MAJU SB,RESTORAN IBRAHIM MAJU SB,True,True,True,True,0.938,1.0,False,review,0.947,
+sroie_train_131,date,19/03/2018,19/03/2018,True,True,True,True,0.987,1.0,False,accept,0.988,
+sroie_train_131,address,"NO.2, GROUND FLOOR, JALAN REKO SENTRAL 8 TAMAN REKO SENTRAL, 43000 KAJANG SELANGOR DE","NO.2, GROUND FLOOR, JALAN REKO SENTRAL 8 TAMAN REKO SENTRAL, 43000 KAJANG SELANGOR DE",True,True,True,True,0.721,1.0,False,accept,0.98,
+sroie_train_131,total,5.30,5.30,True,True,True,True,0.47,1.0,False,accept,0.978,
+sroie_train_021,company,TEO HENG STATIONERY & BOOKS,TEO HENG STATIONERY & BOOKS,True,True,False,False,0.0,1.0,False,review,0.655,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_021,date,18/01/2018,18/01/2018,True,True,True,True,0.998,1.0,False,accept,0.991,
+sroie_train_021,address,"NO. 53, JALAN BESAR, 45600 BATANG BERJUNTAI SELANGOR DARUL EHSAN","NO. 53, JALAN BESAR, 45600 BATANG BERJUNTAI SELANGOR DARUL EHSAN",True,True,True,False,0.818,1.0,False,accept,0.982,OCR text of the page does not contain this value
+sroie_train_021,total,4.90,4.90,True,True,True,True,0.303,1.0,False,accept,0.972,
+sroie_train_192,company,MR. D.I.Y. (M) SDN BHD,MR. D.I.Y. (M) SDN BHD,True,True,True,True,0.991,0.402,False,review,0.964,
+sroie_train_192,date,28/03/18,28-03-18,True,True,True,True,0.995,0.402,False,accept,0.993,
+sroie_train_192,address,"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR","LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",True,True,True,True,0.793,0.402,False,accept,0.986,
+sroie_train_192,total,38.80,RM 38.80,True,True,True,True,0.54,0.402,False,accept,0.989,
+sroie_train_140,company,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True,True,True,True,0.938,0.287,False,review,0.966,
+sroie_train_140,date,16-03-2018,16-03-2018,True,True,True,True,0.994,0.287,False,accept,0.994,
+sroie_train_140,address,"NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR","No.2, Jalan Temenggung 19/9, Seksyen 9, Bandar Mahkota Cheras, 43200 Cheras, Selangor",True,True,True,True,0.825,0.287,False,accept,0.988,
+sroie_train_140,total,9.60,9.60,True,True,True,True,0.502,0.287,False,accept,0.99,
+sroie_train_319,company,MENTAI INITIAL SDN BHD,MENTAI INITIAL SDN BHD,True,True,False,False,0.559,0.767,False,review,0.841,cropped re-read returned 'MENTAL INITIAL SDN BHD' | OCR text of the page does not contain this value
+sroie_train_319,date,21-04-2018,21-04-2018,True,True,True,True,0.994,0.767,False,accept,0.993,
+sroie_train_319,address,"NO.37-1, PLAZA DANAU DESA 2, JALAN 109F, TAMAN DANAU DESA, 58100 KUALA LUMPUR.","NO.37-1, PLAZA DANAU DESA 2, JALAN 109F, TAMAN DANAU DESA, 58100 KUALA LUMPUR.",True,True,False,True,0.537,0.767,False,review,0.968,"cropped re-read returned 'SUSHI MENTAI PLAZA DANAU NO.37-1, PLAZA DANAU DESA 2, JALAN 109F, TAMAN DANAU DESA, 58100 KUALA LUMPUR.'"
+sroie_train_319,total,41.50,41.50,True,True,True,True,0.949,0.767,False,accept,0.991,
+sroie_train_625,company,LIAN HING STATIONERY SDN BHD,LIAN HING STATIONERY SDN BHD,True,True,True,True,0.749,0.967,False,review,0.937,
+sroie_train_625,date,27/03/2018,27/03/2018,True,True,True,True,0.94,0.967,False,accept,0.988,
+sroie_train_625,address,"NO.32 & 33, JALAN SR 1/9, SEKSYEN 9, TAMAN SERDANG RAYA, 43300 SERI KEMBANGAN, SELANGOR DARUL EHSAN","NO.32 & 33, JALAN SR 1/9, SEKSYEN 9, TAMAN SERDANG RAYA, 43300 SERI KEMBANGAN, SELANGOR DARUL EHSAN",True,True,True,True,0.653,0.967,False,accept,0.979,
+sroie_train_625,total,12.00,12.00,True,True,True,True,0.566,0.967,False,accept,0.981,
+sroie_train_215,company,SINNATHAMBY HOLDINGS SDN. BHD.,SINNATHAMBY HOLDINGS SDN. BHD.,True,True,True,True,0.782,1.0,False,review,0.924,
+sroie_train_215,date,06/02/2018,06/02/2018,True,True,True,True,0.989,1.0,False,accept,0.991,
+sroie_train_215,address,"NO.17,18 & 41,JALAN BESAR,39100 BRINCHANG, CAMERON HIGHLANDS, PAHANG","NO.17, 18 & 41, JALAN BESAR, 39100 BRINCHANG, CAMERON HIGHLANDS, PAHANG",True,True,True,True,0.629,1.0,False,accept,0.974,
+sroie_train_215,total,109.70,109.70,True,True,True,True,0.658,1.0,False,accept,0.981,
+sroie_train_253,company,TOKYO KITCHEN (CITTA MALL) TOKYO KITCHEN SDN BHD,TOKYO KITCHEN (CITTA MALL),False,True,True,True,0.872,1.0,False,review,0.93,
+sroie_train_253,date,23-04-2017,23-04-2017,True,True,True,True,0.989,1.0,False,accept,0.988,
+sroie_train_253,address,"G-26, GRD FLOOR,CITTA MALL, NO 1, JALAN PJU, 1A/4B, JLN PJU 1,ARA DAMANSARA, 47301 PETALING JAYA, SELANGOR.","G-26, GRD FLOOR,CITTA MALL, NO 1, JALAN PJU, 1A/4B, JLN PJU 1,ARA DAMANSARA, 47301 PETALING JAYA, SELANGOR.",True,True,False,True,0.5,1.0,False,review,0.945,"cropped re-read returned 'G-26, GRD FLOOR,CITTA MALL,'"
+sroie_train_253,total,113.80,113.80,True,True,True,True,0.515,1.0,False,accept,0.98,
+sroie_train_261,company,BEMED (SP) SDN. BHD.,BEMED (SP) SDN. BHD.,True,True,True,True,0.509,1.0,False,review,0.916,
+sroie_train_261,date,14/MAY/2017,14/May/2017,True,True,True,False,0.507,1.0,False,review,0.966,OCR text of the page does not contain this value
+sroie_train_261,address,"NO.49, JALAN DINAR G U3/G, SUBANG PERDANA, 40150 SHAH ALAM, SELANGOR D.E.","No.49, Jalan Dinar G U3/G, Subang Perdana, 40150 Shah Alam, Selangor D.E.",True,True,True,True,0.788,1.0,False,accept,0.981,
+sroie_train_261,total,191.20,191.20,True,True,True,True,0.511,1.0,False,accept,0.979,
+sroie_train_480,company,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True,True,True,True,0.797,1.0,False,review,0.925,
+sroie_train_480,date,14/12/2017,14/12/2017,True,True,True,True,0.997,1.0,False,accept,0.991,
+sroie_train_480,address,"NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM","NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",True,True,True,True,0.732,1.0,False,accept,0.976,
+sroie_train_480,total,36.00,36.00,True,True,True,True,0.519,1.0,False,accept,0.978,
+sroie_train_083,company,VIVOPAC MARKETING SDN BHD,VIVOPAC MARKETING SDN BHD,True,True,True,True,0.67,0.224,False,review,0.957,
+sroie_train_083,date,30/05/2017,30/05/2017,True,True,True,True,0.995,0.224,False,accept,0.994,
+sroie_train_083,address,14 JALAN MANIS 4 TAMAN SEGAR 56100 KL,14 JALAN MANIS 4 TAMAN SEGAR 56100 KL,True,True,True,True,0.836,0.224,False,accept,0.989,
+sroie_train_083,total,18.80,18.80,True,True,True,True,0.316,0.224,False,accept,0.988,
+sroie_train_077,company,BANH MI CAFE SDN BHD,BanH Mi Cafe,False,True,True,True,0.462,0.815,False,review,0.908,
+sroie_train_077,date,29-10-2017,29-10-2017,True,True,True,True,0.996,0.815,False,accept,0.99,
+sroie_train_077,address,"NO,1 JALAN PUTERI 7/10 BANDAR PUTERI, 47100 PUCHONG SELANGOR, MALAYSIA","No. 1 Jalan Puteri 7/10 Bandar Puteri, 47100 Puchong Selangor, Malaysia",True,True,True,True,0.461,0.815,False,accept,0.97,
+sroie_train_077,total,23.25,23.25,True,True,True,True,0.553,0.815,False,accept,0.984,
+sroie_train_074,company,GL HANDICRAFT & TAIL ORING,GL HANDICRAFT & TAILORING,False,True,True,True,0.691,0.293,False,review,0.967,
+sroie_train_074,date,20/03/2018,20/03/2018,True,True,True,True,0.806,0.293,False,accept,0.993,
+sroie_train_074,address,"19, JALAN KANCIL, OFF JALAN PUDU, 55100 KUALA LUMPUR MALAYSIA","19, JALAN KANCIL, OFF JALAN PUDU, 55100 KUALA LUMPUR MALAYSIA",True,True,False,True,0.488,0.293,False,accept,0.981,"cropped re-read returned '19, JALAN KANCIL,'"
+sroie_train_074,total,102.00,102.00,True,True,True,True,0.607,0.293,False,accept,0.991,
+sroie_train_100,company,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True,True,True,True,0.861,1.0,False,review,0.929,
+sroie_train_100,date,02/12/2017,02/12/2017,True,True,True,True,0.992,1.0,False,accept,0.988,
+sroie_train_100,address,"NO 290, JALAN AIR PANAS. SETAPAK. 53200, KUALA LUMPUR.","NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",True,True,True,True,0.749,1.0,False,accept,0.975,
+sroie_train_100,total,7.42,7.42,True,True,True,True,0.628,1.0,False,accept,0.982,
+sroie_train_500,company,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True,True,False,False,0.735,1.0,False,review,0.839,cropped re-read returned 'Sanyu.Stationery' | OCR text of the page does not contain this value
+sroie_train_500,date,02/12/2017,02/12/2017,True,True,True,True,0.994,1.0,False,accept,0.988,
+sroie_train_500,address,"NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM","NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",True,True,True,True,0.786,1.0,False,accept,0.981,
+sroie_train_500,total,8.70,8.70,True,True,True,True,0.389,1.0,False,accept,0.976,
+sroie_train_384,company,99 SPEED MART S/B,99 SPEED MART S/B,True,True,False,True,0.797,0.311,False,review,0.953,cropped re-read returned '99 SPEED MART'
+sroie_train_384,date,21-11-16,21-11-16,True,True,False,False,0.0,0.311,False,review,0.954,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_384,address,"LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1558-TMN PUSAT KEPONG","LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1558-TMN PUSAT KEPONG",True,True,False,True,0.394,0.311,False,accept,0.978,cropped re-read returned '99 SPEED MART S/B (519537-X)'
+sroie_train_384,total,31.80,31.80,True,True,True,True,0.262,0.311,False,accept,0.987,
+sroie_train_403,company,MR. D.I.Y. (M) SDN BHD,MR. D.I.Y. (M) SDN BHD,True,True,True,False,0.992,0.338,False,review,0.959,OCR text of the page does not contain this value
+sroie_train_403,date,22-04-16,22-04-16,True,True,True,True,0.998,0.338,False,accept,0.994,
+sroie_train_403,address,"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR","LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",True,True,False,True,0.61,0.338,False,accept,0.982,"cropped re-read returned 'LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR (SELAYANG MALL)'"
+sroie_train_403,total,RM 68.10,RM 68.10,True,True,True,True,0.679,0.338,False,accept,0.991,
+sroie_train_603,company,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True,True,True,True,0.985,0.381,False,accept,0.971,
+sroie_train_603,date,17/04/2018,17/04/2018,True,True,True,True,0.996,0.381,False,accept,0.996,
+sroie_train_603,address,"LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR","LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR.",True,True,True,True,0.784,0.381,False,accept,0.992,
+sroie_train_603,total,190.80,190.80,True,True,True,True,0.414,0.381,False,accept,0.988,
+sroie_train_195,company,AEON CO. (M) BHD,AEON CO. (M) BHD,True,True,True,True,0.542,1.0,False,review,0.918,
+sroie_train_195,date,09/03/2018,09/03/2018,True,True,True,False,0.994,1.0,False,accept,0.98,OCR text of the page does not contain this value
+sroie_train_195,address,"3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR","3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",True,True,False,True,0.436,1.0,False,review,0.956,cropped re-read returned 'AEON CO. (M) BHD (126926-H)'
+sroie_train_195,total,31.00,31.00,True,True,True,True,0.722,1.0,False,accept,0.983,
+sroie_train_106,company,BEYOND BROTHERS HARDWARE,BEYOND BROTHERS HARDWARE,True,True,True,True,0.971,0.443,False,review,0.968,
+sroie_train_106,date,14/03/2018,14/03/2018,True,True,True,False,0.994,0.443,False,accept,0.994,OCR text of the page does not contain this value
+sroie_train_106,address,"LOT 1-0-2, JLN 1/50, DIAMOND SQUARE, OFF JLN GOMBAK 53000 KUALA LUMPUR","LOT 1-0-2, JLN 1/50, DIAMOND SQUARE, OFF JLN GOMBAK 53000 KUALA LUMPUR",True,True,True,True,0.602,0.443,False,accept,0.989,
+sroie_train_106,total,599.45,599.45,True,True,True,True,0.37,0.443,False,accept,0.986,
+sroie_train_383,company,GREEN LANE PHARMACY SDN BHD,GREEN LANE PHARMACY SDN BHD,True,True,True,True,0.971,0.314,False,accept,0.972,
+sroie_train_383,date,12/13/2016,12/13/2016,True,True,True,True,0.99,0.314,False,accept,0.996,
+sroie_train_383,address,"33 JLN BANGAU 1,KEPONG BARU, 52100 KEPONG,KL","33 JLN BANGAU 1,KEPONG BARU, 52100 KEPONG,KL",True,True,False,True,0.596,0.314,False,accept,0.982,cropped re-read returned 'GREEN LANE PHARMACY SDN BHD'
+sroie_train_383,total,180.10,180.10,True,True,True,True,0.757,0.314,False,accept,0.993,
+sroie_train_460,company,DIMILIKI OLEH T PLUS F&B SDN. BHD.,AMPHAWA THAI TEA & CO.,False,True,True,False,0.809,1.0,False,review,0.89,OCR text of the page does not contain this value
+sroie_train_460,date,11/05/2018,11/05/2018,True,True,True,True,0.991,1.0,False,accept,0.99,
+sroie_train_460,address,"PARADIGM MALL LOT NO.: 4F-27 & 4FK-38, 4TH FLOOR","PARADIGM MALL LOT NO.: 4F-27 & 4FK-38, 4TH FLOOR",True,True,False,True,0.613,1.0,False,review,0.966,cropped re-read returned 'UNCLEAR'
+sroie_train_460,total,9.45,9.45,True,True,True,True,0.32,1.0,False,review,0.965,
+sroie_train_219,company,PRINT EXPERT SDN BHD,PRINT EXPERT SDN BHD,True,True,True,True,0.993,1.0,False,review,0.929,
+sroie_train_219,date,12/01/2018,12/01/2018,True,True,True,True,0.99,1.0,False,accept,0.99,
+sroie_train_219,address,"NO 18, 20, 22, JALAN BUNGA TANJONG 2/16, 40000 SHAH ALAM, SELANGOR","NO 18, 20, 22, JALAN BUNGA TANJONG 2/16, 40000 SHAH ALAM, SELANGOR",True,True,True,True,0.819,1.0,False,accept,0.979,
+sroie_train_219,total,100.00,100.00,True,True,True,True,0.353,1.0,False,review,0.966,
+sroie_train_072,company,POPULAR BOOK CO. (M) SDN BHD,POPULAR BOOK CO. (M) SDN BHD,True,True,False,False,0.0,0.365,False,review,0.811,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_072,date,01/03/18,01/03/18,True,True,True,True,0.994,0.365,False,accept,0.994,
+sroie_train_072,address,"NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA","No 8, Jalan 7/118B, Desa Tun Razak 56000 Kuala Lumpur, Malaysia",True,True,True,True,0.799,0.365,False,accept,0.984,
+sroie_train_072,total,49.40,49.40,True,True,False,False,0.0,0.365,False,review,0.954,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_184,company,SLF CASH & CARRY,SLF CASH & CARRY,True,True,True,True,0.994,1.0,False,review,0.937,
+sroie_train_184,date,02/02/2018,02/02/2018,True,True,True,True,0.996,1.0,False,accept,0.991,
+sroie_train_184,address,"NO.15, JLN TSJ2,TMN SUBANG JASA, OFF JLN BT 3 SUBANG, 40000 SHAH ALAM, SEL.","NO.15,JLN TSJ2,TMN SUBANG JASA, OFF JLN BT 3 SUBANG, 40000 SHAH ALAM,SEL.",True,True,True,True,0.502,1.0,False,accept,0.97,
+sroie_train_184,total,48.00,48.00,True,True,True,False,0.344,1.0,False,review,0.955,OCR text of the page does not contain this value
+sroie_train_022,company,FUYI MINI MARKET,FUJI MINI MARKET,False,True,True,False,0.326,1.0,False,review,0.849,OCR text of the page does not contain this value
+sroie_train_022,date,25/01/2018,25/01/2018,True,True,True,False,0.997,1.0,False,accept,0.99,OCR text of the page does not contain this value
+sroie_train_022,address,"NO 43-45-47G, TAMAN SEJATI, IJOK, 45600 BESTARI JAYA, KUALA SELANGOR.","NO 43-45-47G, TAMAN SEJATI, IJOK, 45600 BESTARI JAYA, KUALA SELANGOR.",True,True,True,False,0.686,1.0,False,accept,0.978,OCR text of the page does not contain this value
+sroie_train_022,total,9.00,9.00,True,True,True,True,0.588,1.0,False,accept,0.981,
+sroie_train_484,company,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True,True,True,True,0.847,1.0,False,review,0.928,
+sroie_train_484,date,18/11/2017,18/11/2017,True,True,True,True,0.986,1.0,False,accept,0.988,
+sroie_train_484,address,"NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM","NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",True,True,True,True,0.723,1.0,False,accept,0.974,
+sroie_train_484,total,9.30,9.30,True,True,True,True,0.535,1.0,False,accept,0.98,
+sroie_train_086,company,MR. D.I.Y. (KUCHAI) SDN BHD,MR. D.I.Y. (KUCHAI) SDN BHD,True,True,True,True,0.857,0.32,False,review,0.95,
+sroie_train_086,date,08-03-17,08-03-17,True,True,True,True,0.989,0.32,False,accept,0.994,
+sroie_train_086,address,"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR","LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",True,True,True,True,0.799,0.32,False,accept,0.985,
+sroie_train_086,total,37.80,RM 37.80,True,True,True,True,0.527,0.32,False,accept,0.985,
+sroie_train_318,company,GHEE HIANG GH DISTRIBUTOR & MARKETING SDN BHD,GHEE HIANG,False,True,True,True,0.668,1.0,False,review,0.929,
+sroie_train_318,date,13/04/2018,13/04/2018,True,True,True,True,0.879,1.0,False,accept,0.986,
+sroie_train_318,address,"95, BEACH ROAD, 10300 PENANG. 10400 PENANG.","95, Beach Road, 10300 Penang. 10400 Penang.",True,True,True,True,0.572,1.0,False,accept,0.976,
+sroie_train_318,total,25.00,25.00,True,True,True,True,0.609,1.0,False,accept,0.981,
+sroie_train_303,company,DOMINO'S PIZZA,DOMINO'S PIZZA TAMAN UNIVERSITI,False,True,True,True,0.945,1.0,False,review,0.934,
+sroie_train_303,date,28/04/18,28/04/18,True,True,True,True,0.984,1.0,False,accept,0.991,
+sroie_train_303,address,"DOMINO'S PIZZA TAMAN UNIVERSITI 30, JLN KEBUDAYAAN 7, TMN UNIVERSITI 81300 SKUDAI, JOHOR","30, Jln Kebudayaan 7, Tmn Universiti 81300 Skudai, Johor",False,True,False,True,0.561,1.0,False,accept,0.971,"cropped re-read returned ""DOMINO'S PIZZA TAMAN UNIVERSITI"""
+sroie_train_303,total,30.90,30.90,True,True,True,True,0.412,1.0,False,accept,0.976,
+sroie_train_476,company,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True,True,True,True,0.875,1.0,False,review,0.93,
+sroie_train_476,date,05/07/2017,05/07/2017,True,True,True,True,0.995,1.0,False,accept,0.988,
+sroie_train_476,address,"NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM","NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",True,True,True,True,0.736,1.0,False,accept,0.974,
+sroie_train_476,total,2.00,2.00,True,True,True,True,0.576,1.0,False,accept,0.981,
+sroie_train_024,company,TEO HENG STATIONERY & BOOKS,TED HENG STATIONERY & BOOKS,False,True,False,False,0.0,0.76,False,review,0.775,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_024,date,15/01/2018,15/01/2018,True,True,True,True,0.97,0.76,False,accept,0.992,
+sroie_train_024,address,"NO.53, JALAN BESAR, 45600 BATANG BEJUNTAL SELANGOR DARUL EHSAN","NO. 53, JALAN BESAR, 45600 BATANG BERJUNTAI SELANGOR DARUL EHSAN",True,True,True,True,0.72,0.76,False,accept,0.979,
+sroie_train_024,total,55.10,55.10,True,True,True,True,0.44,0.76,False,accept,0.98,
+sroie_train_538,company,MOONLIGHT CAKE HOUSE SDN BHD,MOONLIGHT CAKE HOUSE SDN BHD,True,True,True,True,0.83,1.0,False,review,0.931,
+sroie_train_538,date,20/06/2018,20/06/2018,True,True,True,False,0.997,1.0,False,accept,0.99,OCR text of the page does not contain this value
+sroie_train_538,address,"NO.1, JALAN PERMAS 10/5, BANDAR BARU PERMAS JAYA 81750 JOHOR BAHRU, JOHOR.","No.1, Jalan Permas 10/5, Bandar Baru Permas Jaya 81750 Johor Bahru, Johor.",True,True,True,True,0.707,1.0,False,accept,0.983,
+sroie_train_538,total,RM14.20,RM14.20,True,True,False,False,0.0,1.0,False,review,0.909,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_570,company,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True,True,True,True,0.944,0.25,False,review,0.956,
+sroie_train_570,date,20-06-2018,20-06-2018,True,True,True,True,0.994,0.25,False,accept,0.994,
+sroie_train_570,address,"NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR","No.2, Jalan Temenggung 19/9, Seksyen 9, Bandar Mahkota Cheras, 43200 Cheras, Selangor",True,True,True,True,0.75,0.25,False,accept,0.985,
+sroie_train_570,total,9.60,9.60,True,True,True,True,0.454,0.25,False,accept,0.985,
+sroie_train_563,company,LEONG HENG SHELL SERVICE STATION,LEONG HENG SHELL SERVICE STATION,True,True,True,True,0.98,0.239,False,review,0.958,
+sroie_train_563,date,20/06/18,20/06/18,True,True,True,True,0.993,0.239,False,accept,0.994,
+sroie_train_563,address,"LOT 26151 BANDAR SG LONG, 11 1/4 MILES CHERAS, 43000 KAJANG, SELANGOR","LOT 26151 BANDAR SG LONG, 11 1/4 MILES CHERAS, 43000 KAJANG, SELANGOR",True,True,True,True,0.657,0.239,False,accept,0.983,
+sroie_train_563,total,50.00,50.00,True,True,True,True,0.601,0.239,False,accept,0.987,
+sroie_train_285,company,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True,True,True,True,0.977,1.0,False,review,0.928,
+sroie_train_285,date,09 APR 2018,09 Apr 2018,True,True,True,True,0.991,1.0,False,accept,0.99,
+sroie_train_285,address,"12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR","12, Jalan Tampoi 7/4,Kawasan Perindustrian Tampoi,81200 Johor Bahru,Johor",True,True,True,True,0.745,1.0,False,accept,0.977,
+sroie_train_285,total,$8.20,$8.20,True,True,True,True,0.667,1.0,False,accept,0.978,
+sroie_train_297,company,DOMINO'S PIZZA,DOMINO'S PIZZA,True,False,False,True,0.744,1.0,False,review,0.75,"second read returned ""DOMINO'S PIZZA PERMAS JAYA"" | cropped re-read returned ""DOMINO'S PIZZA PER"""
+sroie_train_297,date,11/04/18,11/04/18,True,True,True,True,0.992,1.0,False,accept,0.988,
+sroie_train_297,address,"NO.12, JALAN PERMAS JAYA 10, BANDAR BARU PERMAS JAYA, 81750 MASAI JOHOR","No.12, Jalan Permas Jaya 10, Bandar Baru Permas Jaya, 81750 Masai Johor",True,True,False,True,0.697,1.0,False,review,0.956,"cropped re-read returned ""DOMINO'S PIZZA PERMAS JAYA"""
+sroie_train_297,total,21.60,12.40,False,True,True,True,0.557,1.0,False,accept,0.981,
+sroie_train_339,company,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True,True,True,True,0.746,1.0,False,review,0.934,
+sroie_train_339,date,17/08/2017,17/08/2017,True,True,True,True,0.989,1.0,False,accept,0.988,
+sroie_train_339,address,"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.","Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",True,True,True,True,0.774,1.0,False,accept,0.981,
+sroie_train_339,total,7.97,7.97,True,True,True,True,0.483,1.0,False,accept,0.978,
+sroie_train_254,company,BEMED (SP) SDN. BHD.,BEMED (SP) SDN. BHD.,True,True,True,True,0.957,1.0,False,review,0.926,
+sroie_train_254,date,15/APR/2017,15/Apr/2017,True,True,True,True,0.966,1.0,False,accept,0.99,
+sroie_train_254,address,"NO.49, JALAN DINAR G U3/G, SUBANG PERDANA, 40150 SHAH ALAM, SELANGOR D.E.","No.49, Jalan Olmar G U3/G, Subang Perdana, 40150 Shah Alam, Selangor D.E.",True,True,True,True,0.388,1.0,False,review,0.964,
+sroie_train_254,total,635.00,635.00,True,True,True,True,0.447,1.0,False,accept,0.97,
+sroie_train_186,company,99 SPEED MART S/B,99 SPEED MART S/B,True,True,False,True,0.713,1.0,False,review,0.875,cropped re-read returned '99 SPEED MART'
+sroie_train_186,date,07-02-18,07-02-18,True,True,True,True,0.991,1.0,False,accept,0.99,
+sroie_train_186,address,"LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR","LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR",True,True,False,True,0.683,1.0,False,review,0.969,cropped re-read returned '99 SPEED MART S/B (519537-X)'
+sroie_train_186,total,45.35,45.35,True,True,True,True,0.348,1.0,False,review,0.966,
+sroie_train_324,company,SUBANG HEALTHCARE SDN BHD,AA PHARMACY,False,True,True,True,0.83,0.379,False,review,0.964,
+sroie_train_324,date,29/10/2017,29/10/2017,True,True,True,True,0.984,0.379,False,accept,0.996,
+sroie_train_324,address,"B-8, JALAN SS15/4D, 47500 SUBANG JAYA, SELANGOR","B-8, JALAN SS15/4D, 47500 SUBANG JAYA, SELANGOR",True,True,True,False,0.499,0.379,False,accept,0.986,OCR text of the page does not contain this value
+sroie_train_324,total,28.90,28.90,True,True,True,False,0.543,0.379,False,accept,0.988,OCR text of the page does not contain this value
+sroie_train_076,company,LIAN HING STATIONERY SDN BHD,LIAN HING STATIONERY SDN BHD,True,True,True,True,0.749,0.967,False,review,0.937,
+sroie_train_076,date,27/03/2018,27/03/2018,True,True,True,True,0.94,0.967,False,accept,0.988,
+sroie_train_076,address,"NO.32 & 33, JALAN SR 1/9, SEKSYEN 9, TAMAN SERDANG RAYA, 43300 SERI KEMBANGAN, SELANGOR DARUL EHSAN","NO.32 & 33, JALAN SR 1/9, SEKSYEN 9, TAMAN SERDANG RAYA, 43300 SERI KEMBANGAN, SELANGOR DARUL EHSAN",True,True,True,True,0.653,0.967,False,accept,0.979,
+sroie_train_076,total,12.00,12.00,True,True,True,True,0.566,0.967,False,accept,0.981,
+sroie_train_409,company,UROKO JAPANESE CUISINE SDN BHD,UROKO JAPANESE CUISINE SDN BHD,True,True,True,True,0.939,1.0,False,review,0.94,
+sroie_train_409,date,14/05/2018,14/05/2018,True,True,True,True,0.994,1.0,False,accept,0.991,
+sroie_train_409,address,"22A-1, JALAN 17/54, SECTION 17, 46400 PETALING JAYA, SELANGOR.","22A-1, JALAN 17/54, SECTION 17, 46400 PETALING JAYA, SELANGOR.",True,True,True,True,0.557,1.0,False,accept,0.979,
+sroie_train_409,total,87.10,87.10,True,True,False,False,0.443,1.0,False,review,0.948,cropped re-read returned '87.08' | OCR text of the page does not contain this value
+sroie_train_375,company,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True,True,True,True,0.722,1.0,False,review,0.901,
+sroie_train_375,date,01/10/2017,01/10/2017,True,True,True,False,0.99,1.0,False,accept,0.988,OCR text of the page does not contain this value
+sroie_train_375,address,"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.","Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",True,True,True,True,0.804,1.0,False,accept,0.979,
+sroie_train_375,total,31.32,31.32,True,True,True,True,0.516,1.0,False,accept,0.973,
+sroie_train_463,company,OLD TOWN KOPITIAM SDN BHD,OLD TOWN WHITE COFFE,False,True,True,True,0.675,1.0,False,review,0.929,
+sroie_train_463,date,05 MAY 18,05 May 18,True,True,True,True,0.982,1.0,False,accept,0.988,
+sroie_train_463,address,"NO,35, JALAN KEBUDAYAAN 8, TAMAN UNIVERSITY,81300 SKUDAI, JOHOR","No,35, Jalan Kebudayaan 8, Taman University,81300 Skudai, Johor",True,True,False,True,0.543,1.0,False,review,0.961,cropped re-read returned '(716269-X)'
+sroie_train_463,total,28.50,28.50,True,True,False,True,0.516,1.0,False,review,0.966,cropped re-read returned '2.45'
+sroie_train_245,company,MEI LET RESTAURANT,MEI LET RESTAURANT,True,True,True,True,0.738,1.0,False,review,0.903,
+sroie_train_245,date,22/01/2017,22/01/2017,True,True,True,True,0.997,1.0,False,accept,0.99,
+sroie_train_245,address,"NO 2, JALAN BULAN BM U5/BM, SEKSYEN U5, 40150 SHAH ALAM, SELANGOR","NO 2, JALAN BULAN BM U5/BM, SEKSYEN U5, 40150 SHAH ALAM, SELANGOR",True,True,True,True,0.757,1.0,False,accept,0.978,
+sroie_train_245,total,67.85,67.85,True,True,True,True,0.474,1.0,False,accept,0.971,
+sroie_train_211,company,LEE WAH FLORIST SDN BHD,LEE WAH FLORIST SDN BHD,True,True,True,True,0.849,1.0,False,review,0.915,
+sroie_train_211,date,02/02/2018,02/02/2018,True,True,True,False,0.98,1.0,False,accept,0.988,OCR text of the page does not contain this value
+sroie_train_211,address,"129, JALAN TUN H.S LEE, 50000 KUALA LUMPUR.","129, JALAN TUN H.S LEE, 50000 KUALA LUMPUR.",True,True,True,True,0.499,1.0,False,review,0.969,
+sroie_train_211,total,374.20,374.20,True,True,True,True,0.649,1.0,False,accept,0.977,
+sroie_train_207,company,MR. D.I.Y. (M) SDN BHD,MR. D.I.Y. (M) SDN BHD,True,True,True,True,0.993,1.0,False,review,0.939,
+sroie_train_207,date,24-03-18,24-03-18,True,True,True,True,0.996,1.0,False,accept,0.988,
+sroie_train_207,address,"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR","LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",True,True,True,True,0.801,1.0,False,accept,0.976,
+sroie_train_207,total,14.90,RM 14.90,True,True,True,True,0.418,1.0,False,accept,0.978,
+sroie_train_354,company,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True,True,True,False,0.911,1.0,False,review,0.903,OCR text of the page does not contain this value
+sroie_train_354,date,17/09/2017,17/09/2017,True,True,True,True,0.963,1.0,False,accept,0.99,
+sroie_train_354,address,"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.","Lot 3, Jalan Pelabur 2/1, 40300 Shah Alam, Selangor.",True,True,True,True,0.5,1.0,False,review,0.969,
+sroie_train_354,total,40.18,40.18,True,True,True,True,0.455,1.0,False,accept,0.97,
+sroie_train_294,company,PASAR MINI JIN SENG,PASAR MINI JIN SENG,True,True,True,True,0.876,1.0,False,review,0.93,
+sroie_train_294,date,15/04/18,15/04/18,True,True,True,True,0.999,1.0,False,accept,0.988,
+sroie_train_294,address,"379, JALAN PERMAS SATU, BANDAR BARU PERMAS JAYA 81750 PLENTONG, JOHOR.","379, JALAN PERMAS SATU, BANDAR BARU PERMAS JAYA 81750 PLENTONG, JOHOR.",True,True,False,True,0.706,1.0,False,review,0.956,cropped re-read returned 'PASAR MINI JIN SENG'
+sroie_train_294,total,44.90,44.90,True,True,True,True,0.652,1.0,False,accept,0.983,
+sroie_train_359,company,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True,True,True,True,0.799,1.0,False,review,0.91,
+sroie_train_359,date,20/10/2017,20/10/2017,True,True,True,True,0.987,1.0,False,accept,0.99,
+sroie_train_359,address,"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.","Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",True,True,True,True,0.769,1.0,False,accept,0.978,
+sroie_train_359,total,14.79,14.79,True,True,True,True,0.547,1.0,False,accept,0.974,
+sroie_train_441,company,MR. D.I.Y. (M) SDN BHD,MR. D.I.Y. (M) SDN BHD,True,True,True,False,0.979,1.0,False,review,0.917,OCR text of the page does not contain this value
+sroie_train_441,date,06-04-18,06-04-18,True,True,True,True,0.979,1.0,False,accept,0.988,
+sroie_train_441,address,"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR","LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKUNG, 43300 SERI KEMBANGAN, SELANGOR",True,True,True,True,0.718,1.0,False,accept,0.98,
+sroie_train_441,total,RM 31.20,31.20,True,True,True,True,0.534,1.0,False,accept,0.979,
+sroie_train_237,company,B & BEST RESTAURANT,B & BEST RESTAURANT,True,True,True,True,0.992,1.0,False,review,0.929,
+sroie_train_237,date,10/02/2017,10/02/2017,True,True,True,True,0.996,1.0,False,accept,0.99,
+sroie_train_237,address,"NO.12,JALAN SS4C/5,PETALING JAYA SELANGOR DARUL EHSAN","NO.12,JALAN SS4C/5,PETALING JAYA SELANGOR DARUL EHSAN",True,True,True,False,0.545,1.0,False,review,0.963,OCR text of the page does not contain this value
+sroie_train_237,total,7.40,7.40,True,True,False,False,0.522,1.0,False,review,0.957,cropped re-read returned '7.00' | OCR text of the page does not contain this value
+sroie_train_447,company,MR. D.I.Y. (M) SDN BHD,MR. D.I.Y. (M) SDN BHD,True,True,True,False,0.957,1.0,False,review,0.915,OCR text of the page does not contain this value
+sroie_train_447,date,26-04-18,26-04-18,True,True,True,False,0.992,1.0,False,accept,0.98,OCR text of the page does not contain this value
+sroie_train_447,address,"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR","LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",True,True,True,True,0.884,1.0,False,accept,0.983,
+sroie_train_447,total,2.10,RM 2.10,True,True,True,True,0.402,1.0,False,accept,0.976,
+sroie_train_436,company,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True,True,True,True,0.984,0.885,False,review,0.95,
+sroie_train_436,date,22 MAY 2018,22 May 2018,True,True,True,True,0.994,0.885,False,accept,0.992,
+sroie_train_436,address,"12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR","12, Jalan Tampoi 4,Kawasan Perindustrian Tampoi,81200 Johor Bahru,Johor",True,True,True,True,0.58,0.885,False,accept,0.982,
+sroie_train_436,total,$11.40,$11.40,True,True,True,True,0.41,0.885,False,accept,0.979,
+sroie_train_588,company,MR. D.I.Y. (M) SDN BHD,MR. D.I.Y. (M) SDN BHD,True,True,True,False,0.95,1.0,False,review,0.908,OCR text of the page does not contain this value
+sroie_train_588,date,17-06-18,17-06-13,False,True,True,True,0.769,1.0,False,accept,0.987,
+sroie_train_588,address,"LOT 1851-A & 1851-B, JALAN KP3 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR","LOT 1851-A & 1851-B, JALAN KP3 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",True,True,True,True,0.716,1.0,False,accept,0.976,
+sroie_train_588,total,8.10,RM 8.10,True,True,True,False,0.774,1.0,False,accept,0.976,OCR text of the page does not contain this value
+sroie_train_155,company,GERBANG ALAF RESTAURANTS SDN BHD,Gerbang Alaf Restaurants Sdn Bhd,True,True,False,False,0.224,1.0,False,review,0.733,cropped re-read returned 'Gembang Alaf Restaurants Sdn Bhd' | OCR text of the page does not contain this value
+sroie_train_155,date,02/03/2018,02/03/2018,True,True,True,True,0.992,1.0,False,accept,0.988,
+sroie_train_155,address,"LEVEL 6, BANGUNAN TH, DAMANSARA UPTOWN3 NO.3, JALAN SS21/39, 47400 PETALING JAYA SELANGOR","Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39,47400 Petaling Jaya Selangor",True,True,True,True,0.857,1.0,False,accept,0.977,
+sroie_train_155,total,28.50,28.50,True,True,True,True,0.421,1.0,False,accept,0.978,
+sroie_train_510,company,AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD,AIK HUAT HARDWARE ENTERPRISE,False,True,False,True,0.726,1.0,False,review,0.877,cropped re-read returned 'AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SUN BHD'
+sroie_train_510,date,13/12/2017,13/12/2017,True,True,True,False,0.982,1.0,False,accept,0.988,OCR text of the page does not contain this value
+sroie_train_510,address,"NO. 17-G, JALAN SETIA INDAH (X) U13/X, SETIA ALAM, SEKSYEN U13, 40170 SHAH ALAM,","NO. 17-G, JALAN SETIA INDAH (X) U13/X, SETIA ALAM, SEKSYEN U13, 40170 SHAH ALAM,",True,True,True,False,0.568,1.0,False,review,0.964,OCR text of the page does not contain this value
+sroie_train_510,total,24.00,24.00,True,True,True,True,0.697,1.0,False,accept,0.979,
+sroie_train_501,company,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True,True,True,True,0.906,1.0,False,review,0.945,
+sroie_train_501,date,26/11/2017,26/11/2017,True,True,True,True,0.994,1.0,False,accept,0.988,
+sroie_train_501,address,"NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM","NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",True,True,True,True,0.716,1.0,False,accept,0.98,
+sroie_train_501,total,9.30,9.30,True,True,True,True,0.525,1.0,False,accept,0.979,
+sroie_train_532,company,KEDAI RUNCIT ZBH,KEDAI RUNCIT ZBH,True,True,True,False,0.742,1.0,False,review,0.894,OCR text of the page does not contain this value
+sroie_train_532,date,01/06/2018,01/06/2018,True,True,True,True,0.983,1.0,False,accept,0.988,
+sroie_train_532,address,"NO.17,JALAN PERMAS 1/7, BANDAR BARU PERMAS JAYA,81750,MASAI","NO. 17. JALAN PERMAS 1/7, BANDAR BARU PERMAS JAYA, 81750. MASAI",True,True,True,False,0.58,1.0,False,review,0.961,OCR text of the page does not contain this value
+sroie_train_532,total,RM43.40,RM43.40,True,True,False,False,0.0,1.0,False,review,0.904,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_088,company,IKANO HANDEL SDN BHD,IKEA Cheras,False,True,True,True,0.965,0.45,False,review,0.967,
+sroie_train_088,date,09/08/17,09/08/17,True,True,True,True,0.981,0.45,False,accept,0.995,
+sroie_train_088,address,NO 2A JALAN COCHRANE TAMAN MALURI 55100 KUALA LUMPUR,No 2A Jalan Cochrane Taman Maluri 55100 KUALA LUMPUR,True,True,False,True,0.558,0.45,False,accept,0.978,cropped re-read returned 'No 2A Jalan Cochrane'
+sroie_train_088,total,99.80,99.80,True,True,True,True,0.796,0.45,False,accept,0.992,
+sroie_train_486,company,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True,True,True,True,0.856,1.0,False,review,0.933,
+sroie_train_486,date,20/10/2017,20/10/2017,True,True,True,True,0.995,1.0,False,accept,0.991,
+sroie_train_486,address,"NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM","NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",True,True,True,True,0.74,1.0,False,accept,0.983,
+sroie_train_486,total,8.70,8.70,True,True,True,True,0.502,1.0,False,accept,0.978,
+sroie_train_356,company,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True,True,True,True,0.71,1.0,False,review,0.919,
+sroie_train_356,date,11/09/2017,11/09/2017,True,True,True,False,0.984,1.0,False,accept,0.984,OCR text of the page does not contain this value
+sroie_train_356,address,"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.","Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",True,True,True,True,0.735,1.0,False,accept,0.976,
+sroie_train_356,total,65.50,65.50,True,True,True,True,0.51,1.0,False,accept,0.978,
+sroie_train_177,company,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True,True,True,True,0.984,0.38,False,accept,0.974,
+sroie_train_177,date,06/03/2018,06/03/2018,True,True,True,True,0.983,0.38,False,accept,0.994,
+sroie_train_177,address,"LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR.","LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR.",True,True,True,True,0.791,0.38,False,accept,0.991,
+sroie_train_177,total,127.20,127.20,True,True,False,True,0.644,0.38,False,accept,0.985,cropped re-read returned '101869'
+sroie_train_376,company,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True,True,True,True,0.869,1.0,False,review,0.93,
+sroie_train_376,date,26/10/2017,26/10/2017,True,True,True,True,0.988,1.0,False,accept,0.988,
+sroie_train_376,address,"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.","Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",True,True,True,True,0.798,1.0,False,accept,0.976,
+sroie_train_376,total,54.19,54.19,True,True,True,True,0.451,1.0,False,accept,0.978,
+sroie_train_148,company,GERBANG ALAF RESTAURANTS SDN BHD,Gerbang Alaf Restaurants Sdn Bhd,True,True,True,True,0.921,1.0,False,review,0.933,
+sroie_train_148,date,18/03/2018,18/03/2018,True,True,True,True,0.997,1.0,False,accept,0.991,
+sroie_train_148,address,"LEVEL 6, BANGUNAN TH, DAMANSARA UPTOWN3 NO.3, JALAN SS21/39, 47400 PETALING JAYA SELANGOR","Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39,47400 Petaling Jaya Selangor",True,True,True,True,0.563,1.0,False,accept,0.972,
+sroie_train_148,total,13.10,13.10,True,True,True,True,0.547,1.0,False,accept,0.979,
+sroie_train_187,company,URBAN IDEA SDN BHD,URBAN IDEA SDN BHD,True,True,True,True,0.97,1.0,False,review,0.937,
+sroie_train_187,date,27/02/2018,27/02/2018,True,True,True,True,0.995,1.0,False,accept,0.988,
+sroie_train_187,address,"A-G-06, DATARAN GLOMAC, JALAN SS6/5A, PUSAT BANDAR KELANA JAYA, 47301 PETALING JAYA, SELANGOR, MALAYSIA","A-G-06, DATARAN GLOMAC, JALAN SS6/5A, PUSAT BANDAR KELANA JAYA, 47301 PETALING JAYA, SELANGOR, Malaysia",True,True,False,True,0.509,1.0,False,review,0.945,"cropped re-read returned 'URBAN IDEA SDN BHD (417940-M), A-G-06, DATARAN GLOMAC, JALAN SS6/5A, PUSAT BANDAR KELANA JAYA, 47301 PETALING JAYA, SELANGOR, Malaysia'"
+sroie_train_187,total,RM22.65,RM24.00,False,True,True,False,0.382,1.0,False,review,0.968,OCR text of the page does not contain this value
+sroie_train_066,company,PASARAYA BORONG PINTAR SDN BHD,PASARAYA BORONG PINTAR SDN BHD,True,True,True,True,0.933,0.373,False,review,0.963,
+sroie_train_066,date,14/03/2018,14/03/2018,True,True,True,True,0.998,0.373,False,accept,0.994,
+sroie_train_066,address,"NO 19-G& 19-1& 19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI","NO 19-G&19-1&19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI",True,True,True,True,0.767,0.373,False,accept,0.986,
+sroie_train_066,total,8.20,8.20,True,True,True,True,0.488,0.373,False,accept,0.989,
+sroie_train_314,company,CHECKERS HYPERMARKET SDN BHD (JALAN KLANG LAMA),CHECKERS HYPERMARKET SDN BHD,False,True,False,False,0.0,0.286,False,review,0.801,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_314,date,20180428,20180428,True,True,False,False,0.954,0.286,False,accept,0.991,cropped re-read returned 'UNCLEAR' | OCR text of the page does not contain this value
+sroie_train_314,address,"LOT 2942 & 2945, JLN SERI SENTOSA 8, SERI SENTOSA, OFF JLN KLANG LAMA, 58000 KUALA LUMPUR.","LOT 2942 & 2945, JLN SERI SENTOSA 8, SERI SENTOSA, OFF JLN KLANG LAMA, 58000 KUALA LUMPUR.",True,True,False,False,0.0,0.286,False,review,0.949,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_314,total,20.00,20.00,True,True,False,False,0.0,0.286,False,review,0.955,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_350,company,PINGHWAI TRADING SDN BHD,PINGHWAI TRADING SDN BHD,True,True,True,True,0.763,1.0,False,review,0.921,
+sroie_train_350,date,23/09/2017,23/09/2017,True,True,True,True,0.997,1.0,False,accept,0.988,
+sroie_train_350,address,"NO.2, JALAN METRO PERDANA TIMUR 11, KEPONG ENTERPRENUERS PARK, OFF JALAN KEPONG, 52100 KUALA LUMPUR.","NO.2, JALAN METRO PERDANA TIMUR 11, KEPONG ENTERPRENUERS PARK, OFF JALAN KEPONG, 52100 KUALA LUMPUR.",True,True,True,True,0.593,1.0,False,review,0.97,
+sroie_train_350,total,"1,007.50","1,007.50",True,True,False,True,0.526,1.0,False,review,0.967,cropped re-read returned 'GOODS SOLD ARE NOT RETURNABLE. THANK YOU.'
+sroie_train_471,company,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True,True,True,True,0.612,1.0,False,review,0.924,
+sroie_train_471,date,10/04/2017,10/04/2017,True,True,False,False,0.0,1.0,False,review,0.907,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_471,address,"NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM","NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",True,True,True,True,0.499,1.0,False,accept,0.974,
+sroie_train_471,total,8.70,8.70,True,True,True,True,0.645,1.0,False,accept,0.982,
+sroie_train_137,company,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True,True,True,True,0.937,0.38,False,review,0.963,
+sroie_train_137,date,19-03-2018,19-03-2018,True,True,True,True,0.993,0.38,False,accept,0.994,
+sroie_train_137,address,"NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR","No.2, Jalan Temenggung 19/9, Seksyen 9, Bandar Mahkota Cheras, 43200 Cheras, Selangor",True,True,True,True,0.711,0.38,False,accept,0.985,
+sroie_train_137,total,9.10,9.10,True,True,True,True,0.508,0.38,False,accept,0.989,
+sroie_train_564,company,PROSPER NIAGA,PROSPER NIAGA,True,True,True,True,0.898,0.349,False,review,0.968,
+sroie_train_564,date,26/06/18,26/06/18,True,True,True,True,0.991,0.349,False,accept,0.996,
+sroie_train_564,address,"LOT PT 1138 ,PT 33122, BANDAR MAHKOTA CHERAS 43200 CHERAS, SELANGOR","LOT PT 1138 ,PT 33122, BANDAR MAHKOTA CHERAS 43200 CHERAS, SELANGOR",True,True,True,True,0.827,0.349,False,accept,0.993,
+sroie_train_564,total,100.00,100.00,True,True,True,True,0.785,0.349,False,accept,0.993,
+sroie_train_130,company,BEYOND BROTHERS HARDWARE,BEYOND BROTHERS HARDWARE,True,True,True,True,0.951,0.42,False,review,0.968,
+sroie_train_130,date,05/02/2018,05/02/2018,True,True,True,False,0.983,0.42,False,accept,0.994,OCR text of the page does not contain this value
+sroie_train_130,address,"LOT 1-0-2, JLN 1/50, DIAMOND SQUARE, OFF JLN GOMBAK 53000 KUALA LUMPUR","LOT 1-0-2, JLN 1/50, DIAMOND SQUARE, OFF JLN GOMBAK 53000 KUALA LUMPUR",True,True,True,True,0.669,0.42,False,accept,0.99,
+sroie_train_130,total,63.60,63.60,True,True,True,True,0.556,0.42,False,accept,0.989,
+sroie_train_172,company,MR. D. I. Y. (KUCHAI) SDN BHD,MR. D.I.Y.(KUCHAI) SDN BHD,True,True,True,True,0.926,0.276,False,accept,0.975,
+sroie_train_172,date,16-03-18,16-03-18,True,True,True,True,0.99,0.276,False,accept,0.995,
+sroie_train_172,address,"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR","LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",True,True,True,True,0.79,0.276,False,accept,0.992,
+sroie_train_172,total,53.30,53.30,True,True,True,True,0.532,0.276,False,accept,0.991,
+sroie_train_164,company,SUNFISH,SUNFISH,True,True,True,True,0.974,0.547,False,review,0.968,
+sroie_train_164,date,05/01/2018,05/01/2018,True,True,False,False,0.0,0.547,False,review,0.941,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_164,address,22 LRG PERUSAHAAN 4 KIMPAL INDS.PARK B.CAVES,22 LRG PERUSAHAAN 4 KIMPAL INDS.PARK B.CAVES,True,True,True,True,0.547,0.547,False,accept,0.985,
+sroie_train_164,total,28.70,30.32,False,True,False,False,0.0,0.547,False,review,0.939,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_017,company,LIGHTROOM GALLERY SDN BHD,LIGHTROOM GALLERY SDN BHD,True,True,True,False,0.972,1.0,False,review,0.916,OCR text of the page does not contain this value
+sroie_train_017,date,20/11/2017,20/11/2017,True,True,True,True,0.962,1.0,False,accept,0.988,
+sroie_train_017,address,"NO: 28, JALAN ASTANA 1C, BANDAR BUKIT RAJA, 41050 KLANG SELANGOR D.E, MALAYSIA","No: 28, JALAN ASTANA 1C, BANDAR BUKIT RAJA, 41050 KLANG SELANGOR D.E, MALAYSIA",True,True,True,False,0.625,1.0,False,review,0.96,OCR text of the page does not contain this value
+sroie_train_017,total,39.80,39.80,True,True,False,False,0.0,1.0,False,review,0.922,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_562,company,10 GRAM GOURMET SBN BHD,10 GRAM Gourmet Sbn Bhd,True,True,True,True,0.776,0.297,False,review,0.947,
+sroie_train_562,date,11-06-2018,11-06-2018,True,True,True,True,0.98,0.297,False,accept,0.994,
+sroie_train_562,address,"NO 3, JALAN TEMENGGUNG 27/9 BANDAR MAHKOTA CHERAS, 43200 SELANGOR.","No 3, Jalan Temenggung 27/9, Bandar Mahkota Cheras, 43200 Selangor.",True,True,True,True,0.552,0.297,False,accept,0.981,
+sroie_train_562,total,15.00,15.00,True,True,True,True,0.548,0.297,False,accept,0.986,
+sroie_train_340,company,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL.) SDN BHD,True,True,True,True,0.79,1.0,False,review,0.924,
+sroie_train_340,date,06/08/2017,06/08/2017,True,True,True,True,0.965,1.0,False,accept,0.991,
+sroie_train_340,address,"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.","Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",True,True,True,True,0.821,1.0,False,accept,0.978,
+sroie_train_340,total,68.41,68.41,True,True,True,False,0.369,1.0,False,review,0.956,OCR text of the page does not contain this value
+sroie_train_433,company,THE TOAST F&B SDN BHD,THE TOAST F&B SDN BHD,True,True,True,True,0.774,1.0,False,review,0.923,
+sroie_train_433,date,11/05/2018,11/05/2018,True,True,True,True,0.995,1.0,False,accept,0.991,
+sroie_train_433,address,LOT 2110&2111 JALAN PERMAS UTARA BANDAR BARU PERMAS 81750 JOHOR BAHRU JOHOR,LOT 2110&2111 JALAN PERMAS UTARA BANDAR BARU PERMAS 81750 JOHOR BAHRU JOHOR,True,True,True,True,0.432,1.0,False,review,0.968,
+sroie_train_433,total,31.00,31.00,True,True,True,True,0.783,1.0,False,accept,0.983,
+sroie_train_385,company,99 SPEED MART S/B,99 SPEED MART S/B,True,True,False,True,0.779,0.098,False,review,0.961,cropped re-read returned '99 SPEED MART'
+sroie_train_385,date,05-12-16,05-12-16,True,True,True,False,0.998,0.098,False,accept,0.993,OCR text of the page does not contain this value
+sroie_train_385,address,"LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1558-TMN PUSAT KEPONG","LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1558-TMN FUSAT KEPONG",True,True,True,True,0.513,0.098,False,accept,0.99,
+sroie_train_385,total,15.90,15.90,True,True,True,True,0.567,0.098,False,accept,0.993,
+sroie_train_188,company,KMF FOODICIOUS SDN BHD,SUSHI MENTAI - PANDAN INDAH,False,True,True,True,0.651,0.463,False,review,0.935,
+sroie_train_188,date,09-04-2018,09-04-2018,True,True,True,True,0.964,0.463,False,accept,0.993,
+sroie_train_188,address,"NO. 9-G, JALAN PERUBATAN 2, PANDAN INDAH, 55100 KUALA LUMPUR.","NO. 9-G, JALAN PERUBATAN 2, PANDAN INDAH, 55100 KUALA LUMPUR.",True,True,True,True,0.819,0.463,False,accept,0.984,
+sroie_train_188,total,31.00,31.00,True,True,True,True,0.603,0.463,False,accept,0.985,
+sroie_train_468,company,SWC ENTERPRISE SDN BHD,SWC ENTERPRISE SDN BHD,True,True,True,True,0.952,1.0,False,review,0.935,
+sroie_train_468,date,23/03/2018,23/03/2018,True,True,True,True,0.997,1.0,False,accept,0.991,
+sroie_train_468,address,"5-7, JALAN MAHAGONI 7/1 SEKSYEN 4, BANDAR UTAMA, 44300 BATANG KALI, SELANGOR","5-7, JALAN MAHAGONI 7/1 SEKSYEN 4, BANDAR UTAMA, 44300 BATANG KALI, SELANGOR",True,True,True,True,0.503,1.0,False,accept,0.97,
+sroie_train_468,total,41.20,41.20,True,True,True,True,0.475,1.0,False,accept,0.978,
+sroie_train_058,company,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True,True,True,True,0.97,1.0,False,review,0.937,
+sroie_train_058,date,30 MAR 2018,30 Mar 2018,True,True,True,True,0.992,1.0,False,accept,0.988,
+sroie_train_058,address,"12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR","12, Jalan Tampoi 7/4, Kawasan Perindustrian Tampoi,81200 Johor Bahru,Johor",True,True,True,True,0.508,1.0,False,review,0.967,
+sroie_train_058,total,$8.20,$8.20,True,True,True,True,0.536,1.0,False,accept,0.98,
+sroie_train_346,company,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True,True,True,True,0.808,1.0,False,review,0.911,
+sroie_train_346,date,30/09/2017,30/09/2017,True,True,True,False,0.992,1.0,False,accept,0.988,OCR text of the page does not contain this value
+sroie_train_346,address,"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.","Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",True,True,True,True,0.778,1.0,False,accept,0.978,
+sroie_train_346,total,26.80,26.80,True,True,True,True,0.354,1.0,False,review,0.966,
+sroie_train_617,company,ONE ONE THREE SEAFOOD RESTAURANT SDN BHD,ONE THREE SEAFOOD RESTAURANT SDN BHD,False,True,True,True,0.982,0.396,False,accept,0.973,
+sroie_train_617,date,14-06-2018,14-06-2018,True,True,True,True,0.994,0.396,False,accept,0.994,
+sroie_train_617,address,"NO. 1, TAMAN SRI DENGKIL, JALAN AIR HITAM 43800 DENGKIL, SELANGOR.","NO.1, TAMAN SRI DENGKIL, JALAN AIR HITAM 43800 DENGKIL, SELANGOR.",True,True,True,True,0.529,0.396,False,accept,0.987,
+sroie_train_617,total,59.00,59.00,True,True,True,True,0.423,0.396,False,accept,0.988,
+sroie_train_407,company,BEST DENKI MALAYSIA,Best Denki Malaysia,True,True,True,True,0.796,0.304,False,review,0.965,
+sroie_train_407,date,01/05/16,01/05/16,True,True,True,True,0.967,0.304,False,accept,0.996,
+sroie_train_407,address,"LOT LG 26, SUBANG PARADE NO.5, JALAN SS16/1 47500 SUBANG JAYA, SELANGOR","Lot LG 26, Subang Parade No.5, Jalan SS16/1 47500 Subang Jaya, Selangor",True,True,False,True,0.668,0.304,False,accept,0.984,cropped re-read returned 'Best Denki Malaysia (308282-A)'
+sroie_train_407,total,89.00,94.04,False,True,False,False,0.0,0.304,False,review,0.956,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_355,company,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True,True,True,True,0.704,1.0,False,review,0.898,
+sroie_train_355,date,16/09/2017,16/09/2017,True,True,True,True,0.971,1.0,False,accept,0.99,
+sroie_train_355,address,"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.","Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",True,True,True,True,0.787,1.0,False,accept,0.979,
+sroie_train_355,total,3.21,3.21,True,True,True,True,0.459,1.0,False,accept,0.971,
+sroie_train_056,company,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True,True,True,True,0.933,1.0,False,review,0.934,
+sroie_train_056,date,21 MAR 2018,21 Mar 2018,True,True,True,True,0.994,1.0,False,accept,0.991,
+sroie_train_056,address,"12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR","12, Jalan Tampoi 7/4,Kawasan Perindustrian Tampoi,81200 Johor Bahru,Johor",True,True,True,True,0.501,1.0,False,accept,0.97,
+sroie_train_056,total,$8.70,$8.70,True,True,True,True,0.557,1.0,False,accept,0.979,
+sroie_train_307,company,AEON CO. (M) BHD,AEON CO. (M) BHD,True,True,True,True,0.513,1.0,False,review,0.872,
+sroie_train_307,date,20/04/2018,20/04/2018,True,True,True,True,0.994,1.0,False,accept,0.99,
+sroie_train_307,address,"3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR","3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",True,True,False,True,0.445,1.0,False,review,0.957,cropped re-read returned 'AEON CO. (M) BHD (126926-H)'
+sroie_train_307,total,46.55,46.55,True,True,False,False,0.0,1.0,False,review,0.916,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_540,company,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True,True,True,True,0.986,0.866,False,review,0.936,
+sroie_train_540,date,22 JUN 2018,22 Jun 2018,True,True,True,True,0.995,0.866,False,accept,0.991,
+sroie_train_540,address,"12, JALAN TAMPOL 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR","12, Jalan Tampoi 7/4,Kawasan Perindustrian Tampoi,81200 Johor Bahru,Johor",True,True,True,True,0.619,0.866,False,accept,0.976,
+sroie_train_540,total,RM8.50,RM8.50,True,True,True,True,0.181,0.866,False,review,0.962,
+sroie_train_329,company,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True,True,True,False,0.886,1.0,False,review,0.908,OCR text of the page does not contain this value
+sroie_train_329,date,30/08/2017,30/08/2017,True,True,True,True,0.983,1.0,False,accept,0.988,
+sroie_train_329,address,"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.","Lg 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",True,False,True,True,0.449,1.0,False,review,0.875,"second read returned 'GARDENIA BAKERIES (KL) SDN BHD\nLg 3, Jalan Pelabur 23/1,\n40300 Shah Alam, Selangor.'"
+sroie_train_329,total,53.14,53.14,True,True,True,False,0.497,1.0,False,review,0.964,OCR text of the page does not contain this value
+sroie_train_377,company,MR. D.I.Y. (M) SDN BHD,MR. D.I.Y. (M) SDN BHD,True,True,True,True,0.954,0.21,False,accept,0.977,
+sroie_train_377,date,06-04-16,06-04-16,True,True,True,False,0.977,0.21,False,accept,0.991,OCR text of the page does not contain this value
+sroie_train_377,address,"LOT 1851 -A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR","LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",True,True,True,True,0.624,0.21,False,accept,0.99,
+sroie_train_377,total,RM 8.60,RM 8.60,True,True,True,False,0.509,0.21,False,accept,0.985,OCR text of the page does not contain this value
+sroie_train_179,company,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True,True,True,True,0.985,0.462,False,review,0.953,
+sroie_train_179,date,17/03/2018,17/03/2018,True,True,True,True,0.996,0.462,False,accept,0.993,
+sroie_train_179,address,"LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR.","LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR.",True,True,True,True,0.804,0.462,False,accept,0.984,
+sroie_train_179,total,174.90,174.90,True,True,False,True,0.72,0.462,False,accept,0.986,cropped re-read returned '100088'
+sroie_train_457,company,MR. D.I.Y. (M) SDN BHD,MR. D.I.Y. (M) SDN BHD,True,True,True,False,0.949,0.785,False,review,0.901,OCR text of the page does not contain this value
+sroie_train_457,date,27-04-18,27-04-18,True,True,True,True,0.983,0.785,False,accept,0.992,
+sroie_train_457,address,"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR","LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",True,True,True,True,0.729,0.785,False,accept,0.979,
+sroie_train_457,total,23.00,RM 23.00,True,True,True,True,0.53,0.785,False,accept,0.981,
+sroie_train_402,company,NADEJE PLATINUM SDN BHD,NADEJE PLATINUM SDN BHD,True,True,True,True,0.987,0.407,False,review,0.954,
+sroie_train_402,date,2016/05/01,2016/05/01,True,True,True,True,0.977,0.407,False,accept,0.993,
+sroie_train_402,address,"GK 101,GND FLR,ONE UTAMA SHOPPING CENTRE NO.1,LEBUH BANDAR UTAMA, 47800 PETALING JAYA, SELANGOR.","GK101,GND FLR,ONE UTAMA SHOPPING CENTRE NO.1,LEBUH BANDAR UTAMA, 47800 PETALING JAYA, SELANGOR.",True,True,False,True,0.498,0.407,False,accept,0.977,cropped re-read returned 'NADEJE PLATINUM SDN BHD'
+sroie_train_402,total,RM51.30,RM51.30,True,True,True,True,0.254,0.407,False,accept,0.98,
+sroie_train_201,company,MR. D.I.Y. (M) SDN BHD,MR. D.I.Y. (M) SDN BHD,True,True,True,False,0.942,1.0,False,review,0.907,OCR text of the page does not contain this value
+sroie_train_201,date,18-03-18,18-03-18,True,True,True,True,0.996,1.0,False,accept,0.99,
+sroie_train_201,address,"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR","LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",True,True,True,True,0.861,1.0,False,accept,0.981,
+sroie_train_201,total,10.60,10.60,True,True,True,True,0.494,1.0,False,accept,0.972,
+sroie_train_171,company,GUARDIAN HEALTH AND BEAUTY SDN BHD,Guardian Health And Beauty Sdn Bhd,True,True,False,False,0.0,0.311,False,review,0.802,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_171,date,04/03/18,04/03/18,True,True,True,False,0.945,0.311,False,accept,0.995,OCR text of the page does not contain this value
+sroie_train_171,address,GUARDIAN GIANT BREM MALL G-19 LEVEL G BREM MALL,G-19 Level G Brem Mall,False,True,False,False,0.0,0.311,False,review,0.952,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_171,total,12.00,12.00,True,True,True,True,0.521,0.311,False,accept,0.99,
+sroie_train_364,company,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True,True,True,True,0.78,1.0,False,review,0.923,
+sroie_train_364,date,25/10/2017,25/10/2017,True,True,True,True,0.979,1.0,False,accept,0.988,
+sroie_train_364,address,"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.","Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",True,True,True,True,0.755,1.0,False,accept,0.975,
+sroie_train_364,total,35.01,35.01,True,True,True,True,0.705,1.0,False,accept,0.984,
+sroie_train_235,company,B & BEST RESTAURANT,B & BEST RESTAURANT,True,True,True,True,0.992,1.0,False,review,0.939,
+sroie_train_235,date,10/02/2017,10/02/2017,True,True,True,True,0.996,1.0,False,accept,0.988,
+sroie_train_235,address,"NO.12, JALAN SS4C/5,PETALING JAYA SELANGOR DARUL EHSAN","NO.12,JALAN SS4C/5,PETALING JAYA SELANGOR DARUL EHSAN",True,True,True,False,0.565,1.0,False,review,0.958,OCR text of the page does not contain this value
+sroie_train_235,total,7.40,7.40,True,True,False,False,0.502,1.0,False,review,0.955,cropped re-read returned '7.00' | OCR text of the page does not contain this value
+sroie_train_190,company,MR. D. I. Y. (M) SDN BHD,MR. D.I. (M) SDN BHD,False,True,True,False,0.678,0.417,False,review,0.931,OCR text of the page does not contain this value
+sroie_train_190,date,02-03-18,02-03-18,True,True,True,True,0.995,0.417,False,accept,0.993,
+sroie_train_190,address,"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR","LOT 1851-A & 1351-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",True,True,True,True,0.815,0.417,False,accept,0.986,
+sroie_train_190,total,71.90,71.90,True,True,True,True,0.335,0.417,False,accept,0.986,
+sroie_train_600,company,MEGAH RETAIL SDN BHD,MEGAH RETAIL SDN BHD,True,True,False,False,0.0,0.279,False,review,0.819,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_600,date,09/05/2018,09/05/2018,True,True,False,False,0.0,0.279,False,accept,0.971,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_600,address,"3-7, GROUND FLOOR, JLN PURTA DENGKIL 1 TMN PUTRA DENGKIL 43800 DENGKIL, SELANGOR DARUL EHSAN","3-7, GROUND FLOOR, JLN PURTA DENGKIL 1 TMN PUTRA DENGKIL 43800 DENGKIL, SELANGOR DARUL EHSAN",True,True,False,False,0.0,0.279,False,review,0.941,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_600,total,4.70,4.70,True,True,False,False,0.0,0.279,False,review,0.956,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_105,company,SWEET FOREST CAFE,SWEET FOREST CAFE,True,True,True,True,0.854,1.0,False,review,0.929,
+sroie_train_105,date,14-02-2018,14-02-2018,True,True,True,True,0.99,1.0,False,accept,0.991,
+sroie_train_105,address,"NO 21, JLN BUNGA KANTAN TAMAN P. RAMLEE SETAPAK 53000 KUALA LUMPUR","NO 21,JLN BUNGA KANTAN TAMAN P.RAMLEE SETAPAK 53000 KUALA LUMPUR.",True,True,True,True,0.78,1.0,False,accept,0.977,
+sroie_train_105,total,30.30,30.30,True,True,True,False,0.478,1.0,False,review,0.961,OCR text of the page does not contain this value
+sroie_train_045,company,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True,True,True,True,0.978,1.0,False,review,0.928,
+sroie_train_045,date,27 MAR 2018,27 Mar 2018,True,True,True,False,0.986,1.0,False,accept,0.988,OCR text of the page does not contain this value
+sroie_train_045,address,"12, JALAN TAMPOI 7/4,KAWASAN PARINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR","12, Jalan Tampoi 7/4,Kawasan Perindustrian Tampoi,81200 Johor Bahru,Johor",True,True,False,True,0.617,1.0,False,review,0.966,"cropped re-read returned '12, Jalan Tampoi 7/4,Kawasan Perindustrian'"
+sroie_train_045,total,$6.90,$6.90,True,True,True,True,0.546,1.0,False,accept,0.974,
+sroie_train_230,company,ANZEL ADVERTISING (M) SDN BHD,Anzel Advertising (M) Sdn bhd,True,False,False,False,0.0,0.813,False,review,0.388,second read returned 'EXPriNt' | could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_230,date,27/03/2018,"27 March, 2018",True,True,False,False,0.0,0.813,False,review,0.94,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_230,address,"UNIT G-5B, GROUND FLOOR, WISMA UOA II, NO 21, JALAN PINANG, 50450 KUALA LUMPUR, MALAYSIA","Unit G-5B, Ground Floor, Wisma UOA II, No 21, Jalan Pinang, 50450 Kuala Lumpur, Malaysia",True,True,False,False,0.0,0.813,False,review,0.92,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_230,total,8.50,8.50,True,True,False,False,0.0,0.813,False,review,0.925,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_060,company,BENS INDEPENDENT GROCER SDN. BHD,BENS INDEPENDENT GROCER SDN. BHD,True,True,True,True,0.949,0.525,False,review,0.958,
+sroie_train_060,date,12/03/18,12/03/18,True,True,True,True,0.991,0.525,False,accept,0.993,
+sroie_train_060,address,"LOT 6, JALAN BATAI, PLAZA BATAI, DAMANSARA HEIGHTS 50490, KUALA LUMPUR","Lot 6, Jalan Batai, Plaza Batai, Damansara Heights 50490, Kuala Lumpur",True,True,True,True,0.554,0.525,False,accept,0.98,
+sroie_train_060,total,77.20,77.20,True,True,True,True,0.184,0.525,False,accept,0.981,
+sroie_train_039,company,OWNER BY CASTLE BLUE S/B,BREWERY TAP,False,True,True,True,0.796,0.34,False,review,0.964,
+sroie_train_039,date,30/03/2018,30/03/2018,True,True,True,True,0.986,0.34,False,accept,0.996,
+sroie_train_039,address,"AVTIVO PLAZA,LOT B-F-11, BLOCK B NO1.JALAN PJU 9/1,D'SARA AVEVUE BANDAR SRI D'SARA, 52000 KL","Avtivo Plaza, Lot B-F-11, Block B No1. Jalan PJU 9/1, D'sara Avevue Bandar Sri D'sara, 52000 KL",True,True,False,False,0.536,0.34,False,accept,0.976,"cropped re-read returned 'Avtivo Plaza, Lot B-F-11, Block B' | OCR text of the page does not contain this value"
+sroie_train_039,total,189.75,189.75,True,True,True,False,0.449,0.34,False,accept,0.986,OCR text of the page does not contain this value
+sroie_train_427,company,AEON CO. (M) BHD,AEON CO. (M) BHD,True,True,True,True,0.63,1.0,False,review,0.911,
+sroie_train_427,date,11/05/2018,11/05/2018,True,True,True,False,0.988,1.0,False,accept,0.989,OCR text of the page does not contain this value
+sroie_train_427,address,"3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR","3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",True,True,False,True,0.738,1.0,False,review,0.969,cropped re-read returned 'AEON CO. (M) BHD (126926-H)'
+sroie_train_427,total,476.80,476.80,True,True,False,True,0.511,1.0,False,review,0.96,cropped re-read returned '476.81'
+sroie_train_158,company,99 SPEED MART S/B,99 SPEED MART S/B,True,True,False,False,0.855,0.245,False,review,0.921,cropped re-read returned '99 SPEED MART' | OCR text of the page does not contain this value
+sroie_train_158,date,03-02-18,03-02-18,True,True,True,True,0.995,0.245,False,accept,0.994,
+sroie_train_158,address,"LOT P. T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1934-LAMAN RIMBUNAN","LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1934-LAMAN RIMBUNAN",True,True,True,True,0.613,0.245,False,accept,0.985,
+sroie_train_158,total,3.70,3.70,True,True,True,True,0.593,0.245,False,accept,0.991,
+sroie_train_293,company,SELASIH EKSLUSIF SDN BHD,SELASIH EKSLUSIF SDN BHD,True,True,False,False,0.0,1.0,False,review,0.69,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_293,date,6/4/2018,6/4/2018,True,True,False,False,0.834,1.0,False,review,0.962,cropped re-read returned 'UNCLEAR' | OCR text of the page does not contain this value
+sroie_train_293,address,88 JALAN IBRAHIM SULTAN STULANG LAUT 80300 JOHOR BAHRU,88 Jalan Ibrahim Sultan Stulang Laut 60300 Johor Bahru,True,True,False,False,0.0,1.0,False,review,0.887,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_293,total,270.00,270.00,True,True,False,False,0.0,1.0,False,review,0.904,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_268,company,99 SPEED MART S/B,99 SPEED MART S/B,True,True,False,True,0.648,0.151,False,review,0.943,cropped re-read returned '99 SPEED MART'
+sroie_train_268,date,01-11-17,01-11-17,True,True,False,False,0.0,0.151,False,accept,0.973,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_268,address,"LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1214-JINJANG UTARA","LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1214-JINJANG UTARA",True,True,True,True,0.726,0.151,False,accept,0.985,
+sroie_train_268,total,52.10,52.10,True,True,False,False,0.486,0.151,False,accept,0.974,cropped re-read returned '2.10' | OCR text of the page does not contain this value
+sroie_train_090,company,TRI SHAAS SDN BHD,TRI SHAAS SDN BHD,True,True,True,True,0.796,1.0,False,review,0.924,
+sroie_train_090,date,13/03/2017,13/03/2017,True,True,True,True,0.98,1.0,False,accept,0.988,
+sroie_train_090,address,"4-20, JALAN RIA 25/62 TAMAN SRI MUDA SEKSYEN 25, 40400 SHAH ALAM SELANGOR","4-20, Jalan Ria 25/62 Taman Sri Muda Seksyen 2/5, 40400 Shah Alam Selangor",True,True,True,True,0.407,1.0,False,review,0.963,
+sroie_train_090,total,5.00,5.00,True,True,True,True,0.383,1.0,False,accept,0.977,
+sroie_train_026,company,TED HENG STATIONERY & BOOKS,TED HENG STATIONERY & BOOKS,True,True,False,False,0.0,1.0,False,review,0.677,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+sroie_train_026,date,12/02/2018,12/02/2018,True,True,True,True,0.994,1.0,False,accept,0.99,
+sroie_train_026,address,"NO. 53, JALAN BESAR, 45600 BATANG BERJUNTAI SELANGOR DARUL EHSAN","NO. 53, JALAN BESAR, 45600 BATANG BERJUNTAI SELANGOR DARUL EHSAN",True,True,True,False,0.671,1.0,False,review,0.969,OCR text of the page does not contain this value
+sroie_train_026,total,153.35,153.35,True,True,True,False,0.482,1.0,False,review,0.964,OCR text of the page does not contain this value
+sroie_train_170,company,ZEN AND COFFEE 28 S/B,Zen and coffee 28 S/B,True,True,False,True,0.95,0.373,False,review,0.941,cropped re-read returned 'Zen and coffee'
+sroie_train_170,date,25 MAR 2018,25 Mar 2018,True,True,True,True,0.986,0.373,False,accept,0.994,
+sroie_train_170,address,"NO 53, JALAN 3/62A, BANDAR MENJALARA, 52200 KUALA LUMPUR.","No 53, Jalan 3/62A, Bandar menjalara, 52200 Kuala Lumpur.",True,True,False,True,0.519,0.373,False,review,0.969,cropped re-read returned 'Zen and coffee 28 S/B'
+sroie_train_170,total,105.00,105.00,True,True,True,True,0.657,0.373,False,accept,0.991,
+sroie_train_063,company,PETRODELI ENTERPRISE,PETRODELI ENTERPRISE,True,True,True,True,0.85,0.327,False,review,0.952,
+sroie_train_063,date,26/02/18,26/02/18,True,True,True,True,0.995,0.327,False,accept,0.995,
+sroie_train_063,address,"LOT 485, TMN LEMBAH KERAMAT JLN ULU KELANG,  54200 KUALA LUMPUR","LOT 485, TMN LEMBAH KERAMAT JLN ULU KELANG 54200 KUALA LUMPUR",True,True,True,True,0.6,0.327,False,accept,0.985,
+sroie_train_063,total,85.54,85.54,True,True,True,True,0.243,0.327,False,accept,0.979,
+sroie_train_508,company,AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD,AIK HUAT HARDWARE ENTERPRISE,False,True,False,True,0.437,1.0,False,review,0.892,cropped re-read returned 'AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) Sdn Bhd'
+sroie_train_508,date,15/11/2017,15/11/2017,True,True,True,True,0.93,1.0,False,accept,0.99,
+sroie_train_508,address,"NO. 17-G, JALAN SETIA INDAH (X) U13/X, SETIA ALAM, SEKSYEN U13, 40170 SHAH ALAM,","NO. 17-G, JALAN SETIA INDAH (X) U13/X, SETIA ALAM, SEKSYEN U13, 40170 SHAH ALAM,",True,True,True,False,0.481,1.0,False,review,0.947,OCR text of the page does not contain this value
+sroie_train_508,total,16.00,16.00,True,True,True,True,0.44,1.0,False,accept,0.977,
+sroie_train_465,company,WARAKUYA PERMAS CITY SDN BHD,WARAKUYA PERMAS CITY SDN BHD,True,True,True,True,0.978,1.0,False,review,0.936,
+sroie_train_465,date,07/05/2018,07/05/2018,True,True,True,True,0.99,1.0,False,accept,0.991,
+sroie_train_465,address,"JALAN PERMAS UTARA 1, PERMAS JAYA 81750 MASAI JOHOR","JALAN PERMAS UTARA 1, PERMAS JAYA 81750 MASAI JOHOR",True,True,False,True,0.604,1.0,False,accept,0.972,"cropped re-read returned 'JALAN PERMAS UTARA 1,'"
+sroie_train_465,total,24.40,24.40,True,True,True,True,0.316,1.0,False,accept,0.974,
+sroie_train_494,company,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True,True,False,False,0.918,1.0,False,review,0.88,cropped re-read returned 'Sanyu.Stationery' | OCR text of the page does not contain this value
+sroie_train_494,date,18/07/2017,18/07/2017,True,True,True,True,0.997,1.0,False,accept,0.99,
+sroie_train_494,address,"NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM","NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",True,True,True,True,0.744,1.0,False,accept,0.977,
+sroie_train_494,total,35.00,35.00,True,True,True,True,0.601,1.0,False,accept,0.976,
+sroie_train_209,company,ELITETRAX MARKETING SDN BHD,Harvey Norman,False,True,True,True,0.955,1.0,False,review,0.941,
+sroie_train_209,date,11.02.18,11.02.18,True,True,True,True,0.929,1.0,False,accept,0.991,
+sroie_train_209,address,"LOT 1F-01&02,1ST FLR,PARADIGM MALL, NO. 1 JALAN SS 7/26A, KELANA JAYA, 47301 PETALING JAYA","Harvey Norman M'sia Paradigm Mall
+EliteTrax Marketing Sdn Bhd (616227-D)
+Lot 1F-01&02,1st Flr,Paradigm Mall,
+No. 1 Jalan SS 7/26A,
+Kelana Jaya,
+47301 Petaling Jaya",False,False,False,True,0.464,1.0,False,review,0.852,"second read returned 'Lot 1F-01&02,1st Flr,Paradigm Mall, No. 1 Jalan SS 7/26A, Kelana Jaya, 47301 Petaling Jaya' | cropped re-read returned ""Harvey Norman M'sia Paradigm Mall"""
+sroie_train_209,total,60.00,60.00,True,True,True,True,0.649,1.0,False,accept,0.982,
+sroie_train_606,company,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True,True,True,True,0.986,0.311,False,review,0.956,
+sroie_train_606,date,02/05/2018,02/05/2018,True,True,True,False,0.993,0.311,False,accept,0.989,OCR text of the page does not contain this value
+sroie_train_606,address,"LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR","LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR.",True,True,True,True,0.805,0.311,False,accept,0.985,
+sroie_train_606,total,361.46,361.46,True,True,True,True,0.505,0.311,False,accept,0.985,
+sroie_train_361,company,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True,True,True,True,0.515,1.0,False,review,0.898,
+sroie_train_361,date,18/10/2017,18/10/2017,True,True,True,False,0.99,1.0,False,accept,0.984,OCR text of the page does not contain this value
+sroie_train_361,address,"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.","Loi 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",True,True,True,True,0.479,1.0,False,review,0.965,
+sroie_train_361,total,31.05,31.05,True,True,True,True,0.619,1.0,False,accept,0.982,
+sroie_train_482,company,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True,True,False,False,0.901,1.0,False,review,0.857,cropped re-read returned 'Sanyu.Stationery' | OCR text of the page does not contain this value
+sroie_train_482,date,01/11/2017,01/11/2017,True,True,True,True,0.994,1.0,False,accept,0.988,
+sroie_train_482,address,"NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM","NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",True,True,True,True,0.736,1.0,False,accept,0.974,
+sroie_train_482,total,33.50,33.50,True,True,True,True,0.605,1.0,False,accept,0.982,
+sroie_train_418,company,MPH BOOKSTORES SDN BHD,MPH BOOKSTORES SDN BHD,True,True,False,True,0.986,0.275,False,review,0.952,cropped re-read returned 'MPH BOOKSTORES'
+sroie_train_418,date,11/12/2017,11/12/2017,True,True,True,True,0.991,0.275,False,accept,0.995,
+sroie_train_418,address,"LOT S319, 2ND FLOOR, 1 UTAMA SHOPPING CENTRE, NO1, LEBUH BANDAR UTAMA,47800 P.JAYA","MPH One Utama Phase 2 Lot S319, 2nd Floor, 1 Utama Shopping Centre, No1, Lebuhr Bandar Utama,47800 P.Jaya",False,True,False,True,0.531,0.275,False,accept,0.98,cropped re-read returned 'MPH One Utama Phase 2'
+sroie_train_418,total,31.45,31.45,True,True,False,False,0.437,0.275,False,accept,0.975,cropped re-read returned '31.47' | OCR text of the page does not contain this value
+F010_clean,company,Sunrise Traders,Sunrise Traders,True,True,False,True,0.771,0.368,False,review,0.942,cropped re-read returned 'UNCLEAR'
+F010_clean,date,21/12/2026,21/12/2026,True,True,True,True,0.988,0.368,False,accept,0.994,
+F010_clean,address,"Banjara Hills, Hyderabad, Telangana","Banjara Hills, Hyderabad, Telangana",True,True,False,True,0.864,0.368,False,accept,0.985,cropped re-read returned 'UNCLEAR'
+F010_clean,total,3566.36,3566.36,True,True,False,True,0.585,0.368,False,accept,0.985,"cropped re-read returned 'Address: Banjara Hills, Hyderabad, Telangana'"
+F010_blurred,company,Sunrise Traders,Sunrise Traders,True,True,False,True,0.87,0.013,False,review,0.957,cropped re-read returned 'UNCLEAR'
+F010_blurred,date,21/12/2026,21/12/2026,True,True,True,True,0.888,0.013,False,accept,0.994,
+F010_blurred,address,"Banjara Hills, Hyderabad, Telangana","Banjara Hills, Hyderabad, Telangana",True,True,False,True,0.847,0.013,False,accept,0.987,cropped re-read returned 'UNCLEAR'
+F010_blurred,total,3566.36,3566.36,True,True,False,True,0.561,0.013,False,accept,0.987,"cropped re-read returned 'Address: Banjara Hills, Hyderabad, Telangana'"
+F010_skewed,company,Sunrise Traders,Sunrise Traders,True,True,False,True,0.542,0.195,False,review,0.935,cropped re-read returned 'UNCLEAR'
+F010_skewed,date,21/12/2026,21/12/2026,True,True,True,False,0.989,0.195,False,accept,0.99,OCR text of the page does not contain this value
+F010_skewed,address,"Banjara Hills, Hyderabad, Telangana","Banjara Hills, Hyderabad, Telangana",True,True,False,True,0.665,0.195,False,accept,0.983,cropped re-read returned 'UNCLEAR'
+F010_skewed,total,3566.36,3566.36,True,True,False,False,0.376,0.195,False,accept,0.971,"cropped re-read returned 'Address: Banjara Hills, Hyderabad, Telangana' | OCR text of the page does not contain this value"
+F010_photocopied,company,Sunrise Traders,Sunrise Traders,True,True,False,True,0.737,0.564,False,review,0.934,cropped re-read returned 'UNCLEAR'
+F010_photocopied,date,21/12/2026,21/12/2026,True,True,True,True,0.986,0.564,False,accept,0.993,
+F010_photocopied,address,"Banjara Hills, Hyderabad, Telangana","Banjara Hills, Hyderabad, Telangana",True,True,False,True,0.876,0.564,False,accept,0.983,cropped re-read returned 'UNCLEAR'
+F010_photocopied,total,3566.36,3566.36,True,True,False,True,0.6,0.564,False,accept,0.984,"cropped re-read returned 'Address: Banjara Hills, Hyderabad, Telangana'"
+F010_handwritten,company,Sunrise Traders,Sunrise Traders,True,True,False,False,0.635,0.399,False,review,0.888,cropped re-read returned 'UNCLEAR' | OCR text of the page does not contain this value
+F010_handwritten,date,21/12/2026,21/12/2026,True,True,True,False,0.971,0.399,False,accept,0.988,OCR text of the page does not contain this value
+F010_handwritten,address,"Banjara Hills, Hyderabad, Telangana","Banjara Hills, Hyderabad, Telangana",True,True,False,False,0.426,0.399,False,review,0.958,cropped re-read returned 'UNCLEAR' | OCR text of the page does not contain this value
+F010_handwritten,total,3566.36,3566.36,True,True,False,False,0.0,0.399,False,review,0.953,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+F010_hidden,company,Sunrise Traders,Sunrise Traders,True,True,False,True,0.771,0.384,False,review,0.942,cropped re-read returned 'UNCLEAR'
+F010_hidden,date,21/12/2026,21/12/2026,True,True,True,True,0.988,0.384,False,accept,0.994,
+F010_hidden,address,"Banjara Hills, Hyderabad, Telangana","Banjara Hills, Hyderabad, Telangana",True,True,False,True,0.864,0.384,False,accept,0.984,cropped re-read returned 'UNCLEAR'
+F010_hidden,total,3566.36,3566.36,True,True,False,True,0.585,0.384,False,accept,0.985,"cropped re-read returned 'Address: Banjara Hills, Hyderabad, Telangana'"
+F012_clean,company,Quick Bites,Quick Bites,True,True,False,True,0.632,0.356,False,review,0.941,cropped re-read returned 'UNCLEAR'
+F012_clean,date,19/12/2026,19/12/2026,True,True,True,True,0.975,0.356,False,accept,0.994,
+F012_clean,address,"Kukatpally, Hyderabad, Telangana","Kukatpally, Hyderabad, Telangana",True,True,False,True,0.767,0.356,False,accept,0.985,cropped re-read returned 'UNCLEAR'
+F012_clean,total,1535.32,Rs. 1535.32,True,True,False,True,0.469,0.356,False,accept,0.982,"cropped re-read returned 'Address: Kukatpally, Hyderabad, Telangana'"
+F012_blurred,company,Quick Bites,Quick Bites,True,True,False,True,0.582,0.013,False,review,0.956,cropped re-read returned 'UNCLEAR'
+F012_blurred,date,19/12/2026,19/12/2026,True,True,True,True,0.85,0.013,False,accept,0.995,
+F012_blurred,address,"Kukatpally, Hyderabad, Telangana","Kukatpally, Hyderabad, Telangana",True,True,False,True,0.828,0.013,False,accept,0.99,cropped re-read returned 'UNCLEAR'
+F012_blurred,total,1535.32,Rs. 1535.32,True,True,False,True,0.552,0.013,False,accept,0.989,"cropped re-read returned 'Address: Kukatpally, Hyderabad, Telangana'"
+F012_skewed,company,Quick Bites,Quick Bites,True,True,False,True,0.539,0.188,False,review,0.945,cropped re-read returned 'UNCLEAR'
+F012_skewed,date,19/12/2026,19/12/2026,True,True,True,False,0.986,0.188,False,accept,0.992,OCR text of the page does not contain this value
+F012_skewed,address,"Kukatpally, Hyderabad, Telangana","Kukatpally, Hyderabad, Telangana",True,True,False,True,0.552,0.188,False,accept,0.984,cropped re-read returned 'UNCLEAR'
+F012_skewed,total,1535.32,Rs. 1535.32,True,True,True,False,0.572,0.188,False,accept,0.986,OCR text of the page does not contain this value
+F012_photocopied,company,Quick Bites,Quick Bites,True,True,False,True,0.513,0.547,False,review,0.918,cropped re-read returned 'UNCLEAR'
+F012_photocopied,date,19/12/2026,19/12/2026,True,True,True,True,0.976,0.547,False,accept,0.993,
+F012_photocopied,address,"Kukatpally, Hyderabad, Telangana","Kukatpally, Hyderabad, Telangana",True,True,False,True,0.804,0.547,False,accept,0.982,cropped re-read returned 'UNCLEAR'
+F012_photocopied,total,1535.32,Rs. 1535.32,True,True,False,True,0.449,0.547,False,accept,0.978,"cropped re-read returned 'Address: Kukatpally, Hyderabad, Telangana'"
+F012_handwritten,company,Quick Bites,Quick Bites,True,True,False,True,0.65,0.395,False,review,0.939,cropped re-read returned 'UNCLEAR'
+F012_handwritten,date,19/12/2026,19/12/2026,True,True,True,True,0.894,0.395,False,accept,0.993,
+F012_handwritten,address,"Kukatpally, Hyderabad, Telangana","Kukatpally, Hyderabad, Telangana",True,True,False,False,0.584,0.395,False,review,0.968,cropped re-read returned 'UNCLEAR' | OCR text of the page does not contain this value
+F012_handwritten,total,1535.32,1535.32,True,True,True,True,0.814,0.395,False,accept,0.992,
+F012_hidden,company,Quick Bites,Quick Bites,True,True,False,True,0.632,0.371,False,review,0.94,cropped re-read returned 'UNCLEAR'
+F012_hidden,date,19/12/2026,19/12/2026,True,True,True,True,0.975,0.371,False,accept,0.994,
+F012_hidden,address,"Kukatpally, Hyderabad, Telangana","Kukatpally, Hyderabad, Telangana",True,True,False,True,0.767,0.371,False,accept,0.985,cropped re-read returned 'UNCLEAR'
+F012_hidden,total,1535.32,1535.32,True,True,False,True,0.469,0.371,False,accept,0.982,"cropped re-read returned 'Address: Kukatpally, Hyderabad, Telangana'"
+F016_clean,company,Happy Meals,Happy Meals,True,True,False,True,0.717,0.353,False,review,0.925,cropped re-read returned 'UNCLEAR'
+F016_clean,date,07/12/2026,07/12/2026,True,True,True,True,0.962,0.353,False,accept,0.996,
+F016_clean,address,"Miyapur, Hyderabad, Telangana","Miyapur, Hyderabad, Telangana",True,True,False,True,0.712,0.353,False,accept,0.984,cropped re-read returned 'UNCLEAR'
+F016_clean,total,4794.62,Rs. 4794.62,True,True,False,True,0.433,0.353,False,accept,0.978,"cropped re-read returned 'Address: Miyapur, Hyderabad, Telangana'"
+F016_blurred,company,Happy Meals,Happy Meals,True,True,False,True,0.696,0.012,False,review,0.946,cropped re-read returned 'UNCLEAR'
+F016_blurred,date,07/12/2026,07/12/2026,True,True,True,True,0.615,0.012,False,accept,0.995,
+F016_blurred,address,"Miyapur, Hyderabad, Telangana","Miyapur, Hyderabad, Telangana",True,True,False,True,0.74,0.012,False,accept,0.989,cropped re-read returned 'UNCLEAR'
+F016_blurred,total,4794.62,Rs. 4794.62,True,True,False,True,0.575,0.012,False,accept,0.987,"cropped re-read returned 'Address: Miyapur, Hyderabad, Telangana'"
+F016_skewed,company,Happy Meals,Happy Meals,True,True,True,True,0.49,0.187,False,review,0.954,
+F016_skewed,date,07/12/2026,07/12/2026,True,True,True,False,0.963,0.187,False,accept,0.996,OCR text of the page does not contain this value
+F016_skewed,address,"Miyapur, Hyderabad, Telangana","Miyapur, Hyderabad, Telangana",True,True,False,True,0.465,0.187,False,accept,0.981,cropped re-read returned 'UNCLEAR'
+F016_skewed,total,4794.62,Rs. 4794.62,True,True,True,True,0.577,0.187,False,accept,0.992,
+F016_photocopied,company,Happy Meals,Happy Meals,True,True,False,True,0.564,0.543,False,review,0.891,cropped re-read returned 'UNCLEAR'
+F016_photocopied,date,07/12/2026,07/12/2026,True,True,True,True,0.969,0.543,False,accept,0.995,
+F016_photocopied,address,"Miyapur, Hyderabad, Telangana","Miyapur, Hyderabad, Telangana",True,True,False,True,0.723,0.543,False,accept,0.98,cropped re-read returned 'UNCLEAR'
+F016_photocopied,total,4794.62,Rs. 4794.62,True,True,False,True,0.457,0.543,False,accept,0.974,"cropped re-read returned 'Address: Miyapur, Hyderabad, Telangana'"
+F016_handwritten,company,Happy Meals,Happy Meals,True,True,True,True,0.574,0.393,False,review,0.949,
+F016_handwritten,date,07/12/2026,07/12/2026,True,True,True,False,0.941,0.393,False,accept,0.994,OCR text of the page does not contain this value
+F016_handwritten,address,"Miyapur, Hyderabad, Telangana","Miyapur, Hyderabad, Telangana",True,True,False,False,0.412,0.393,False,review,0.97,cropped re-read returned 'UNCLEAR' | OCR text of the page does not contain this value
+F016_handwritten,total,4794.62,4794.62,True,True,False,False,0.0,0.393,False,review,0.951,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+F016_hidden,company,Happy Meals,Happy Meals,True,True,False,True,0.717,0.368,False,review,0.924,cropped re-read returned 'UNCLEAR'
+F016_hidden,date,07/12/2026,07/12/2026,True,True,True,True,0.962,0.368,False,accept,0.995,
+F016_hidden,address,"Miyapur, Hyderabad, Telangana","Miyapur, Hyderabad, Telangana",True,True,False,True,0.712,0.368,False,accept,0.984,cropped re-read returned 'UNCLEAR'
+F016_hidden,total,4794.62,Rs. 4794.62,True,True,False,True,0.433,0.368,False,accept,0.978,"cropped re-read returned 'Address: Miyapur, Hyderabad, Telangana'"
+F017_clean,company,Central Stores,Central Stores,True,True,False,True,0.691,0.357,False,review,0.923,cropped re-read returned 'UNCLEAR'
+F017_clean,date,11/12/2026,11/12/2026,True,True,True,True,0.941,0.357,False,accept,0.995,
+F017_clean,address,"Begumpet, Hyderabad, Telangana","Begumpet, Hyderabad, Telangana",True,True,False,True,0.827,0.357,False,accept,0.986,cropped re-read returned 'UNCLEAR'
+F017_clean,total,690.61,Rs. 690.61,True,True,True,True,0.433,0.357,False,accept,0.988,
+F017_blurred,company,Central Stores,Central Stores,True,True,False,True,0.756,0.013,False,review,0.95,cropped re-read returned 'UNCLEAR'
+F017_blurred,date,11/12/2026,11/12/2026,True,True,True,True,0.802,0.013,False,accept,0.996,
+F017_blurred,address,"Begumpet, Hyderabad, Telangana","Begumpet, Hyderabad, Telangana",True,True,False,True,0.889,0.013,False,accept,0.991,cropped re-read returned 'UNCLEAR'
+F017_blurred,total,690.61,Rs. 690.61,True,True,False,True,0.533,0.013,False,accept,0.987,"cropped re-read returned 'Address: Begumpet, Hyderabad, Telangana'"
+F017_skewed,company,Central Stores,Central Stores,True,True,True,True,0.57,0.188,False,review,0.959,
+F017_skewed,date,11/12/2026,11/12/2026,True,True,True,False,0.974,0.188,False,accept,0.996,OCR text of the page does not contain this value
+F017_skewed,address,"Begumpet, Hyderabad, Telangana","Begumpet, Hyderabad, Telangana",True,True,False,True,0.53,0.188,False,accept,0.983,cropped re-read returned 'UNCLEAR'
+F017_skewed,total,690.61,Rs. 690.61,True,True,True,True,0.477,0.188,False,accept,0.991,
+F017_photocopied,company,Central Stores,Central Stores,True,True,False,True,0.634,0.55,False,review,0.899,cropped re-read returned 'UNCLEAR'
+F017_photocopied,date,11/12/2026,11/12/2026,True,True,True,True,0.948,0.55,False,accept,0.994,
+F017_photocopied,address,"Begumpet, Hyderabad, Telangana","Begumpet, Hyderabad, Telangana",True,True,False,True,0.819,0.55,False,accept,0.983,cropped re-read returned 'UNCLEAR'
+F017_photocopied,total,690.61,Rs. 690.61,True,True,True,True,0.458,0.55,False,accept,0.986,
+F017_handwritten,company,Central Stores,Central Stores,True,True,False,True,0.587,0.399,False,review,0.908,cropped re-read returned 'UNCLEAR'
+F017_handwritten,date,11/12/2026,11/12/2026,True,True,True,False,0.963,0.399,False,accept,0.994,OCR text of the page does not contain this value
+F017_handwritten,address,"Begumpet, Hyderabad, Telangana","Begumpet, Hyderabad, Telangana",True,True,True,True,0.502,0.399,False,accept,0.988,
+F017_handwritten,total,690.61,690.61,True,True,False,False,0.0,0.399,False,review,0.951,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+F017_hidden,company,Central Stores,Central Stores,True,True,False,True,0.691,0.373,False,review,0.922,cropped re-read returned 'UNCLEAR'
+F017_hidden,date,11/12/2026,11/12/2026,True,True,True,True,0.941,0.373,False,accept,0.995,
+F017_hidden,address,"Begumpet, Hyderabad, Telangana","Begumpet, Hyderabad, Telangana",True,True,False,True,0.827,0.373,False,accept,0.986,cropped re-read returned 'UNCLEAR'
+F017_hidden,total,690.61,Rs. 690.61,True,True,True,True,0.433,0.373,False,accept,0.988,
+F022_clean,company,Classic Traders,Classic Traders,True,True,False,True,0.84,0.361,False,review,0.934,cropped re-read returned 'UNCLEAR'
+F022_clean,date,13/12/2026,13/12/2026,True,True,True,True,0.983,0.361,False,accept,0.994,
+F022_clean,address,"Kukatpally, Hyderabad, Telangana","Kukatpally, Hyderabad, Telangana",True,True,False,True,0.767,0.361,False,accept,0.977,cropped re-read returned 'UNCLEAR'
+F022_clean,total,578.24,Rs. 578.24,True,True,True,True,0.38,0.361,False,accept,0.987,
+F022_blurred,company,Classic Traders,Classic Traders,True,True,False,True,0.62,0.013,False,review,0.938,cropped re-read returned 'UNCLEAR'
+F022_blurred,date,13/12/2026,13/12/2026,True,True,True,True,0.854,0.013,False,accept,0.995,
+F022_blurred,address,"Kukatpally, Hyderabad, Telangana","Kukatpally, Hyderabad, Telangana",True,True,False,True,0.828,0.013,False,accept,0.985,cropped re-read returned 'UNCLEAR'
+F022_blurred,total,578.24,Rs. 578.24,True,True,False,True,0.538,0.013,False,accept,0.987,"cropped re-read returned 'Address: Kukatpally, Hyderabad, Telangana'"
+F022_skewed,company,Classic Traders,Classic Traders,True,True,False,True,0.63,0.19,False,review,0.929,cropped re-read returned 'UNCLEAR'
+F022_skewed,date,13/12/2026,13/12/2026,True,True,True,False,0.986,0.19,False,accept,0.993,OCR text of the page does not contain this value
+F022_skewed,address,"Kukatpally, Hyderabad, Telangana","Kukatpally, Hyderabad, Telangana",True,True,False,True,0.552,0.19,False,accept,0.975,cropped re-read returned 'UNCLEAR'
+F022_skewed,total,578.24,Rs. 578.24,True,True,True,True,0.572,0.19,False,accept,0.991,
+F022_photocopied,company,Classic Traders,Classic Traders,True,True,False,True,0.808,0.554,False,review,0.919,cropped re-read returned 'UNCLEAR'
+F022_photocopied,date,13/12/2026,13/12/2026,True,True,True,True,0.985,0.554,False,accept,0.992,
+F022_photocopied,address,"Kukatpally, Hyderabad, Telangana","Kukatpally, Hyderabad, Telangana",True,True,False,True,0.804,0.554,False,accept,0.974,cropped re-read returned 'UNCLEAR'
+F022_photocopied,total,578.24,Rs. 578.24,True,True,True,True,0.391,0.554,False,accept,0.985,
+F022_handwritten,company,Classic Traders,Classic Traders,True,True,True,False,0.719,0.395,False,review,0.935,OCR text of the page does not contain this value
+F022_handwritten,date,13/12/2026,13/12/2026,True,True,True,False,0.96,0.395,False,accept,0.991,OCR text of the page does not contain this value
+F022_handwritten,address,"Kukatpally, Hyderabad, Telangana","Kukatpally, Hyderabad, Telangana",True,True,False,False,0.5,0.395,False,review,0.957,cropped re-read returned 'UNCLEAR' | OCR text of the page does not contain this value
+F022_handwritten,total,578.24,578.24,True,True,False,False,0.0,0.395,False,review,0.954,could not find the value on the page (value not found by OCR) | OCR text of the page does not contain this value
+F022_hidden,company,Classic Traders,Classic Traders,True,True,False,True,0.84,0.376,False,review,0.933,cropped re-read returned 'UNCLEAR'
+F022_hidden,date,13/12/2026,13/12/2026,True,True,True,True,0.983,0.376,False,accept,0.993,
+F022_hidden,address,"Kukatpally, Hyderabad, Telangana","Kukatpally, Hyderabad, Telangana",True,True,False,True,0.767,0.376,False,accept,0.977,cropped re-read returned 'UNCLEAR'
+F022_hidden,total,578.24,Rs. 578.24,True,True,True,True,0.38,0.376,False,accept,0.987,
+F026_clean,company,Daily Basket,Daily Basket,True,True,True,True,0.582,0.353,False,review,0.952,
+F026_clean,date,23/12/2026,23/12/2026,True,True,True,True,0.988,0.353,False,accept,0.996,
+F026_clean,address,"Miyapur, Hyderabad, Telangana","Miyapur, Hyderabad, Telangana",True,True,False,True,0.712,0.353,False,accept,0.984,cropped re-read returned 'UNCLEAR'
+F026_clean,total,533.86,Rs. 533.86,True,True,True,True,0.415,0.353,False,accept,0.988,
+F026_blurred,company,Daily Basket,Daily Basket,True,True,True,True,0.506,0.013,False,review,0.963,
+F026_blurred,date,23/12/2026,23/12/2026,True,True,True,True,0.821,0.013,False,accept,0.996,
+F026_blurred,address,"Miyapur, Hyderabad, Telangana","Miyapur, Hyderabad, Telangana",True,True,False,True,0.74,0.013,False,accept,0.989,cropped re-read returned 'UNCLEAR'
+F026_blurred,total,533.86,Rs. 533.86,True,True,False,True,0.529,0.013,False,accept,0.987,"cropped re-read returned 'Address: Miyapur, Hyderabad, Telangana'"
+F026_skewed,company,Daily Basket,Daily Basket,True,True,True,True,0.787,0.187,False,review,0.969,
+F026_skewed,date,23/12/2026,23/12/2026,True,True,True,False,0.991,0.187,False,accept,0.996,OCR text of the page does not contain this value
+F026_skewed,address,"Miyapur, Hyderabad, Telangana","Miyapur, Hyderabad, Telangana",True,True,False,True,0.465,0.187,False,accept,0.981,cropped re-read returned 'UNCLEAR'
+F026_skewed,total,533.86,Rs. 533.86,True,True,True,True,0.496,0.187,False,accept,0.991,
+F026_photocopied,company,Daily Basket,Daily Basket,True,True,True,True,0.594,0.542,False,review,0.942,
+F026_photocopied,date,23/12/2026,23/12/2026,True,True,True,True,0.987,0.542,False,accept,0.995,
+F026_photocopied,address,"Miyapur, Hyderabad, Telangana","Miyapur, Hyderabad, Telangana",True,True,False,True,0.723,0.542,False,accept,0.98,cropped re-read returned 'UNCLEAR'
+F026_photocopied,total,533.86,Rs. 533.86,True,True,False,True,0.41,0.542,False,accept,0.972,"cropped re-read returned 'Address: Miyapur, Hyderabad, Telangana'"
+F026_handwritten,company,Daily Basket,Daily Basket,True,True,True,True,0.506,0.392,False,review,0.944,
+F026_handwritten,date,23/12/2026,23/12/2026,True,True,True,False,0.965,0.392,False,accept,0.994,OCR text of the page does not contain this value
+F026_handwritten,address,"Miyapur, Hyderabad, Telangana","Miyapur, Hyderabad, Telangana",True,True,True,False,0.448,0.392,False,accept,0.985,OCR text of the page does not contain this value
+F026_handwritten,total,533.86,533.86,True,True,True,False,0.389,0.392,False,accept,0.984,OCR text of the page does not contain this value
+F026_hidden,company,Daily Basket,Daily Basket,True,True,True,True,0.582,0.368,False,review,0.951,
+F026_hidden,date,23/12/2026,23/12/2026,True,True,True,True,0.988,0.368,False,accept,0.996,
+F026_hidden,address,"Miyapur, Hyderabad, Telangana","Miyapur, Hyderabad, Telangana",True,True,False,True,0.712,0.368,False,accept,0.984,cropped re-read returned 'UNCLEAR'
+F026_hidden,total,533.86,Rs. 533.86,True,True,True,True,0.415,0.368,False,accept,0.988,
+F030_clean,company,Sunshine Restaurant,Sunshine Restaurant,True,True,False,True,0.762,0.374,False,review,0.93,cropped re-read returned 'UNCLEAR'
+F030_clean,date,13/12/2026,13/12/2026,True,True,True,True,0.983,0.374,False,accept,0.994,
+F030_clean,address,"Banjara Hills, Hyderabad, Telangana","Banjara Hills, Hyderabad, Telangana",True,True,False,True,0.864,0.374,False,accept,0.986,cropped re-read returned 'UNCLEAR'
+F030_clean,total,1534.27,Rs. 1534.27,True,True,False,True,0.568,0.374,False,accept,0.982,"cropped re-read returned 'Address: Banjara Hills, Hyderabad, Telangana'"
+F030_blurred,company,Sunshine Restaurant,Sunshine Restaurant,True,True,False,True,0.852,0.013,False,review,0.954,cropped re-read returned 'UNCLEAR'
+F030_blurred,date,13/12/2026,13/12/2026,True,True,True,True,0.854,0.013,False,accept,0.995,
+F030_blurred,address,"Banjara Hills, Hyderabad, Telangana","Banjara Hills, Hyderabad, Telangana",True,True,False,True,0.847,0.013,False,accept,0.99,cropped re-read returned 'UNCLEAR'
+F030_blurred,total,1534.27,Rs. 1534.27,True,True,False,True,0.543,0.013,False,accept,0.986,"cropped re-read returned 'Address: Banjara Hills, Hyderabad, Telangana'"
+F030_skewed,company,Sunshine Restaurant,Sunshine Restaurant,True,True,True,True,0.776,0.198,False,review,0.953,
+F030_skewed,date,13/12/2026,13/12/2026,True,True,True,False,0.986,0.198,False,accept,0.994,OCR text of the page does not contain this value
+F030_skewed,address,"Banjara Hills, Hyderabad, Telangana","Banjara Hills, Hyderabad, Telangana",True,True,False,True,0.665,0.198,False,accept,0.984,cropped re-read returned 'UNCLEAR'
+F030_skewed,total,1534.27,Rs. 1534.27,True,True,True,True,0.423,0.198,False,accept,0.985,
+F030_photocopied,company,Sunshine Restaurant,Sunshine Restaurant,True,True,False,True,0.76,0.571,False,review,0.917,cropped re-read returned 'UNCLEAR'
+F030_photocopied,date,13/12/2026,13/12/2026,True,True,True,True,0.985,0.571,False,accept,0.993,
+F030_photocopied,address,"Banjara Hills, Hyderabad, Telangana","Banjara Hills, Hyderabad, Telangana",True,True,False,True,0.876,0.571,False,accept,0.983,cropped re-read returned 'UNCLEAR'
+F030_photocopied,total,1534.27,Rs. 1534.27,True,True,False,True,0.573,0.571,False,accept,0.978,"cropped re-read returned 'Address: Banjara Hills, Hyderabad, Telangana'"
+F030_handwritten,company,Sunshine Restaurant,Sunshine Restaurant,True,True,False,True,0.539,0.403,False,review,0.905,cropped re-read returned 'UNCLEAR'
+F030_handwritten,date,13/12/2026,13/12/2026,True,True,True,False,0.966,0.403,False,accept,0.993,OCR text of the page does not contain this value
+F030_handwritten,address,"Banjara Hills, Hyderabad, Telangana","Banjara Hills, Hyderabad, Telangana",True,True,False,True,0.415,0.403,False,accept,0.974,cropped re-read returned 'UNCLEAR'
+F030_handwritten,total,1534.27,1534.27,True,True,True,False,0.303,0.403,False,accept,0.973,OCR text of the page does not contain this value
+F030_hidden,company,Sunshine Restaurant,Sunshine Restaurant,True,True,False,True,0.762,0.389,False,review,0.929,cropped re-read returned 'UNCLEAR'
+F030_hidden,date,13/12/2026,13/12/2026,True,True,True,True,0.983,0.389,False,accept,0.994,
+F030_hidden,address,"Banjara Hills, Hyderabad, Telangana","Banjara Hills, Hyderabad, Telangana",True,True,False,True,0.864,0.389,False,accept,0.986,cropped re-read returned 'UNCLEAR'
+F030_hidden,total,1534.27,1534.27,True,True,False,True,0.568,0.389,False,accept,0.981,"cropped re-read returned 'Address: Banjara Hills, Hyderabad, Telangana'"
