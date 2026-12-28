@@ -37,7 +37,6 @@ import {
   ParakhLogo,
   SearchIcon,
   SlashCircleIcon,
-  UploadIcon,
   XIcon,
 } from './components/Icons';
 import { Landing } from './components/Landing';
@@ -108,7 +107,7 @@ export default function App() {
 
       if (data.documents.length > 0) {
         const preferred =
-          data.documents.find((d) => d.doc_id === 'F005_hidden') ?? data.documents[0];
+          data.documents.find((d) => d.doc_id === 'bhavika_light_house') ?? data.documents[0];
         setSelectedDocId((prev) =>
           prev && data.documents.some((d) => d.doc_id === prev) ? prev : preferred.doc_id,
         );
@@ -545,15 +544,6 @@ export default function App() {
 
           <button
             type="button"
-            className="btn-top-upload"
-            onClick={() => setShowUploadModal(true)}
-          >
-            <UploadIcon size={13} />
-            <span>Upload receipt</span>
-          </button>
-
-          <button
-            type="button"
             className="btn-top-keys"
             onClick={() => setShowKeysModal(true)}
             title="Show keyboard shortcuts"
@@ -585,22 +575,6 @@ export default function App() {
                 ? `${evaluation.source.test_file} (${evaluation.source.test_fields} test fields) · ${evaluation.source.dev_file} (${evaluation.source.dev_fields} dev fields)`
                 : 'Loading saved evaluation results from src/api.ts'}
           </span>
-        </div>
-
-        <div className="state-preview-group">
-          <span className="state-preview-label">State view</span>
-          <div className="segmented" role="group" aria-label="Preview UI states">
-            {(['live', 'loading', 'empty', 'error'] as ViewStateMode[]).map((mode) => (
-              <button
-                key={mode}
-                type="button"
-                className={`seg-btn ${viewMode === mode ? 'is-active' : ''}`}
-                onClick={() => setViewMode(mode)}
-              >
-                {mode === 'live' ? 'Normal' : mode.charAt(0).toUpperCase() + mode.slice(1)}
-              </button>
-            ))}
-          </div>
         </div>
       </div>
 
